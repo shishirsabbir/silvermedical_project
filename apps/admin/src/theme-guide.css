@@ -1,0 +1,91 @@
+.staff-guide {
+  color: var(--ink);
+  display: grid;
+  gap: 20px;
+  min-width: 0;
+}
+
+.staff-guide-card {
+  min-width: 0;
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: var(--sm-radius);
+  padding: clamp(18px, 2.4vw, 30px);
+  box-shadow: 0 3px 12px rgb(22 75 59 / 4%);
+}
+
+.staff-guide-card h2 {
+  margin: 0;
+  font: 700 1.12rem/1.35 Manrope, sans-serif;
+  letter-spacing: -.025em;
+  color: var(--ink);
+}
+
+.staff-guide-card-heading,
+.staff-guide-review {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.staff-guide-search { width: min(100%, 230px); }
+
+.staff-guide-colours {
+  list-style: none;
+  margin: 22px 0 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 112px), 1fr));
+  gap: 16px;
+}
+
+.staff-guide-colours li {
+  display: grid;
+  align-content: start;
+  gap: 3px;
+}
+
+.staff-guide-swatch {
+  display: block;
+  height: 72px;
+  border: 1px solid rgb(23 57 46 / 13%);
+  border-radius: var(--sm-radius);
+  margin-bottom: 7px;
+}
+
+.staff-guide-colours strong { font-size: .88rem; }
+.staff-guide-colours code { font-size: .73rem; color: var(--muted); }
+.staff-guide-colours small { font-size: .74rem; color: var(--muted); line-height: 1.4; }
+.staff-guide-empty { padding-top: 20px; color: var(--muted); }
+.staff-guide-empty p { margin: 0 0 12px; }
+
+.staff-guide-pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; }
+.staff-guide-type { margin: 20px 0 0; }
+.staff-guide-type > div + div { border-top: 1px solid var(--line); margin-top: 16px; padding-top: 16px; }
+.staff-guide-type dt { font-size: .77rem; color: var(--muted); }
+.staff-guide-type dd { margin: 4px 0 0; overflow-wrap: anywhere; }
+.staff-guide-sans { font: 650 clamp(1.3rem, 2vw, 1.75rem)/1.25 Manrope, sans-serif; letter-spacing: -.035em; }
+.staff-guide-serif { font: 500 italic clamp(1.75rem, 2.8vw, 2.5rem)/1.15 'Cormorant Garamond', Georgia, serif; }
+
+.staff-guide-review {
+  margin-top: 20px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid var(--line);
+  font-size: .88rem;
+  font-weight: 600;
+}
+
+.staff-guide-actions { display: flex; flex-wrap: wrap; gap: 9px; margin-top: 17px; }
+.staff-guide-keyboard { color: var(--muted); font-size: .77rem; line-height: 1.8; margin: 18px 0 0; }
+.staff-guide-keyboard kbd { padding: 1px 5px; background: var(--canvas); border: 1px solid var(--line); border-radius: var(--sm-radius); }
+.staff-guide :is(button, input):focus-visible { outline: 2px solid var(--pine); outline-offset: 3px; }
+
+@media (max-width: 760px) {
+  .staff-guide-pair { grid-template-columns: 1fr; }
+}
+@media (max-width: 520px) {
+  .staff-guide-card-heading { align-items: stretch; flex-direction: column; }
+  .staff-guide-search { width: 100%; }
+}

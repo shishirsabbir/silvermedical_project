@@ -1,0 +1,155 @@
+.staff-access.staff-access--sign-in {
+  --auth-ivory: #f7f2ea;
+  --tw-surface: var(--auth-ivory);
+  --tw-fg: #182a36;
+  --tw-accent-fill: #005c60;
+  width: 100%;
+  max-width: none;
+  min-height: 100dvh;
+  grid-template-columns: minmax(0, 1fr);
+  place-items: stretch;
+  margin: 0;
+  padding: 0;
+  background: var(--auth-ivory);
+}
+
+.auth-panel {
+  width: min(100%, 34rem);
+  margin: auto;
+  padding: clamp(36px, 7vw, 58px) clamp(20px, 5.6vw, 64px);
+}
+
+.auth-brand {
+  display: flex;
+  align-items: center;
+  gap: clamp(9px, 1.35vw, 24px);
+  margin-bottom: clamp(40px, 7.5vh, 88px);
+}
+
+.auth-brand .sm-brand-logo {
+  flex: 0 1 auto;
+  min-width: 0;
+  max-width: min(220px, 68%);
+}
+
+.auth-workspace-wordmark {
+  flex: none;
+  border-inline-start: 1px solid #8d9da6;
+  padding: .2em 0 .28em clamp(9px, 1.35vw, 24px);
+  font-size: clamp(1.1rem, 2.15vw, 2rem);
+  font-weight: 350;
+  letter-spacing: -.035em;
+  line-height: 1.12;
+}
+
+.auth-workspace-wordmark strong { font-weight: 650; }
+.auth-body h1 {
+  margin: 0 0 clamp(26px, 4vh, 44px);
+  font: 300 clamp(2.35rem, 4vw, 4rem)/1.06 var(--tw-font);
+  letter-spacing: -.045em;
+}
+
+.auth-body .task-form { margin: 0; gap: clamp(18px, 2.8vh, 36px); }
+.auth-body .task-form > fieldset { gap: clamp(16px, 2.9vh, 29px); }
+.auth-body .tilework-field-label { gap: 8px; font-size: clamp(1rem, 1.4vw, 1.22rem); }
+.auth-body .tilework-input {
+  min-height: clamp(44px, 6vh, 56px);
+  font-size: 1rem;
+  border-color: #8396a5;
+}
+
+.auth-password-control { position: relative; }
+.auth-password-control .tilework-input { padding-inline-end: 3.5rem; }
+.auth-password-control .auth-password-toggle {
+  position: absolute;
+  inset: 1px 1px 1px auto;
+  width: 48px;
+  min-height: 0;
+  padding: 0;
+}
+
+.auth-password-toggle:focus-visible { outline-offset: -3px; }
+.auth-body .task-form > .tilework-button {
+  --tw-accent-fill: #005c60;
+  justify-self: stretch;
+  min-height: clamp(46px, 6.4vh, 60px);
+  font-size: clamp(1rem, 1.4vw, 1.22rem);
+}
+
+.auth-body .auth-switch {
+  margin-top: 12px;
+  margin-inline-start: -.625rem;
+  padding-inline: .625rem;
+  color: var(--pine);
+  font-size: clamp(.98rem, 1.35vw, 1.2rem);
+  text-align: start;
+  white-space: normal;
+}
+
+.auth-switch:hover { text-decoration: underline; text-underline-offset: .18em; }
+.auth-still-life { display: none; }
+
+.staff-access--setup .auth-brand { margin-bottom: clamp(30px, 6vh, 64px); }
+.staff-access--setup .auth-body h1 { margin-bottom: 18px; }
+.staff-access--setup .auth-body h1:focus { outline: none; }
+.staff-access--setup .auth-body > p {
+  margin: 0 0 24px;
+  max-width: 38ch;
+  line-height: 1.55;
+}
+.staff-access--setup .task-form,
+.staff-access--setup .task-form > fieldset { gap: 15px; }
+.staff-access--setup .tilework-input { min-height: 44px; }
+.setup-steps {
+  display: grid;
+  gap: 12px;
+  border-block: 1px solid #ccd5d6;
+  margin: 0 0 24px;
+  padding: 16px 0 16px 1.45rem;
+}
+.setup-steps li::marker { color: var(--pine); font-weight: 650; }
+.auth-body .setup-continue {
+  width: 100%;
+  min-height: 52px;
+  justify-content: space-between;
+  font-size: clamp(1rem, 1.4vw, 1.22rem);
+}
+.setup-verified { display: flex; align-items: center; gap: 8px; color: var(--pine); margin: 0; }
+.setup-field-help { margin-top: -8px; }
+.workspace-onboarding { display: grid; gap: 12px; margin-block: 0; padding-inline-start: 1.2rem; }
+
+@media (min-width: 801px) {
+  .staff-access.staff-access--sign-in { grid-template-columns: minmax(0, 46.3fr) minmax(0, 53.7fr); }
+  .auth-panel {
+    width: min(100%, 49rem);
+    align-self: start;
+    margin-block: 0;
+    padding-block: clamp(38px, 11.2vh, 106px) clamp(32px, 6vh, 58px);
+    padding-inline: clamp(36px, 6.8vw, 118px);
+  }
+  .auth-brand {
+    margin-inline-start: clamp(-24px, -1.3vw, -10px);
+    margin-bottom: clamp(48px, 10vh, 100px);
+  }
+  .auth-brand .sm-brand-logo { max-width: 61%; }
+  .auth-workspace-wordmark { font-size: clamp(1.15rem, 2.4vw, 2.5rem); }
+  .auth-body .task-form { gap: clamp(22px, 5vh, 49px); }
+  .auth-still-life {
+    display: block;
+    position: relative;
+    container-type: size;
+    overflow: hidden;
+    background: #cfc3b3;
+  }
+  .auth-still-life::before {
+    /* Show the approved mockup's right-hand photograph, sized to cover this panel. */
+    content: '';
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    width: max(100%, 95.43cqh);
+    aspect-ratio: 898 / 941;
+    transform: translate(-50%, -50%);
+    background: url('../assets/sign-in/quiet-clinical.webp') right center / 186.2% 100% no-repeat;
+  }
+}

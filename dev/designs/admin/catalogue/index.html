@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en-GB">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Catalogue design review · Silver Medical WorkSpace</title>
+    <link rel="stylesheet" href="index.css">
+    <script defer src="catalogue-data.js"></script>
+    <script defer src="index.js"></script>
+  </head>
+  <body>
+    <header class="masthead">
+      <div class="wrap masthead-inner">
+        <span class="wordmark"><img src="../../../../apps/storefront/public/brand/silver-medical-mark.svg" width="29" height="29" alt=""> <span>Work<strong>Space</strong></span></span>
+        <span class="section-name">Design review</span>
+      </div>
+    </header>
+    <main class="wrap">
+      <header class="intro">
+        <div>
+          <p class="section-label">Silver Medical · Commerce</p>
+          <h1>Product catalogue</h1>
+          <p class="intro-description">Compare three layouts for finding, reviewing and editing catalogue records.</p>
+        </div>
+        <div class="dataset" id="dataset" hidden>
+          <span><strong id="sku-count"></strong> sample SKUs</span>
+          <span><strong id="department-count"></strong> departments</span>
+        </div>
+      </header>
+
+      <section class="concepts" aria-label="Catalogue mockups">
+        <a class="concept" href="compact/index.html">
+          <div class="concept-preview preview-compact" aria-hidden="true">
+            <div class="mini-app">
+              <div class="mini-rail"></div>
+              <div class="mini-content">
+                <div class="mini-toolbar"></div>
+                <div class="mini-filters"><i></i><i></i></div>
+                <div class="mini-table" data-preview="compact"></div>
+              </div>
+            </div>
+          </div>
+          <div class="concept-content">
+            <h2>Compact table</h2>
+            <p>Scan a full-width SKU list with separate price and stock columns. Open Edit or More from any row.</p>
+            <span class="open-link">Open compact table <span aria-hidden="true">↗</span></span>
+          </div>
+        </a>
+
+        <a class="concept" href="details/index.html">
+          <div class="concept-preview preview-details" aria-hidden="true">
+            <div class="mini-app">
+              <div class="mini-rail"></div>
+              <div class="mini-content">
+                <div class="mini-toolbar"></div>
+                <div class="mini-filters"><i></i><i></i></div>
+                <div class="mini-split">
+                  <div class="mini-table" data-preview="details"></div>
+                  <div class="mini-aside"><div class="mini-photo"></div><i></i><i></i><b></b></div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="concept-content">
+            <h2>Table with details pane</h2>
+            <p>Select a row to see its image, packaging and actions while keeping your place in the list.</p>
+            <span class="open-link">Open details pane <span aria-hidden="true">↗</span></span>
+          </div>
+        </a>
+
+        <a class="concept" href="families/index.html">
+          <div class="concept-preview preview-families" aria-hidden="true">
+            <div class="mini-app">
+              <div class="mini-rail"></div>
+              <div class="mini-content">
+                <div class="mini-toolbar"></div>
+                <div class="mini-filters"><i></i><i></i></div>
+                <div class="mini-families">
+                  <div class="mini-family"><b>⌄</b><i></i><span>4 variants</span></div>
+                  <div class="mini-table" data-preview="families"></div>
+                  <div class="mini-family"><b>›</b><i></i><span>2 variants</span></div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="concept-content">
+            <h2>Grouped by product family</h2>
+            <p>Expand a family to compare variants, pack sizes, prices and stock together.</p>
+            <span class="open-link">Open product families <span aria-hidden="true">↗</span></span>
+          </div>
+        </a>
+      </section>
+
+      <footer class="notes">
+        <p>All three prototypes use the same sample records. Changes made in a preview are temporary.</p>
+        <a href="../../../../assets/catalogue/photo-demo/catalogue.json">Product photo credits</a>
+      </footer>
+    </main>
+  </body>
+</html>

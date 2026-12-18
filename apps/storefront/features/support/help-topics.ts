@@ -34,7 +34,7 @@ export const helpTopics = {
   terms: {
     title: 'Terms of the demo', summary: 'Understand how the preview catalogue and checkout work.',
     sections: [
-      { title: 'A preview of the store', body: 'Silver Medical showcases a proposed medical-supplies shopping experience. Catalogue descriptions, prices, stock, delivery estimates, tax calculations and service options are illustrative.' },
+      { title: 'A preview of the store', body: 'SilverMedical showcases a proposed medical-supplies shopping experience. Catalogue descriptions, prices, stock, delivery estimates, tax calculations and service options are illustrative.' },
       { title: 'Demo transactions', body: 'The payment, verification, professional review and delivery steps simulate a shopping journey. Use the sample payment information shown at checkout. Completing an order creates a local demonstration record.' },
       { title: 'Commercial information', body: 'Live selling will require confirmed operator and contact details, approved product records and the terms for the actual destination and order. This demo provides no route to purchase real products.' },
     ],

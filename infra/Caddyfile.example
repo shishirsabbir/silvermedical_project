@@ -1,0 +1,27 @@
+# Substitute domains owned by the seller on an authorised host.
+shop.example.test {
+	encode zstd gzip
+	@staff path /api/v1/admin/* /api/v1/staff/*
+	handle @staff {
+		respond 404
+	}
+	handle /api/v1/* {
+		reverse_proxy 127.0.0.1:4100
+	}
+	handle {
+		reverse_proxy 127.0.0.1:3000
+	}
+}
+
+staff.example.test {
+	encode zstd gzip
+	header X-Robots-Tag "noindex, nofollow"
+	handle /api/v1/* {
+		reverse_proxy 127.0.0.1:4100
+	}
+	handle {
+		root * /srv/silvermedical/current/apps/admin/dist
+		try_files {path} /index.html
+		file_server
+	}
+}

@@ -126,7 +126,7 @@ export function Journal() {
                 <p className="edit-eyebrow">{guide.label}</p>
                 <h3>{guide.title}</h3>
                 <p>{guide.summary}</p>
-                <Link className="edit-link" href={'/journal/' + guide.id} aria-label={'Read ' + guide.title}>Read the guide</Link>
+                <Link className="edit-link" href={'/journal/' + guide.id} aria-label={'Read the guide, ' + guide.title}>Read the guide</Link>
               </div>
             </article>
           );
@@ -141,7 +141,7 @@ export function Help() {
     { value: 'search', title: 'How do I find supplies for my practice?', content: 'Start with a department or search for a product name. Narrow the selection using the category filters and compare items by price.' },
     { value: 'save', title: 'Can I save items for another look?', content: 'Use the heart on a product to add it to your saved list. Open Saved in the header to revisit those products while you browse.' },
     { value: 'packs', title: 'Where can I compare pack sizes?', content: 'Pack information appears beneath each product name. Open a product for more detail before adding it to your basket.' },
-    { value: 'orders', title: 'Are these products and prices available to order?', content: 'This storefront uses sample stock and prices. Try a guest or account checkout with a test card, then follow your order through delivery.' },
+    { value: 'orders', title: 'How do I review an order?', content: 'Open your basket and continue to checkout. The order summary shows your items and delivery charges before you continue to payment.' },
   ];
   return (
     <section className="edit-shell edit-help" id="help">

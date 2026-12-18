@@ -1,12 +1,14 @@
 import Link from 'next/link';
 import type { Metadata } from 'next';
+import { redirect } from 'next/navigation';
+import { connected } from '../../features/connected/server';
 import { DemoStart } from '../../features/shell/demo-start';
 import { StoreBreadcrumb } from '../../features/shell/breadcrumb';
 import { WorkflowIcon, type WorkflowIconName } from '../../features/shell/workflow-icon';
 
 export const metadata: Metadata = {
   title: 'Try the store demo', description: 'Explore a sample purchase, demo account and delivery timeline.',
-  openGraph: { title: 'From basket to doorstep · The Silver Edit', url:'/demo', images:[{url:'/brand/identity/shopping-demo-social.jpg',width:1200,height:630,alt:'Silver Medical demo store and emerald parcel'}] },
+  openGraph: { title: 'From basket to doorstep · The Silver Edit', url:'/demo', images:[{url:'/brand/identity/shopping-demo-social.jpg',width:1200,height:630,alt:'SilverMedical demo store and emerald parcel'}] },
   twitter: { card:'summary_large_image', images:['/brand/identity/shopping-demo-social.jpg'] },
 };
 const journeys: { icon: WorkflowIconName; title: string; body: string; label: string; href: string }[] = [
@@ -18,6 +20,7 @@ const journeys: { icon: WorkflowIconName; title: string; body: string; label: st
   { icon: 'return', title: 'Try a return', body: 'Use a delivered sample order to request a return and follow the refund.', label: 'See returns', href: '/help/returns' },
 ];
 export default function DemoPage() {
+  if (connected()) redirect('/shop');
   return <main id="main" className="store-page"><StoreBreadcrumb current="Store demo"/>
     <section className="store-demo-hero"><div><p className="edit-eyebrow">The Silver Edit</p><h1>From basket<br/>to doorstep.</h1><p>Try a complete order with sample details. Orders stay in this browser and payments are simulated.</p><DemoStart/></div>
       <img src="/images/dispatch.webp" alt="An emerald parcel with ivory tissue and a packing insert." width={960} height={720} fetchPriority="high"/></section>

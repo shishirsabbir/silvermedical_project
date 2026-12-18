@@ -1,6 +1,8 @@
 .edit-header-actions a { display: inline-flex; align-items: center; justify-content: center; gap: .4rem; padding: .6rem .35rem; min-height: 44px; font-weight: 650; font-size: .875rem; }
 .edit-header a:focus-visible, .edit-footer a:focus-visible, .edit-header button:focus-visible { outline-color: #d9ecbc; }
 .edit-header .sm-demo-entry { text-decoration: underline; text-underline-offset: .2em; }
+.store-territory {font:inherit;color:inherit;background:transparent;border:1px solid currentColor;padding:.25rem;max-width:10rem;border-radius:.25rem}
+.store-territory option {color:#17352b;background:#fff}
 .edit-preview-links { display: flex; align-items: center; flex-wrap: wrap; column-gap: var(--sm-space-4); }
 .edit-preview-links a { display: inline-flex; align-items: center; min-height: 2rem; }
 .edit-preview-links .edit-design-link { gap: .4rem; font-weight: 650; }

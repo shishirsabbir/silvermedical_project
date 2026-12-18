@@ -1,8 +1,8 @@
 # Applications
 
-The storefront contains the working Next.js homepage and interactive design system. The admin, API and worker directories describe planned application boundaries. See the [development handoff](../docs/development/README.md).
+Run `npm run dev` from the repository root to start all four local processes. The storefront and staff interface use separate browser sessions and share the Fastify API and SQLite database.
 
-- [Storefront](storefront/README.md): public Next.js shopping experience.
-- [Admin](admin/README.md): React staff application.
-- [API](api/README.md): authoritative commerce and access rules.
-- [Worker](worker/README.md): proposed background processing application.
+- [Next.js storefront and Silver Edit component gallery](storefront/README.md)
+- [React staff workspace and Pine & Pearl theme](admin/README.md)
+- [Fastify catalogue, identity and commerce API](api/README.md)
+- [Service email worker and development mailbox](worker/README.md)

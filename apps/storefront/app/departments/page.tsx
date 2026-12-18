@@ -1,18 +1,21 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { DepartmentIcon, departmentIcons } from '@silver-medical/ui/icons';
+import { TaxonomyIcon } from '@silver-medical/ui/taxonomy-icon';
 import { Breadcrumbs } from '@silver-medical/ui/navigation';
 import { BannerPicture } from '../../features/assets/banner-picture';
-import { departmentBanners } from '../../features/assets/banners';
+import { collectionBanners, departmentBanners } from '../../features/assets/banners';
+import { catalogueTaxonomy } from '../../features/connected/server';
 import { BreadcrumbData } from '../../features/catalogue/structured-data';
 import '../../features/catalogue/catalogue.css';
 
 export const metadata: Metadata = {
-  title: 'Shop by department', description: 'Explore the eight Silver Medical departments, from diagnostics and consumables to laboratory equipment.',
+  title: 'Shop by department', description: 'Explore the SilverMedical departments, from diagnostics and consumables to laboratory equipment.',
   alternates: { canonical: '/departments' },
 };
 
-export default function Page() {
+export default async function Page() {
+  const nodes = (await catalogueTaxonomy()).filter(node => node.depth === 0);
   const trail = [{ label: 'Home', href: '/' }, { label: 'Departments', href: '/departments' }];
   return <main className="cat-page cat-wrap" id="main">
     <Breadcrumbs items={trail} /><BreadcrumbData items={trail} />
@@ -21,9 +24,16 @@ export default function Page() {
     <div className="cat-directory-grid">
       {departmentIcons.map(({ id, label }) => {
         const art = departmentBanners.find(item => item.id === id)!;
+        const node = nodes.find(option => option.id === id);
         return <Link key={id} href={'/departments/' + id}><BannerPicture asset={art} alt="" />
-          <span><DepartmentIcon name={id} size={22} />{label}</span></Link>;
+          <span>{node ? <TaxonomyIcon name={node.icon} size={22} /> : <DepartmentIcon name={id} size={22} />}
+            {node?.name ?? label}</span></Link>;
       })}
+      {nodes.filter(node => !departmentIcons.some(option => option.id === node.id)).map(node =>
+        <Link key={node.id} href={'/departments/' + node.slug}><BannerPicture asset={collectionBanners.workspace} alt="" />
+          <span><TaxonomyIcon name={node.icon} size={22} />{node.name}</span>
+        </Link>
+      )}
     </div>
   </main>;
 }

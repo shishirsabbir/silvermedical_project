@@ -1,3 +1,5 @@
-# Contracts
+# Commerce contracts
 
-Reserved for proposed shared API schemas and request/response types. Keep this package browser-safe; exclude secrets, database clients and authoritative server implementation.
+Both UIs import browser-safe TypeScript projections from `@silver-medical/contracts`. [Commerce types](commerce.d.ts) cover products, addresses, quotes, shipments, customer orders and staff-only allocations. The staff product projection includes review metadata. Public projections expose approved fields.
+
+Fastify registers the [checkout request schemas](checkout.mjs) for quotes and order creation. Server-side catalogue, stock and identity checks enforce business rules after the structural checks. Each feature's source and tests cover its remaining route-specific inputs.

@@ -18,6 +18,12 @@
   background: #e5e7e8 url('/images/products.webp') no-repeat;
   background-size: 300% 200%;
 }
+.sm-product-photo--missing {
+  display: grid;
+  place-items: center;
+  background: var(--sm-mint);
+  color: var(--sm-muted);
+}
 .sm-product__open {
   display: block;
   padding: 0;

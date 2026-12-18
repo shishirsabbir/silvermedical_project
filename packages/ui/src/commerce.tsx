@@ -1,7 +1,7 @@
 'use client';
 
-import type { ReactNode } from 'react';
-import { Heart, Plus } from 'lucide-react';
+import { useState, type ReactNode } from 'react';
+import { Heart, ImageOff, Plus } from 'lucide-react';
 import { Button, IconButton, QuantityControl, Select } from './controls';
 import './commerce.css';
 
@@ -11,8 +11,11 @@ export interface Product {
   category: string;
   pack: string;
   price: number;
+  currency?: string;
   art: number;
   image?: string;
+  thumbnail?: string;
+  imageSrcSet?: string;
   tag?: string;
   description?: string;
   spec?: string[];
@@ -20,15 +23,10 @@ export interface Product {
 
 export type SortOrder = 'featured' | 'low' | 'high' | 'az';
 
-const currency = new Intl.NumberFormat('en-GB', {
-  style: 'currency',
-  currency: 'GBP',
-});
-
-export function Price({ amount, caption }: { amount: number; caption?: string }) {
+export function Price({ amount, caption, currency = 'GBP' }: { amount: number; caption?: string; currency?: string }) {
   return (
     <span className="sm-price">
-      <strong>{currency.format(amount)}</strong>
+      <strong>{new Intl.NumberFormat('en-GB', { style: 'currency', currency }).format(amount)}</strong>
       {caption && <small>{caption}</small>}
     </span>
   );
@@ -38,9 +36,22 @@ export function PackInfo({ children }: { children: ReactNode }) {
   return <span className="sm-pack-info">{children}</span>;
 }
 
-export function ProductArt({ index, label, image }: { index: number; label?: string; image?: string }) {
-  if (image) {
-    return <img className="sm-product-photo" src={image} alt={label ?? ''} width={512} height={512} loading="lazy" />;
+export function ProductArt({ index, label, image, thumbnail, imageSrcSet, compact }: {
+  index: number; label?: string; image?: string; thumbnail?: string; imageSrcSet?: string; compact?: boolean;
+}) {
+  const [failed, setFailed] = useState<string>();
+  const [fallback, setFallback] = useState<string>();
+  if (image !== undefined) {
+    if (!image || failed === image) {
+      return <span className="sm-product-photo sm-product-photo--missing" role={label ? 'img' : undefined}
+        aria-label={label ? 'No photo available for ' + label : undefined} aria-hidden={label ? undefined : true}>
+        <ImageOff size={26} strokeWidth={1.4} aria-hidden />
+      </span>;
+    }
+    const candidates = fallback === image ? undefined : imageSrcSet ?? (thumbnail ? thumbnail + ' 200w, ' + image + ' 1280w' : undefined);
+    return <img className="sm-product-photo" src={image} alt={label ?? ''} width={512} height={512}
+      srcSet={candidates} sizes={candidates ? (compact ? '8rem' : '(max-width: 42rem) 45vw, (max-width: 72rem) 36vw, 23rem') : undefined}
+      loading="lazy" decoding="async" onError={() => candidates ? setFallback(image) : setFailed(image)} />;
   }
   const cell = Math.min(5, Math.max(0, Math.floor(index)));
   return (
@@ -62,14 +73,15 @@ interface ProductActions {
   productHref?: string;
   disabledAdd?: boolean;
   disabledSave?: boolean;
+  priceCaption?: string;
   availability?: string;
   onAdd: (id: string) => void;
 }
 
 function ProductListing({
-  product, onQuickView, onAdd, onSave, productHref, disabledAdd, disabledSave, availability, saved = false, compact = false,
+  product, onQuickView, onAdd, onSave, productHref, disabledAdd, disabledSave, availability, priceCaption = 'Sample price', saved = false, compact = false,
 }: ProductActions & { compact?: boolean }) {
-  const art = <ProductArt index={product.art} image={product.image} />;
+  const art = <ProductArt index={product.art} image={product.image} thumbnail={product.thumbnail} imageSrcSet={product.imageSrcSet} compact={compact} />;
   const openLabel = 'View details for ' + product.name + ', ' + product.pack;
   return (
     <article className={compact ? 'sm-product sm-product--list' : 'sm-product sm-product--card'}>
@@ -103,7 +115,7 @@ function ProductListing({
         <PackInfo>{product.pack}</PackInfo>
         {availability && <span className="sm-product__availability">{availability}</span>}
         <div className="sm-product__purchase">
-          <Price amount={product.price} caption="Sample price" />
+          <Price amount={product.price} currency={product.currency} caption={priceCaption} />
           <Button
             className="sm-product__add"
             size="sm"
@@ -180,7 +192,7 @@ export function BasketRow({ product, quantity, onQuantityChange, onRemove }: Bas
             max={99}
             onValueChange={onQuantityChange}
           />
-          <Price amount={product.price * quantity} />
+          <Price amount={product.price * quantity} currency={product.currency} />
         </div>
         <Button className="sm-basket-row__remove" size="sm" variant="ghost" onClick={onRemove}
           aria-label={`Remove ${product.name} from basket`}>Remove</Button>

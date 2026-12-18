@@ -1,0 +1,276 @@
+{
+  "checkedOn": "2026-12-05",
+  "products": [
+    {
+      "sku": "SM-PHOTO-001",
+      "slug": "blue-acoustic-stethoscope",
+      "name": "Blue acoustic stethoscope",
+      "department": "diagnostics",
+      "variant": "Blue tubing",
+      "regime": "device",
+      "route": "device",
+      "kind": "each",
+      "count": 1,
+      "unit": "instrument",
+      "pack": "Single instrument",
+      "pricePence": 2450,
+      "stock": 16,
+      "description": "An acoustic stethoscope with blue tubing and a silver-coloured chestpiece.",
+      "notes": {
+        "finish": "Blue tubing",
+        "configuration": "Single instrument"
+      },
+      "photo": {
+        "title": "Medical stethoscope.jpg",
+        "author": "Tachypnoe",
+        "source": "https://commons.wikimedia.org/wiki/File:Medical_stethoscope.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    },
+    {
+      "sku": "SM-PHOTO-002",
+      "slug": "wrist-digital-blood-pressure-monitor",
+      "name": "Wrist digital blood pressure monitor",
+      "department": "diagnostics",
+      "variant": "Wrist monitor",
+      "regime": "device",
+      "route": "device",
+      "kind": "each",
+      "count": 1,
+      "unit": "monitor",
+      "pack": "Single monitor",
+      "pricePence": 3690,
+      "stock": 9,
+      "description": "A compact wrist monitor with a digital display, shown in its storage case.",
+      "notes": {
+        "display": "Digital",
+        "configuration": "Wrist monitor"
+      },
+      "photo": {
+        "title": "Digital Blood Pressure Monitor.jpg",
+        "author": "Solaris2006",
+        "source": "https://commons.wikimedia.org/wiki/File:Digital_Blood_Pressure_Monitor.jpg",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+      }
+    },
+    {
+      "sku": "SM-PHOTO-003",
+      "slug": "violet-disposable-nitrile-gloves",
+      "name": "Violet disposable nitrile gloves",
+      "department": "consumables",
+      "variant": "Violet ? Medium",
+      "regime": "ppe",
+      "route": "ppe",
+      "kind": "box",
+      "count": 100,
+      "unit": "glove",
+      "pack": "Box of 100 gloves",
+      "pricePence": 645,
+      "stock": 32,
+      "description": "Violet disposable nitrile gloves in a dispenser box.",
+      "notes": {
+        "material": "Nitrile",
+        "size": "Medium",
+        "colour": "Violet"
+      },
+      "photo": {
+        "title": "Nitrile disposable gloves.jpg",
+        "author": "צודק!",
+        "source": "https://commons.wikimedia.org/wiki/File:Nitrile_disposable_gloves.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    },
+    {
+      "sku": "SM-PHOTO-004",
+      "slug": "rolled-gauze-bandage",
+      "name": "Rolled gauze bandage",
+      "department": "wound-care",
+      "variant": "White roll",
+      "regime": "device",
+      "route": "device",
+      "kind": "each",
+      "count": 1,
+      "unit": "roll",
+      "pack": "One roll",
+      "pricePence": 115,
+      "stock": 45,
+      "description": "A white rolled gauze bandage with a woven texture.",
+      "notes": {
+        "format": "Roll",
+        "colour": "White"
+      },
+      "photo": {
+        "title": "Bandage from hospital.jpg",
+        "author": "Bamjos",
+        "source": "https://commons.wikimedia.org/wiki/File:Bandage_from_hospital.jpg",
+        "license": "CC0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
+      }
+    },
+    {
+      "sku": "SM-PHOTO-005",
+      "slug": "metal-mouth-mirror",
+      "name": "Metal dental mouth mirror",
+      "department": "dental",
+      "variant": "Round mirror",
+      "regime": "device",
+      "route": "device",
+      "kind": "each",
+      "count": 1,
+      "unit": "mirror",
+      "pack": "Single mirror",
+      "pricePence": 385,
+      "stock": 24,
+      "description": "A round dental mirror with an angled head and a metal handle.",
+      "notes": {
+        "head": "Round mirror",
+        "handle": "Metal"
+      },
+      "photo": {
+        "title": "Dental Mirror 01.jpg",
+        "author": "AfroBrazilian",
+        "source": "https://commons.wikimedia.org/wiki/File:Dental_Mirror_01.jpg",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      }
+    },
+    {
+      "sku": "SM-PHOTO-006",
+      "slug": "glass-test-tubes",
+      "name": "Glass test tubes",
+      "department": "laboratory",
+      "variant": "Clear glass",
+      "regime": "ordinary",
+      "route": "ordinary_goods",
+      "kind": "pack",
+      "count": 12,
+      "unit": "tube",
+      "pack": "Pack of 12 tubes",
+      "pricePence": 895,
+      "stock": 20,
+      "description": "Clear glass test tubes shown standing in a metal rack. The demo pack contains tubes.",
+      "notes": {
+        "material": "Glass",
+        "contents": "Tubes only"
+      },
+      "photo": {
+        "title": "Test tubes in rack.jpg",
+        "author": "J.N. Eskra",
+        "source": "https://commons.wikimedia.org/wiki/File:Test_tubes_in_rack.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    },
+    {
+      "sku": "SM-PHOTO-007",
+      "slug": "transparent-pet-recovery-collar",
+      "name": "Transparent pet recovery collar",
+      "department": "veterinary",
+      "variant": "Clear cone",
+      "regime": "ordinary",
+      "route": "ordinary_goods",
+      "kind": "each",
+      "count": 1,
+      "unit": "collar",
+      "pack": "One collar",
+      "pricePence": 795,
+      "stock": 14,
+      "description": "A transparent cone-style pet recovery collar, photographed on a dog.",
+      "notes": {
+        "style": "Cone collar",
+        "finish": "Transparent"
+      },
+      "photo": {
+        "title": "Dog wearing Elizabethan collar pet cone.jpg",
+        "author": "Duncan Rawlinson from Vancouver, BC",
+        "source": "https://commons.wikimedia.org/wiki/File:Dog_wearing_Elizabethan_collar_pet_cone.jpg",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+      }
+    },
+    {
+      "sku": "SM-PHOTO-008",
+      "slug": "wall-mounted-sanitiser-dispenser",
+      "name": "Wall-mounted sanitiser dispenser",
+      "department": "infection-control",
+      "variant": "Wall-mounted dispenser",
+      "regime": "ordinary",
+      "route": "ordinary_goods",
+      "kind": "each",
+      "count": 1,
+      "unit": "dispenser",
+      "pack": "One dispenser",
+      "pricePence": 2895,
+      "stock": 11,
+      "description": "A white wall-mounted dispenser. The demo listing is for the dispenser hardware.",
+      "notes": {
+        "mounting": "Wall-mounted",
+        "contents": "Dispenser hardware"
+      },
+      "photo": {
+        "title": "Sanitizer dispenser.jpg",
+        "author": "Stolbovsky",
+        "source": "https://commons.wikimedia.org/wiki/File:Sanitizer_dispenser.jpg",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      }
+    },
+    {
+      "sku": "SM-PHOTO-009",
+      "slug": "manual-wheelchair",
+      "name": "Manual wheelchair",
+      "department": "equipment",
+      "variant": "Black seating",
+      "regime": "device",
+      "route": "device",
+      "kind": "each",
+      "count": 1,
+      "unit": "wheelchair",
+      "pack": "One wheelchair",
+      "pricePence": 18900,
+      "stock": 4,
+      "description": "A manual wheelchair with black seating and large rear wheels.",
+      "notes": {
+        "configuration": "Manual wheelchair",
+        "colour": "Black seating"
+      },
+      "photo": {
+        "title": "Wheelchair Parts (main pic).JPG",
+        "author": "Memasa",
+        "source": "https://commons.wikimedia.org/wiki/File:Wheelchair_Parts_(main_pic).JPG",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      }
+    },
+    {
+      "sku": "SM-PHOTO-010",
+      "slug": "dental-floss-dispenser",
+      "name": "Dental floss dispenser",
+      "department": "dental",
+      "variant": "Pocket dispenser",
+      "regime": "ordinary",
+      "route": "ordinary_goods",
+      "kind": "each",
+      "count": 1,
+      "unit": "dispenser",
+      "pack": "One dispenser",
+      "pricePence": 225,
+      "stock": 30,
+      "description": "Dental floss in a small hinged dispenser.",
+      "notes": {
+        "format": "Hinged dispenser",
+        "configuration": "One dispenser"
+      },
+      "photo": {
+        "title": "Dental Floss.jpg",
+        "author": "Texas Lane",
+        "source": "https://commons.wikimedia.org/wiki/File:Dental_Floss.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    }
+  ]
+}

@@ -1,7 +1,7 @@
 export const sections = [
   { slug: 'overview', title: 'Overview', group: 'Foundations', summary: 'Explore the Silver Edit component library.' },
   { slug: 'brand', title: 'Brand & colour', group: 'Foundations', summary: 'Logo artwork, surfaces and functional colours.' },
-  { slug: 'assets', title: 'Asset library', group: 'Foundations', summary: 'Preview and download the photography, department icons and brand artwork used across Silver Medical.' },
+  { slug: 'assets', title: 'Asset library', group: 'Foundations', summary: 'Preview and download the photography, department icons and brand artwork used across SilverMedical.' },
   { slug: 'typography', title: 'Type & spacing', group: 'Foundations', summary: 'A serif for editorial moments and a sans serif for working interfaces.' },
   { slug: 'actions', title: 'Buttons & links', group: 'Components', summary: 'Primary actions, secondary actions, links and icon buttons.' },
   { slug: 'forms', title: 'Form controls', group: 'Components', summary: 'Collect input, search the catalogue and choose a value.' },

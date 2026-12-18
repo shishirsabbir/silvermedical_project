@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>WorkSpace redesign · Silver Medical</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#workspace-main">Skip to content</a>
+  <div class="shell">
+    <aside>
+      <a class="brand" href="#overview">
+        <img src="../../../apps/storefront/public/brand/silver-medical-mark.svg" width="32" height="32" alt="">
+        <span>Work<strong>Space</strong></span>
+      </a>
+      <nav aria-label="WorkSpace views">
+        <a href="#overview" data-tab="overview">Overview</a>
+        <a href="#catalogue" data-tab="catalogue">Product catalogue</a>
+        <a href="#delivery" data-tab="delivery">Delivery settings</a>
+      </nav>
+      <div class="profile"><span aria-hidden="true">SM</span><strong>WorkSpace administrator</strong></div>
+    </aside>
+    <div class="workspace">
+      <div class="topbar">
+        <p id="breadcrumbs">WorkSpace</p>
+        <div><span class="preview">Design preview</span><button class="button" type="button" id="open-search">Search WorkSpace</button></div>
+      </div>
+      <main id="workspace-main" tabindex="-1">
+        <section id="overview-view" aria-labelledby="overview-heading">
+          <header class="page-heading">
+            <h1 id="overview-heading">Operations overview</h1>
+            <button class="button" id="refresh-queues">Refresh queues</button>
+          </header>
+          <div class="section-heading"><h2>Needs attention</h2><p id="queue-feedback" role="status"></p></div>
+          <div class="queues" id="queue-list"></div>
+        </section>
+        <section id="catalogue-view" aria-labelledby="catalogue-heading" hidden>
+          <header class="page-heading">
+            <h1 id="catalogue-heading">Product catalogue</h1>
+            <div class="actions"><button class="button" type="button" id="import-products">Import CSV</button><button class="button primary" type="button" id="new-product">Add product</button></div>
+          </header>
+          <div class="panel catalogue">
+            <div class="filters">
+              <label>Search catalogue<input type="search" id="query" placeholder="Name or SKU"></label>
+              <label>Department<select id="department"><option value="">All departments</option><option>Human</option><option>Dental</option><option>Veterinary</option></select></label>
+              <label>Publication status<select id="status"><option value="">All statuses</option><option>Approved</option><option>Draft</option><option>On hold</option></select></label>
+              <button class="button" id="clear-filters">Clear filters</button>
+            </div>
+            <div class="table-wrap">
+              <table>
+                <thead><tr>
+                  <th scope="col"><button type="button" data-sort="name">Product ▾</button></th>
+                  <th scope="col"><button type="button" data-sort="price">Price ▾</button></th>
+                  <th scope="col"><button type="button" data-sort="stock">Stock ▾</button></th>
+                  <th scope="col">Publication</th><th scope="col">Actions</th>
+                </tr></thead>
+                <tbody id="product-rows"></tbody>
+              </table>
+            </div>
+            <footer class="table-footer">
+              <p id="catalogue-count" role="status"></p>
+              <label>Rows per page<select id="page-size"><option>4</option><option>8</option><option>16</option></select></label>
+              <div class="actions"><button class="button" id="previous" aria-label="Previous page">‹</button><span id="catalogue-page"></span><button class="button" id="next" aria-label="Next page">›</button></div>
+            </footer>
+          </div>
+        </section>
+        <section id="delivery-view" aria-labelledby="delivery-heading" hidden>
+          <header class="page-heading"><h1 id="delivery-heading">Delivery settings</h1></header>
+          <div class="settings">
+            <nav class="panel settings-rail" aria-label="Delivery settings sections">
+              <a href="#delivery" aria-current="page">Delivery services</a>
+              <button id="jump-history" type="button">Review history</button>
+            </nav>
+            <div class="settings-content">
+              <div id="delivery-groups"></div>
+              <section class="panel history" id="delivery-history" tabindex="-1" aria-labelledby="history-heading">
+                <h2 id="history-heading">Delivery review history</h2>
+                <div id="history-records"></div>
+              </section>
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
+  </div>
+  <dialog id="dialog" aria-labelledby="dialog-title">
+    <form id="dialog-form">
+      <header><h2 id="dialog-title"></h2><button type="button" class="dismiss" id="close-dialog" aria-label="Close">×</button></header>
+      <div id="dialog-body"></div>
+      <footer class="actions" id="dialog-actions"><button type="button" class="button" id="cancel-dialog">Cancel</button><button type="submit" class="button primary" id="dialog-submit"></button></footer>
+    </form>
+  </dialog>
+</body>
+</html>

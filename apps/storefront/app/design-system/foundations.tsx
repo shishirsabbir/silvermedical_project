@@ -23,11 +23,11 @@ export function BrandExamples() {
     }
   }
   return <>
-    <Specimen title="Logo artwork" description="Use the full wordmark in a header and the silver emblem in a compact placement." usage={'<BrandLogo variant="reversed" size={180} />'}>
+    <Specimen title="Logo artwork" description="Use the SilverMedical wordmark in headers and the approved silver-on-green emblem in square placements." usage={'<BrandLogo variant="reversed" size={180} />'}>
       <div className="lib-lockups">
         <div><BrandLogo size={188}/><span>Light surfaces</span></div>
         <div><BrandLogo size={188} variant="reversed"/><span>Dark surfaces</span></div>
-        <div><BrandLogo size={54} variant="mark"/><span>Compact mark</span></div>
+        <div><BrandLogo size={72} variant="tile"/><span>Approved emblem</span></div>
         <div><BrandLogo size={90} variant="stacked"/><span>Stacked signature</span></div>
       </div>
     </Specimen>

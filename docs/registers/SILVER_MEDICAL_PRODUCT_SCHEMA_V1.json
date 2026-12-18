@@ -1,0 +1,2029 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Silver Medical catalogue exchange v1",
+  "description": "Internal catalogue data contract. Catalogue references are resolved against the import and current catalogue by application validation.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schemaVersion",
+    "skus"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "const": "1.0.0"
+    },
+    "sources": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/source"
+      },
+      "minItems": 0,
+      "uniqueItems": true
+    },
+    "parties": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/party"
+      },
+      "minItems": 0,
+      "uniqueItems": true
+    },
+    "categories": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/category"
+      },
+      "minItems": 0,
+      "uniqueItems": true
+    },
+    "templates": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/template"
+      },
+      "minItems": 0,
+      "uniqueItems": true
+    },
+    "families": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/family"
+      },
+      "minItems": 0,
+      "uniqueItems": true
+    },
+    "skus": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/skuRevision"
+      },
+      "minItems": 0,
+      "uniqueItems": true
+    },
+    "supplyLanes": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/supply"
+      },
+      "minItems": 0,
+      "uniqueItems": true
+    },
+    "documents": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/document"
+      },
+      "minItems": 0,
+      "uniqueItems": true
+    },
+    "listings": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/listing"
+      },
+      "minItems": 0,
+      "uniqueItems": true
+    },
+    "relationships": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/relation"
+      },
+      "minItems": 0,
+      "uniqueItems": true
+    },
+    "eligibility": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/eligibility"
+      },
+      "minItems": 0,
+      "uniqueItems": true
+    },
+    "offers": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/offer"
+      },
+      "minItems": 0,
+      "uniqueItems": true
+    }
+  },
+  "$defs": {
+    "source": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "kind",
+        "checkedOn",
+        "title",
+        "locator",
+        "access"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9]*(?:[-_.][a-z0-9]+)*$",
+          "maxLength": 96
+        },
+        "kind": {
+          "enum": [
+            "manufacturer",
+            "supplier",
+            "physical_label",
+            "regulator",
+            "standards_body",
+            "internal_review"
+          ]
+        },
+        "checkedOn": {
+          "type": "string",
+          "format": "date"
+        },
+        "title": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 200
+        },
+        "locator": {
+          "type": "string",
+          "format": "uri"
+        },
+        "access": {
+          "enum": [
+            "public",
+            "internal",
+            "restricted"
+          ]
+        },
+        "issuerId": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9]*(?:[-_.][a-z0-9]+)*$",
+          "maxLength": 96
+        }
+      }
+    },
+    "party": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "name",
+        "roles"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9]*(?:[-_.][a-z0-9]+)*$",
+          "maxLength": 96
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 200
+        },
+        "roles": {
+          "type": "array",
+          "items": {
+            "enum": [
+              "brand_owner",
+              "manufacturer",
+              "supplier",
+              "importer",
+              "representative",
+              "service_provider"
+            ]
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        }
+      }
+    },
+    "family": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "brandName",
+        "modelName",
+        "manufacturerId",
+        "primaryCategoryId"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9]*(?:[-_.][a-z0-9]+)*$",
+          "maxLength": 96
+        },
+        "brandName": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 200
+        },
+        "modelName": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 200
+        },
+        "manufacturerId": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9]*(?:[-_.][a-z0-9]+)*$",
+          "maxLength": 96
+        },
+        "primaryCategoryId": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9]*(?:[-_.][a-z0-9]+)*$",
+          "maxLength": 96
+        },
+        "additionalCategoryIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9]*(?:[-_.][a-z0-9]+)*$",
+            "maxLength": 96
+          },
+          "minItems": 0,
+          "uniqueItems": true
+        },
+        "specialtyIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9]*(?:[-_.][a-z0-9]+)*$",
+            "maxLength": 96
+          },
+          "minItems": 0,
+          "uniqueItems": true
+        }
+      }
+    },
+    "category": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "label",
+        "templateId"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9]*(?:[-_.][a-z0-9]+)*$",
+          "maxLength": 96
+        },
+        "parentId": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9]*(?:[-_.][a-z0-9]+)*$",
+          "maxLength": 96
+        },
+        "label": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 200
+        },
+        "templateId": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9]*(?:[-_.][a-z0-9]+)*$",
+          "maxLength": 96
+        }
+      }
+    },
+    "attributeDefinition": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "key",
+        "label",
+        "valueType",
+        "role",
+        "filterable",
+        "comparable",
+        "requiredForPublish"
+      ],
+      "properties": {
+        "key": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9]*(?:[-_.][a-z0-9]+)*$",
+          "maxLength": 96
+        },
+        "label": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 200
+        },
+        "valueType": {
+          "enum": [
+            "text",
+            "enum",
+            "boolean",
+            "integer",
+            "decimal",
+            "measurement",
+            "range"
+          ]
+        },
+        "unit": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9]*(?:[-_.][a-z0-9]+)*$",
+          "maxLength": 96
+        },
+        "allowedValues": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 200
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "role": {
+          "enum": [
+            "variant_axis",
+            "specification"
+          ]
+        },
+        "filterable": {
+          "type": "boolean"
+        },
+        "comparable": {
+          "type": "boolean"
+        },
+        "requiredForPublish": {
+          "type": "boolean"
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "valueType": {
+                "const": "enum"
+              }
+            }
+          },
+          "then": {
+            "required": [
+              "allowedValues"
+            ]
+          },
+          "else": {
+            "not": {
+              "required": [
+                "allowedValues"
+              ]
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "valueType": {
+                "enum": [
+                  "measurement",
+                  "range"
+                ]
+              }
+            }
+          },
+          "then": {
+            "required": [
+              "unit"
+            ]
+          },
+          "else": {
+            "not": {
+              "required": [
+                "unit"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    "template": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "revision",
+        "attributes"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9]*(?:[-_.][a-z0-9]+)*$",
+          "maxLength": 96
+        },
+        "revision": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 9007199254740991
+        },
+        "attributes": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/attributeDefinition"
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        }
+      }
+    },
+    "attributeValue": {
+      "oneOf": [
+        {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 600
+        },
+        {
+          "type": "boolean"
+        },
+        {
+          "type": "integer",
+          "minimum": -9007199254740991,
+          "maximum": 9007199254740991
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "decimal"
+          ],
+          "properties": {
+            "decimal": {
+              "type": "string",
+              "pattern": "^-?(0|[1-9][0-9]*)(\\.[0-9]+)?$",
+              "maxLength": 32
+            }
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "decimal",
+            "unit"
+          ],
+          "properties": {
+            "decimal": {
+              "type": "string",
+              "pattern": "^-?(0|[1-9][0-9]*)(\\.[0-9]+)?$",
+              "maxLength": 32
+            },
+            "unit": {
+              "type": "string",
+              "pattern": "^[a-z][a-z0-9]*(?:[-_.][a-z0-9]+)*$",
+              "maxLength": 96
+            }
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "min",
+            "max",
+            "unit"
+          ],
+          "properties": {
+            "min": {
+              "type": "string",
+              "pattern": "^-?(0|[1-9][0-9]*)(\\.[0-9]+)?$",
+              "maxLength": 32
+            },
+            "max": {
+              "type": "string",
+              "pattern": "^-?(0|[1-9][0-9]*)(\\.[0-9]+)?$",
+              "maxLength": 32
+            },
+            "unit": {
+              "type": "string",
+              "pattern": "^[a-z][a-z0-9]*(?:[-_.][a-z0-9]+)*$",
+              "maxLength": 96
+            }
+          }
+        }
+      ]
+    },
+    "attribute": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "key",
+        "value",
+        "sourceIds"
+      ],
+      "properties": {
+        "key": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9]*(?:[-_.][a-z0-9]+)*$",
+          "maxLength": 96
+        },
+        "value": {
+          "$ref": "#/$defs/attributeValue"
+        },
+        "sourceIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9]*(?:[-_.][a-z0-9]+)*$",
+            "maxLength": 96
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        }
+      }
+    },
+    "identifier": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "type",
+        "value",
+        "sourceIds",
+        "verification"
+      ],
+      "properties": {
+        "type": {
+          "enum": [
+            "gtin",
+            "mpn",
+            "udi_di",
+            "basic_udi_di",
+            "local_trade_code"
+          ]
+        },
+        "value": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 160
+        },
+        "issuerId": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9]*(?:[-_.][a-z0-9]+)*$",
+          "maxLength": 96
+        },
+        "market": {
+          "type": "string",
+          "pattern": "^(?:[A-Z]{2}|[a-z][a-z0-9-]{0,63})$"
+        },
+        "scheme": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 80
+        },
+        "sourceIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9]*(?:[-_.][a-z0-9]+)*$",
+            "maxLength": 96
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "verification": {
+          "enum": [
+            "reported",
+            "verified",
+            "disputed"
+          ]
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "type": {
+                "const": "gtin"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "value": {
+                "type": "string",
+                "pattern": "^(?:[0-9]{8}|[0-9]{12,14})$"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "type": {
+                "const": "mpn"
+              }
+            }
+          },
+          "then": {
+            "required": [
+              "issuerId"
+            ]
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "type": {
+                "enum": [
+                  "udi_di",
+                  "basic_udi_di",
+                  "local_trade_code"
+                ]
+              }
+            }
+          },
+          "then": {
+            "required": [
+              "scheme"
+            ]
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "type": {
+                "const": "local_trade_code"
+              }
+            }
+          },
+          "then": {
+            "required": [
+              "market"
+            ]
+          }
+        }
+      ]
+    },
+    "component": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "sku",
+        "quantity"
+      ],
+      "properties": {
+        "sku": {
+          "type": "string",
+          "pattern": "^[A-Z0-9][A-Z0-9._-]{0,79}$"
+        },
+        "quantity": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 9007199254740991
+        }
+      }
+    },
+    "pack": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "level",
+        "configuration"
+      ],
+      "properties": {
+        "level": {
+          "enum": [
+            "each",
+            "pair",
+            "pack",
+            "box",
+            "case",
+            "kit",
+            "pallet",
+            "other"
+          ]
+        },
+        "configuration": {
+          "enum": [
+            "single_item",
+            "homogeneous_pack",
+            "assortment"
+          ]
+        },
+        "quantity": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 9007199254740991
+        },
+        "unit": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9]*(?:[-_.][a-z0-9]+)*$",
+          "maxLength": 96
+        },
+        "child": {
+          "$ref": "#/$defs/component"
+        },
+        "components": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/component"
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "compositionEvidenceIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9]*(?:[-_.][a-z0-9]+)*$",
+            "maxLength": 96
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "assembly": {
+          "enum": [
+            "manufacturer_sealed",
+            "store_assembled"
+          ]
+        }
+      },
+      "oneOf": [
+        {
+          "properties": {
+            "configuration": {
+              "const": "single_item"
+            },
+            "quantity": {
+              "const": 1
+            }
+          },
+          "required": [
+            "unit",
+            "quantity"
+          ],
+          "not": {
+            "anyOf": [
+              {
+                "required": [
+                  "child"
+                ]
+              },
+              {
+                "required": [
+                  "components"
+                ]
+              },
+              {
+                "required": [
+                  "assembly"
+                ]
+              },
+              {
+                "required": [
+                  "compositionEvidenceIds"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "properties": {
+            "configuration": {
+              "const": "homogeneous_pack"
+            }
+          },
+          "oneOf": [
+            {
+              "required": [
+                "quantity",
+                "unit"
+              ],
+              "not": {
+                "required": [
+                  "child"
+                ]
+              }
+            },
+            {
+              "required": [
+                "child"
+              ],
+              "not": {
+                "anyOf": [
+                  {
+                    "required": [
+                      "quantity"
+                    ]
+                  },
+                  {
+                    "required": [
+                      "unit"
+                    ]
+                  }
+                ]
+              }
+            }
+          ],
+          "not": {
+            "anyOf": [
+              {
+                "required": [
+                  "components"
+                ]
+              },
+              {
+                "required": [
+                  "assembly"
+                ]
+              },
+              {
+                "required": [
+                  "compositionEvidenceIds"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "properties": {
+            "configuration": {
+              "const": "assortment"
+            }
+          },
+          "required": [
+            "assembly",
+            "components",
+            "compositionEvidenceIds"
+          ],
+          "not": {
+            "anyOf": [
+              {
+                "required": [
+                  "child"
+                ]
+              },
+              {
+                "required": [
+                  "quantity"
+                ]
+              },
+              {
+                "required": [
+                  "unit"
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "inventoryPolicy": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "method",
+        "tracking",
+        "expiryTracking",
+        "deliveryProfileId"
+      ],
+      "properties": {
+        "method": {
+          "enum": [
+            "own_stock",
+            "shared_stock",
+            "assemble_on_order",
+            "quote_only"
+          ]
+        },
+        "stockItemId": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9]*(?:[-_.][a-z0-9]+)*$",
+          "maxLength": 96
+        },
+        "unitsPerSellablePack": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 9007199254740991
+        },
+        "tracking": {
+          "enum": [
+            "quantity",
+            "lot",
+            "serial",
+            "lot_and_serial"
+          ]
+        },
+        "expiryTracking": {
+          "type": "boolean"
+        },
+        "minimumShelfLifeDaysOnDelivery": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        },
+        "storageProfileId": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9]*(?:[-_.][a-z0-9]+)*$",
+          "maxLength": 96
+        },
+        "deliveryProfileId": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9]*(?:[-_.][a-z0-9]+)*$",
+          "maxLength": 96
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "method": {
+                "enum": [
+                  "own_stock",
+                  "shared_stock"
+                ]
+              }
+            }
+          },
+          "then": {
+            "required": [
+              "stockItemId",
+              "unitsPerSellablePack"
+            ]
+          },
+          "else": {
+            "not": {
+              "anyOf": [
+                {
+                  "required": [
+                    "stockItemId"
+                  ]
+                },
+                {
+                  "required": [
+                    "unitsPerSellablePack"
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        {
+          "if": {
+            "required": [
+              "minimumShelfLifeDaysOnDelivery"
+            ]
+          },
+          "then": {
+            "properties": {
+              "expiryTracking": {
+                "const": true
+              }
+            }
+          }
+        }
+      ]
+    },
+    "dimensions": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "lengthMm",
+        "widthMm",
+        "heightMm",
+        "weightG"
+      ],
+      "properties": {
+        "lengthMm": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 9007199254740991
+        },
+        "widthMm": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 9007199254740991
+        },
+        "heightMm": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 9007199254740991
+        },
+        "weightG": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 9007199254740991
+        }
+      }
+    },
+    "skuRevision": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "sku",
+        "revision",
+        "familyId",
+        "templateRevision",
+        "status",
+        "identifiers",
+        "attributes",
+        "pack",
+        "inventoryPolicy"
+      ],
+      "properties": {
+        "sku": {
+          "type": "string",
+          "pattern": "^[A-Z0-9][A-Z0-9._-]{0,79}$"
+        },
+        "revision": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 9007199254740991
+        },
+        "familyId": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9]*(?:[-_.][a-z0-9]+)*$",
+          "maxLength": 96
+        },
+        "templateRevision": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 9007199254740991
+        },
+        "status": {
+          "enum": [
+            "draft",
+            "review",
+            "active",
+            "held",
+            "retired"
+          ]
+        },
+        "identifiers": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/identifier"
+          },
+          "minItems": 0,
+          "uniqueItems": true
+        },
+        "attributes": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/attribute"
+          },
+          "minItems": 0,
+          "uniqueItems": true
+        },
+        "pack": {
+          "$ref": "#/$defs/pack"
+        },
+        "inventoryPolicy": {
+          "$ref": "#/$defs/inventoryPolicy"
+        },
+        "shippingPackage": {
+          "$ref": "#/$defs/dimensions"
+        },
+        "serviceProfileId": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9]*(?:[-_.][a-z0-9]+)*$",
+          "maxLength": 96
+        },
+        "sourceIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9]*(?:[-_.][a-z0-9]+)*$",
+            "maxLength": 96
+          },
+          "minItems": 0,
+          "uniqueItems": true
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "status": {
+                "const": "active"
+              }
+            }
+          },
+          "then": {
+            "required": [
+              "sourceIds"
+            ],
+            "properties": {
+              "sourceIds": {
+                "minItems": 1
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "inventoryPolicy": {
+                "properties": {
+                  "method": {
+                    "const": "assemble_on_order"
+                  }
+                }
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "pack": {
+                "properties": {
+                  "configuration": {
+                    "const": "assortment"
+                  },
+                  "assembly": {
+                    "const": "store_assembled"
+                  }
+                },
+                "required": [
+                  "assembly"
+                ]
+              }
+            }
+          }
+        }
+      ]
+    },
+    "skuVersionRef": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "sku",
+        "revision"
+      ],
+      "properties": {
+        "sku": {
+          "type": "string",
+          "pattern": "^[A-Z0-9][A-Z0-9._-]{0,79}$"
+        },
+        "revision": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 9007199254740991
+        }
+      }
+    },
+    "supply": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "item",
+        "supplierId",
+        "supplierCode",
+        "markets",
+        "supplierPackQty",
+        "sourceIds",
+        "status"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9]*(?:[-_.][a-z0-9]+)*$",
+          "maxLength": 96
+        },
+        "item": {
+          "$ref": "#/$defs/skuVersionRef"
+        },
+        "supplierId": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9]*(?:[-_.][a-z0-9]+)*$",
+          "maxLength": 96
+        },
+        "supplierCode": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 160
+        },
+        "markets": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^(?:[A-Z]{2}|[a-z][a-z0-9-]{0,63})$"
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "supplierPackQty": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 9007199254740991
+        },
+        "orderMultiple": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 9007199254740991
+        },
+        "receiptDeliveryProfileId": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9]*(?:[-_.][a-z0-9]+)*$",
+          "maxLength": 96
+        },
+        "sourceIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9]*(?:[-_.][a-z0-9]+)*$",
+            "maxLength": 96
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "status": {
+          "enum": [
+            "pending",
+            "approved",
+            "held",
+            "denied"
+          ]
+        }
+      }
+    },
+    "document": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "type",
+        "documentRevision",
+        "items",
+        "markets",
+        "language",
+        "sourceId",
+        "visibility",
+        "status"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9]*(?:[-_.][a-z0-9]+)*$",
+          "maxLength": 96
+        },
+        "type": {
+          "enum": [
+            "label",
+            "ifu",
+            "sds",
+            "datasheet",
+            "declaration",
+            "certificate",
+            "authorisation",
+            "warranty",
+            "instructions",
+            "media_rights",
+            "other"
+          ]
+        },
+        "documentRevision": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 120
+        },
+        "items": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/skuVersionRef"
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "markets": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^(?:[A-Z]{2}|[a-z][a-z0-9-]{0,63})$"
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "language": {
+          "type": "string",
+          "pattern": "^[a-zA-Z]{2,8}(?:-[a-zA-Z0-9]{1,8})*$",
+          "maxLength": 48
+        },
+        "issuedOn": {
+          "type": "string",
+          "format": "date"
+        },
+        "validUntil": {
+          "type": "string",
+          "format": "date"
+        },
+        "sourceId": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9]*(?:[-_.][a-z0-9]+)*$",
+          "maxLength": 96
+        },
+        "assetId": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9]*(?:[-_.][a-z0-9]+)*$",
+          "maxLength": 96
+        },
+        "visibility": {
+          "enum": [
+            "internal",
+            "public",
+            "entitled"
+          ]
+        },
+        "status": {
+          "enum": [
+            "pending",
+            "approved",
+            "held",
+            "denied"
+          ]
+        }
+      }
+    },
+    "asset": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "kind",
+        "altText",
+        "role",
+        "sourceIds",
+        "rightsEvidenceIds"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9]*(?:[-_.][a-z0-9]+)*$",
+          "maxLength": 96
+        },
+        "kind": {
+          "enum": [
+            "image",
+            "video"
+          ]
+        },
+        "altText": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 300
+        },
+        "role": {
+          "enum": [
+            "main",
+            "pack_label",
+            "scale",
+            "detail",
+            "variant",
+            "other"
+          ]
+        },
+        "sourceIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9]*(?:[-_.][a-z0-9]+)*$",
+            "maxLength": 96
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "rightsEvidenceIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9]*(?:[-_.][a-z0-9]+)*$",
+            "maxLength": 96
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        }
+      }
+    },
+    "listing": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "item",
+        "market",
+        "locale",
+        "slug",
+        "title",
+        "status"
+      ],
+      "properties": {
+        "item": {
+          "$ref": "#/$defs/skuVersionRef"
+        },
+        "market": {
+          "type": "string",
+          "pattern": "^(?:[A-Z]{2}|[a-z][a-z0-9-]{0,63})$"
+        },
+        "locale": {
+          "type": "string",
+          "pattern": "^[a-zA-Z]{2,8}(?:-[a-zA-Z0-9]{1,8})*$",
+          "maxLength": 48
+        },
+        "slug": {
+          "type": "string",
+          "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$",
+          "maxLength": 120
+        },
+        "title": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 200
+        },
+        "summary": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 500
+        },
+        "description": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 12000
+        },
+        "searchAliases": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 120
+          },
+          "minItems": 0,
+          "uniqueItems": true
+        },
+        "assets": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/asset"
+          },
+          "minItems": 0,
+          "uniqueItems": true
+        },
+        "documentIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9]*(?:[-_.][a-z0-9]+)*$",
+            "maxLength": 96
+          },
+          "minItems": 0,
+          "uniqueItems": true
+        },
+        "status": {
+          "enum": [
+            "pending",
+            "approved",
+            "held",
+            "denied"
+          ]
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "status": {
+                "const": "approved"
+              }
+            }
+          },
+          "then": {
+            "required": [
+              "summary",
+              "assets"
+            ],
+            "properties": {
+              "assets": {
+                "minItems": 1,
+                "contains": {
+                  "properties": {
+                    "role": {
+                      "const": "main"
+                    },
+                    "kind": {
+                      "const": "image"
+                    }
+                  }
+                },
+                "minContains": 1,
+                "maxContains": 1
+              }
+            }
+          }
+        }
+      ]
+    },
+    "relationTarget": {
+      "oneOf": [
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "item"
+          ],
+          "properties": {
+            "item": {
+              "$ref": "#/$defs/skuVersionRef"
+            }
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "manufacturerId",
+            "modelRef"
+          ],
+          "properties": {
+            "manufacturerId": {
+              "type": "string",
+              "pattern": "^[a-z][a-z0-9]*(?:[-_.][a-z0-9]+)*$",
+              "maxLength": 96
+            },
+            "modelRef": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 160
+            },
+            "modelRevision": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 120
+            }
+          }
+        }
+      ]
+    },
+    "relation": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "from",
+        "relation",
+        "target",
+        "sourceIds",
+        "status"
+      ],
+      "properties": {
+        "from": {
+          "$ref": "#/$defs/skuVersionRef"
+        },
+        "relation": {
+          "enum": [
+            "compatible_with",
+            "requires_adapter",
+            "requires_consumable",
+            "replaces",
+            "accessory_for"
+          ]
+        },
+        "target": {
+          "$ref": "#/$defs/relationTarget"
+        },
+        "conditions": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 800
+        },
+        "sourceIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9]*(?:[-_.][a-z0-9]+)*$",
+            "maxLength": 96
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "status": {
+          "enum": [
+            "pending",
+            "approved",
+            "held",
+            "denied"
+          ]
+        }
+      }
+    },
+    "regulatoryProfile": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "route",
+        "assessmentSourceIds"
+      ],
+      "properties": {
+        "route": {
+          "enum": [
+            "device",
+            "ivd",
+            "ppe",
+            "biocide",
+            "medicine",
+            "ordinary_goods"
+          ]
+        },
+        "classCode": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 100
+        },
+        "intendedUse": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 1200
+        },
+        "intendedUsers": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9]*(?:[-_.][a-z0-9]+)*$",
+            "maxLength": 96
+          },
+          "minItems": 0,
+          "uniqueItems": true
+        },
+        "roleAssignments": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "partyId",
+              "role"
+            ],
+            "properties": {
+              "partyId": {
+                "type": "string",
+                "pattern": "^[a-z][a-z0-9]*(?:[-_.][a-z0-9]+)*$",
+                "maxLength": 96
+              },
+              "role": {
+                "enum": [
+                  "manufacturer",
+                  "importer",
+                  "distributor",
+                  "representative",
+                  "responsible_person",
+                  "other"
+                ]
+              }
+            }
+          },
+          "minItems": 0,
+          "uniqueItems": true
+        },
+        "evidenceIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9]*(?:[-_.][a-z0-9]+)*$",
+            "maxLength": 96
+          },
+          "minItems": 0,
+          "uniqueItems": true
+        },
+        "assessmentSourceIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9]*(?:[-_.][a-z0-9]+)*$",
+            "maxLength": 96
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        }
+      }
+    },
+    "buyer": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "type",
+        "entitlementIds"
+      ],
+      "properties": {
+        "type": {
+          "enum": [
+            "consumer",
+            "business",
+            "professional",
+            "institution"
+          ]
+        },
+        "entitlementIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9]*(?:[-_.][a-z0-9]+)*$",
+            "maxLength": 96
+          },
+          "minItems": 0,
+          "uniqueItems": true
+        }
+      }
+    },
+    "eligibility": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "item",
+        "market",
+        "supplyLaneId",
+        "buyer",
+        "channel",
+        "listing",
+        "sale",
+        "profiles"
+      ],
+      "properties": {
+        "item": {
+          "$ref": "#/$defs/skuVersionRef"
+        },
+        "market": {
+          "type": "string",
+          "pattern": "^(?:[A-Z]{2}|[a-z][a-z0-9-]{0,63})$"
+        },
+        "supplyLaneId": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9]*(?:[-_.][a-z0-9]+)*$",
+          "maxLength": 96
+        },
+        "buyer": {
+          "$ref": "#/$defs/buyer"
+        },
+        "channel": {
+          "enum": [
+            "storefront",
+            "assisted_sales",
+            "google_free_listings",
+            "google_shopping_ads",
+            "other_feed"
+          ]
+        },
+        "listing": {
+          "enum": [
+            "pending",
+            "approved",
+            "held",
+            "denied"
+          ]
+        },
+        "sale": {
+          "enum": [
+            "pending",
+            "approved",
+            "held",
+            "denied"
+          ]
+        },
+        "statusReason": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 800
+        },
+        "profiles": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/regulatoryProfile"
+          },
+          "minItems": 0,
+          "uniqueItems": true
+        },
+        "reviewerId": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9]*(?:[-_.][a-z0-9]+)*$",
+          "maxLength": 96
+        },
+        "reviewedOn": {
+          "type": "string",
+          "format": "date"
+        },
+        "reviewDueOn": {
+          "type": "string",
+          "format": "date"
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "anyOf": [
+              {
+                "properties": {
+                  "listing": {
+                    "const": "approved"
+                  }
+                }
+              },
+              {
+                "properties": {
+                  "sale": {
+                    "const": "approved"
+                  }
+                }
+              }
+            ]
+          },
+          "then": {
+            "required": [
+              "reviewerId",
+              "reviewedOn"
+            ],
+            "properties": {
+              "profiles": {
+                "minItems": 1
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "anyOf": [
+              {
+                "properties": {
+                  "listing": {
+                    "enum": [
+                      "held",
+                      "denied"
+                    ]
+                  }
+                }
+              },
+              {
+                "properties": {
+                  "sale": {
+                    "enum": [
+                      "held",
+                      "denied"
+                    ]
+                  }
+                }
+              }
+            ]
+          },
+          "then": {
+            "required": [
+              "statusReason"
+            ]
+          }
+        }
+      ]
+    },
+    "priceTier": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "minPacks",
+        "netMinor"
+      ],
+      "properties": {
+        "minPacks": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 9007199254740991
+        },
+        "netMinor": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        }
+      }
+    },
+    "offer": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "item",
+        "market",
+        "buyer",
+        "priceListId",
+        "currency",
+        "taxProfileId",
+        "minPacks",
+        "orderMultiple",
+        "startsAt",
+        "status",
+        "checkoutMode",
+        "stockCondition"
+      ],
+      "properties": {
+        "item": {
+          "$ref": "#/$defs/skuVersionRef"
+        },
+        "market": {
+          "type": "string",
+          "pattern": "^(?:[A-Z]{2}|[a-z][a-z0-9-]{0,63})$"
+        },
+        "buyer": {
+          "$ref": "#/$defs/buyer"
+        },
+        "priceListId": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9]*(?:[-_.][a-z0-9]+)*$",
+          "maxLength": 96
+        },
+        "currency": {
+          "type": "string",
+          "pattern": "^[A-Z]{3}$"
+        },
+        "taxProfileId": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9]*(?:[-_.][a-z0-9]+)*$",
+          "maxLength": 96
+        },
+        "netMinor": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        },
+        "minPacks": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 9007199254740991
+        },
+        "orderMultiple": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 9007199254740991
+        },
+        "tiers": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/priceTier"
+          },
+          "minItems": 0,
+          "uniqueItems": true
+        },
+        "startsAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "endsAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "status": {
+          "enum": [
+            "draft",
+            "active",
+            "ended"
+          ]
+        },
+        "checkoutMode": {
+          "enum": [
+            "online",
+            "quote_only"
+          ]
+        },
+        "allocationPolicyId": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9]*(?:[-_.][a-z0-9]+)*$",
+          "maxLength": 96
+        },
+        "stockCondition": {
+          "enum": [
+            "standard",
+            "short_dated"
+          ]
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "checkoutMode": {
+                "const": "online"
+              }
+            }
+          },
+          "then": {
+            "required": [
+              "netMinor"
+            ]
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "stockCondition": {
+                "const": "short_dated"
+              }
+            }
+          },
+          "then": {
+            "required": [
+              "allocationPolicyId"
+            ],
+            "properties": {
+              "checkoutMode": {
+                "const": "online"
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

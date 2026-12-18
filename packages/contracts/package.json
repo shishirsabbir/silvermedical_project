@@ -1,0 +1,14 @@
+{
+  "name": "@silver-medical/contracts",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": { "types": "./commerce.d.ts" },
+    "./checkout": "./checkout.mjs",
+    "./money": "./money.mjs",
+    "./catalogue-authoring": "./catalogue-authoring.mjs",
+    "./media-project": "./media-project.mjs",
+    "./taxonomy": "./taxonomy.mjs"
+  }
+}

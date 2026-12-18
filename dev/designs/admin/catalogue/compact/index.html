@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Compact catalogue · Silver Medical WorkSpace</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="../catalogue-data.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#catalogue">Skip to catalogue</a>
+  <aside class="sidebar">
+    <a class="wordmark" href="../index.html" aria-label="WorkSpace mockups">
+      <img src="../../../../../apps/storefront/public/brand/silver-medical-mark.svg" width="33" height="33" alt="">
+      <span>Work<strong>Space</strong></span>
+    </a>
+    <nav aria-label="Catalogue views" class="side-nav">
+      <p>Commerce</p>
+      <button type="button" data-view="">Product catalogue</button>
+      <button type="button" data-view="Draft">Draft products</button>
+      <button type="button" data-view="On hold">Products on hold</button>
+    </nav>
+    <a class="compare-link" href="../index.html"><span aria-hidden="true">←</span> Compare layouts</a>
+  </aside>
+
+  <main id="catalogue" class="workspace" tabindex="-1">
+    <div class="top-bar">
+      <p class="breadcrumb">Commerce <span aria-hidden="true">/</span> <strong>Catalogue</strong></p>
+      <a class="compare-link narrow-compare" href="../index.html">Compare layouts</a>
+      <span class="prototype-label">Design preview</span>
+    </div>
+    <div class="content">
+      <header class="page-heading">
+        <div>
+          <h1>Product catalogue</h1>
+        </div>
+        <div class="page-actions">
+          <button class="button" type="button" id="import-products"><span class="upload-icon" aria-hidden="true">↑</span> Import CSV</button>
+          <button class="button primary" type="button" id="add-product"><span class="plus-icon" aria-hidden="true">+</span> Add product</button>
+        </div>
+      </header>
+
+      <section class="catalogue-panel" aria-label="Catalogue records">
+        <div class="filters">
+          <label class="field search-field" for="catalogue-search">
+            <span>Search catalogue</span>
+            <span class="search-control">
+              <span class="search-icon" aria-hidden="true"></span>
+              <input id="catalogue-search" type="search" placeholder="Product name or SKU" autocomplete="off">
+            </span>
+          </label>
+          <label class="field" for="category-filter">
+            <span>Category</span>
+            <select id="category-filter"><option value="">All categories</option></select>
+          </label>
+          <label class="field" for="status-filter">
+            <span>Publication status</span>
+            <select id="status-filter">
+              <option value="">All statuses</option>
+              <option>Approved</option>
+              <option>Draft</option>
+              <option>On hold</option>
+            </select>
+          </label>
+          <label class="field mobile-sort" for="mobile-sort">
+            <span>Sort by</span>
+            <select id="mobile-sort">
+              <option value="">Catalogue order</option>
+              <option value="name:1">Name A–Z</option>
+              <option value="name:-1">Name Z–A</option>
+              <option value="price:1">Price low to high</option>
+              <option value="price:-1">Price high to low</option>
+              <option value="stock:1">Stock low to high</option>
+              <option value="stock:-1">Stock high to low</option>
+            </select>
+          </label>
+          <button class="button clear-button" type="button" id="clear-filters" disabled>Clear filters</button>
+        </div>
+
+        <div class="table-container">
+          <table role="table" aria-label="Products">
+            <thead role="rowgroup">
+              <tr role="row">
+                <th scope="col" role="columnheader" data-sort-column="name">
+                  <button type="button" class="sort-control" data-sort="name">Product <span aria-hidden="true"></span></button>
+                </th>
+                <th scope="col" role="columnheader" data-sort-column="price">
+                  <button type="button" class="sort-control" data-sort="price">Price <span aria-hidden="true"></span></button>
+                </th>
+                <th scope="col" role="columnheader" data-sort-column="stock">
+                  <button type="button" class="sort-control" data-sort="stock">Stock <span aria-hidden="true"></span></button>
+                </th>
+                <th scope="col" role="columnheader">Publication</th>
+                <th scope="col" role="columnheader" class="actions-heading">Actions</th>
+              </tr>
+            </thead>
+            <tbody role="rowgroup" id="product-rows"></tbody>
+          </table>
+          <p class="empty" id="empty-results" hidden>No products match the current filters.</p>
+          <noscript><p class="empty">Enable JavaScript to browse the sample catalogue.</p></noscript>
+        </div>
+
+        <footer class="catalogue-footer">
+          <p id="result-count" aria-live="polite"></p>
+          <nav class="pagination" aria-label="Catalogue pages">
+            <button type="button" class="button pager" id="previous-page" aria-label="Previous page">‹</button>
+            <span id="page-count"></span>
+            <button type="button" class="button pager" id="next-page" aria-label="Next page">›</button>
+          </nav>
+        </footer>
+      </section>
+      <p class="notice" id="change-status" role="status" hidden></p>
+    </div>
+  </main>
+
+  <div id="product-actions" class="product-menu" popover aria-label="Product actions">
+    <button type="button" data-action="images">Product images</button>
+    <button type="button" data-action="review">Review status</button>
+    <button type="button" data-action="receive">Receive stock</button>
+    <button type="button" data-action="files">Product files</button>
+  </div>
+
+  <dialog id="product-dialog" aria-labelledby="dialog-title">
+    <form method="dialog" id="dialog-form">
+      <header class="dialog-heading">
+        <h2 id="dialog-title"></h2>
+        <button type="button" class="close-button" id="dialog-close" aria-label="Close">×</button>
+      </header>
+      <div id="dialog-fields"></div>
+      <footer class="dialog-actions">
+        <button type="button" class="button" id="dialog-cancel">Cancel</button>
+        <button type="submit" class="button primary" id="dialog-submit"></button>
+      </footer>
+    </form>
+  </dialog>
+
+  <template id="product-row">
+    <tr role="row">
+      <td role="cell" class="identity-cell">
+        <div class="product-identity">
+          <span class="thumbnail"><img width="48" height="48" alt=""></span>
+          <div class="identity-copy">
+            <strong class="product-name"></strong>
+            <span class="product-meta"><span class="sku"></span><span class="pack"></span></span>
+          </div>
+        </div>
+      </td>
+      <td role="cell" class="price-cell">
+        <span class="mobile-label" aria-hidden="true">Price</span>
+        <span class="price"></span>
+      </td>
+      <td role="cell" class="stock-cell">
+        <span class="mobile-label" aria-hidden="true">Stock</span>
+        <strong class="stock-count"></strong>
+        <span class="stock-status"></span>
+      </td>
+      <td role="cell" class="status-cell">
+        <span class="mobile-label" aria-hidden="true">Publication</span>
+        <span class="status-badge"></span>
+      </td>
+      <td role="cell" class="actions-cell">
+        <div class="row-actions">
+          <button type="button" class="button edit-button">Edit</button>
+          <button type="button" class="button more-button" popovertarget="product-actions" aria-controls="product-actions" aria-expanded="false">
+            <span aria-hidden="true">···</span>
+          </button>
+        </div>
+      </td>
+    </tr>
+  </template>
+</body>
+</html>

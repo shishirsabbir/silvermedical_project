@@ -27,6 +27,7 @@ export function parseFilters(values: SearchValues) {
   return {
     q: read('q').slice(0, 120), stock: option('stock', stockOptions),
     access: option('access', accessOptions), sort: option('sort', sortOptions),
+    taxonomy: /^[a-z0-9-]{1,80}$/.test(read('taxonomy')) ? read('taxonomy') : '',
     page: Number.isSafeInteger(wantedPage) && wantedPage > 0 ? wantedPage : 1,
   };
 }
@@ -35,7 +36,7 @@ export type CatalogueFilters = ReturnType<typeof parseFilters>;
 
 export function listingUrl(path: string, filters: CatalogueFilters, page = 1) {
   const query = new URLSearchParams();
-  for (const key of ['q', 'stock', 'access', 'sort'] as const) {
+  for (const key of ['taxonomy', 'q', 'stock', 'access', 'sort'] as const) {
     if (filters[key]) query.set(key, filters[key]);
   }
   if (page > 1) query.set('page', String(page));

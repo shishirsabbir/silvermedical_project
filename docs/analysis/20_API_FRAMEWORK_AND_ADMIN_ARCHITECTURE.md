@@ -1,5 +1,7 @@
 # API Framework and Admin Architecture
 
+Decision update, 30 November 2026. The user selected Fastify directly for the API. The current plan uses SQLite during local development and PostgreSQL in staging and production. The comparison below preserves the options considered in November. [Current completion plan](../plans/SILVER_MEDICAL_25_DAY_COMPLETION_PLAN.md) · [Decision log](../../memory/DECISIONS.md)
+
 Discussion recommendation dated 8 November 2026. The user confirmed Next.js, a regular React admin, PostgreSQL and Hostinger hosting. The API framework remains undecided. No application implementation has started.
 
 9 November expansion: the [detailed technical specification](../plans/UK_MEDICAL_ECOMMERCE_TECHNICAL_SPECIFICATION.md) now provides the proposed end-to-end design, identity/session policies, API examples, domain model, transactional workflows, measurable SEO/performance targets and 39 acceptance requirements. The [designed PDF](../../deliverables/pdf/UK_MEDICAL_ECOMMERCE_TECHNICAL_SPECIFICATION.pdf) is the technical review edition. Better Auth, pg-boss, Sharp and the numerical policies are new recommendations requiring a pilot; they do not convert the framework proposals here into accepted selections. Dated technical evidence is in [TECHNICAL_SPEC_SOURCES.json](../registers/TECHNICAL_SPEC_SOURCES.json).

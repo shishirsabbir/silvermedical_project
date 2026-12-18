@@ -1,4 +1,5 @@
 import type { Product } from '@silver-medical/ui/commerce';
+import type { ProductRow } from '@silver-medical/contracts';
 import { departmentIcons, type DepartmentIconId } from '@silver-medical/ui/icons';
 import { products } from '../home/products';
 
@@ -7,10 +8,17 @@ export interface CatalogueProduct extends Product {
   sku: string;
   stock: number;
   professional: boolean;
-  department: DepartmentIconId;
+  department: string;
+  manufacturerRef?: string;
+  requiredEntitlement?:string;
+  documents?:{id:string;filename:string;url:string}[];
   family: string;
   variant: string;
   image: string;
+  images?: ProductRow['images'];
+  productData?: ProductRow['productData'];
+  descriptionContent?: ProductRow['descriptionContent'];
+  buying?: ProductRow['buying'];
   publication: 'sample' | 'approved';
   shoppingFeedApproved: boolean;
 }
@@ -66,6 +74,10 @@ export const catalogue: CatalogueProduct[] = [...products, smallGloves].map(prod
     publication: 'sample', shoppingFeedApproved: false,
   };
 });
+
+export function departmentName(slug:string) {
+  return departmentIcons.find(item=>item.id===slug)?.label ?? slug.replaceAll('-', ' ').replace(/^./,letter=>letter.toUpperCase());
+}
 
 export function getProduct(id: string) {
   return catalogue.find(product => product.id === id);

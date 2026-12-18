@@ -14,15 +14,16 @@ from playwright.sync_api import sync_playwright
 
 ROOT = Path(__file__).resolve().parents[2]
 PUBLIC = ROOT / "apps" / "storefront" / "public"
-IDENTITY = PUBLIC / "brand" / "identity"
+BRAND = PUBLIC / "brand"
+IDENTITY = BRAND / "identity"
 FONTS = PUBLIC / "fonts"
-EMERALD = "#082f26"
+EMERALD = "#0d2d23"
 SVG_NS = "http://www.w3.org/2000/svg"
 ET.register_namespace("", SVG_NS)
 
 
 def original(filename, viewbox, x, y, width, height, *, flat=False):
-    svg = ET.parse(PUBLIC / "brand" / filename).getroot()
+    svg = ET.parse(BRAND / filename).getroot()
     svg.attrib = {
         "viewBox": viewbox, "x": str(x), "y": str(y),
         "width": str(width), "height": str(height),
@@ -34,13 +35,13 @@ def original(filename, viewbox, x, y, width, height, *, flat=False):
 
 
 def icon(*, maskable=False, favicon=False):
-    # The safe area uses the mark's optical centre and leaves space for OS masks.
-    inset = 12 if maskable else 0
+    # The square uses the padding from the approved mark. Give OS masks extra room.
+    inset = 12 if maskable else 5
     mark = original("silver-medical-mark.svg", "-4.076 -0.548 120 120",
                     inset, inset, 120 - 2 * inset, 120 - 2 * inset, flat=favicon)
     radius = 23 if favicon else 0
     return f'''<svg xmlns="{SVG_NS}" width="120" height="120" viewBox="0 0 120 120">
-  <title>Silver Medical</title>
+  <title>SilverMedical silver emblem on dark green</title>
   <rect width="120" height="120" rx="{radius}" fill="{EMERALD}"/>
   {mark}
 </svg>'''
@@ -63,7 +64,7 @@ def social_art():
     emblem = original("silver-medical-mark.svg", "-4.076 -0.548 120 120",
                       707, 77, 480, 480)
     return f'''<svg xmlns="{SVG_NS}" width="1200" height="630" viewBox="0 0 1200 630">
-  <title>The Silver Edit from Silver Medical UK</title>
+  <title>The Silver Edit from SilverMedical</title>
   <defs>
     <style>{typefaces}</style>
     <linearGradient id="paper" x2="1" y2="1" gradientUnits="objectBoundingBox">
@@ -113,11 +114,15 @@ def render(page, svg, width, height, *, transparent=False):
 
 def main():
     IDENTITY.mkdir(exist_ok=True, parents=True)
+    tile = icon()
     favicon = icon(favicon=True)
+    (BRAND / "silvermedical-tile.svg").write_text(tile, encoding="utf-8")
     (IDENTITY / "favicon.svg").write_text(favicon, encoding="utf-8")
     with sync_playwright() as playwright:
         browser = playwright.chromium.launch()
         page = browser.new_page(device_scale_factor=1)
+        export = render(page, tile, 2048, 2048)
+        export.convert("RGB").save(BRAND / "silvermedical-tile-2048.png", optimize=True)
         browser_mark = render(page, favicon, 512, 512, transparent=True)
         browser_mark.save(PUBLIC / "favicon.ico", sizes=[(16, 16), (32, 32), (48, 48)])
         for name, size, maskable in [

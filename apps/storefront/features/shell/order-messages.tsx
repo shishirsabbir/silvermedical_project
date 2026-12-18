@@ -26,7 +26,7 @@ export function OrderMessages({ orderId }: { orderId?: string }) {
   return <div className="store-mail">
     <Select label="Message" value={selected} onChange={e => setChoice(e.target.value as Message)}
       options={available.map(value => ({ value, label: messages[value].title }))}/>
-    <article><img className="store-mail-banner" src="/brand/identity/service-email-header.png" width={900} height={150} alt="Silver Medical UK"/>
+    <article><img className="store-mail-banner" src="/brand/identity/service-email-header.png" width={900} height={150} alt="SilverMedical"/>
       <div className="store-mail-body"><p className="edit-eyebrow">{order.reference}</p><h2>{message.subject}</h2><p>{message.lead}</p>
         <ul>{order.lines.map(line => <li key={line.id}><span>{line.name} × {line.quantity}</span><strong>{money(line.unitPence * line.quantity)}</strong></li>)}</ul>
         <p>{deliveryMethods[order.delivery].label} · {money(order.deliveryPence)}</p>

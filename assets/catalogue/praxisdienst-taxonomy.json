@@ -1,0 +1,3975 @@
+{
+  "checkedOn": "2026-12-06",
+  "sourceScope": "Public English-language Praxisdienst shop navigation for Human, Dental and Veterinary",
+  "departments": [
+    {
+      "sourceDepartment": "Human",
+      "sourceUrl": "https://www.praxisdienst.com/",
+      "name": "Human",
+      "icon": "firstAid",
+      "nodes": [
+        {
+          "depth": 1,
+          "name": "Infusion/Injection",
+          "icon": "syringe",
+          "sourceUrl": "https://www.praxisdienst.com/infusion-injection/"
+        },
+        {
+          "depth": 2,
+          "name": "Needles",
+          "icon": "subcategory",
+          "sourceUrl": "https://www.praxisdienst.com/infusion-injection/needles/"
+        },
+        {
+          "depth": 3,
+          "name": "Single-Use Needles",
+          "icon": "subcategory",
+          "sourceUrl": "https://www.praxisdienst.com/infusion-injection/needles/single-use-needles/"
+        },
+        {
+          "depth": 3,
+          "name": "Dispensing Pins",
+          "icon": "subcategory",
+          "sourceUrl": "https://www.praxisdienst.com/infusion-injection/needles/dispensing-pins/"
+        },
+        {
+          "depth": 3,
+          "name": "Irrigation Cannulae",
+          "icon": "syringe",
+          "sourceLabel": "Irrigation Cannulas",
+          "sourceUrl": "https://www.praxisdienst.com/infusion-injection/needles/irrigation-cannulas/"
+        },
+        {
+          "depth": 3,
+          "name": "Safety Needles",
+          "icon": "subcategory",
+          "sourceUrl": "https://www.praxisdienst.com/infusion-injection/needles/safety-needles/"
+        },
+        {
+          "depth": 3,
+          "name": "Venepuncture & Butterfly Needles",
+          "icon": "syringe",
+          "sourceLabel": "Venipuncture and Butterfly Needles",
+          "sourceUrl": "https://www.praxisdienst.com/infusion-injection/needles/venipuncture-and-butterfly-needles/"
+        },
+        {
+          "depth": 3,
+          "name": "IV Cannulae, Catheters & Stylets",
+          "icon": "syringe",
+          "sourceLabel": "IV Cannulas, Catheters & Stylets",
+          "sourceUrl": "https://www.praxisdienst.com/infusion-injection/needles/iv-cannulas-catheters-stylets/"
+        },
+        {
+          "depth": 2,
+          "name": "Syringes & Pens",
+          "icon": "syringe",
+          "sourceLabel": "Syringes",
+          "sourceUrl": "https://www.praxisdienst.com/infusion-injection/syringes/"
+        },
+        {
+          "depth": 3,
+          "name": "Disposable Syringes",
+          "icon": "syringe",
+          "sourceUrl": "https://www.praxisdienst.com/infusion-injection/syringes/disposable-syringes/"
+        },
+        {
+          "depth": 3,
+          "name": "Fine-Dose Syringes",
+          "icon": "syringe",
+          "sourceLabel": "Fine Dosage Syringes",
+          "sourceUrl": "https://www.praxisdienst.com/infusion-injection/syringes/fine-dosage-syringes/"
+        },
+        {
+          "depth": 3,
+          "name": "Insulin Pens",
+          "icon": "syringe",
+          "sourceUrl": "https://www.praxisdienst.com/infusion-injection/syringes/insulin-pens/"
+        },
+        {
+          "depth": 2,
+          "name": "Blood Collection",
+          "icon": "syringe",
+          "sourceUrl": "https://www.praxisdienst.com/infusion-injection/blood-collection/"
+        },
+        {
+          "depth": 3,
+          "name": "Phlebotomy",
+          "icon": "syringe",
+          "sourceUrl": "https://www.praxisdienst.com/infusion-injection/blood-collection/phlebotomy/"
+        },
+        {
+          "depth": 3,
+          "name": "Blood Collection Tubes",
+          "icon": "syringe",
+          "sourceUrl": "https://www.praxisdienst.com/infusion-injection/blood-collection/blood-collection-tubes/"
+        },
+        {
+          "depth": 3,
+          "name": "Blood Sedimentation Racks",
+          "icon": "syringe",
+          "sourceUrl": "https://www.praxisdienst.com/infusion-injection/blood-collection/blood-sedimentation-racks/"
+        },
+        {
+          "depth": 3,
+          "name": "Capillary Tubes",
+          "icon": "medication",
+          "sourceUrl": "https://www.praxisdienst.com/infusion-injection/blood-collection/capillary-tubes/"
+        },
+        {
+          "depth": 2,
+          "name": "Infusion & Transfusion Supplies",
+          "icon": "syringe",
+          "sourceLabel": "Infusions/Transfusions",
+          "sourceUrl": "https://www.praxisdienst.com/infusion-injection/infusions-transfusions/"
+        },
+        {
+          "depth": 3,
+          "name": "Drip Stands",
+          "icon": "syringe",
+          "sourceUrl": "https://www.praxisdienst.com/infusion-injection/infusions-transfusions/drip-stands/"
+        },
+        {
+          "depth": 3,
+          "name": "Infusion Sets & Accessories",
+          "icon": "syringe",
+          "sourceUrl": "https://www.praxisdienst.com/infusion-injection/infusions-transfusions/infusion-sets-accessories/"
+        },
+        {
+          "depth": 3,
+          "name": "Ampoule Openers",
+          "icon": "medication",
+          "sourceUrl": "https://www.praxisdienst.com/infusion-injection/infusions-transfusions/ampoule-openers/"
+        },
+        {
+          "depth": 3,
+          "name": "Sharps Bins",
+          "icon": "infection",
+          "sourceUrl": "https://www.praxisdienst.com/infusion-injection/infusions-transfusions/sharps-bins/"
+        },
+        {
+          "depth": 3,
+          "name": "Infusion Solutions",
+          "icon": "syringe",
+          "sourceUrl": "https://www.praxisdienst.com/infusion-injection/infusions-transfusions/infusion-solutions/"
+        },
+        {
+          "depth": 3,
+          "name": "Tourniquets",
+          "icon": "syringe",
+          "sourceUrl": "https://www.praxisdienst.com/infusion-injection/infusions-transfusions/tourniquets/"
+        },
+        {
+          "depth": 3,
+          "name": "Transfusion Sets & Blood Bags",
+          "icon": "syringe",
+          "sourceUrl": "https://www.praxisdienst.com/infusion-injection/infusions-transfusions/transfusion-sets-blood-bags/"
+        },
+        {
+          "depth": 3,
+          "name": "Chemotherapy",
+          "icon": "syringe",
+          "sourceUrl": "https://www.praxisdienst.com/infusion-injection/infusions-transfusions/chemotherapy/"
+        },
+        {
+          "depth": 3,
+          "name": "Port Catheters",
+          "icon": "veterinary",
+          "sourceUrl": "https://www.praxisdienst.com/infusion-injection/infusions-transfusions/port-catheters/"
+        },
+        {
+          "depth": 1,
+          "name": "Dressing Material",
+          "icon": "bandage",
+          "sourceUrl": "https://www.praxisdienst.com/dressing-material/"
+        },
+        {
+          "depth": 2,
+          "name": "Bandages & Wound Dressings",
+          "icon": "bandage",
+          "sourceLabel": "Bandage Material",
+          "sourceUrl": "https://www.praxisdienst.com/dressing-material/bandage-material/"
+        },
+        {
+          "depth": 3,
+          "name": "Moist Wound Treatment",
+          "icon": "bandage",
+          "sourceUrl": "https://www.praxisdienst.com/dressing-material/bandage-material/moist-wound-treatment/"
+        },
+        {
+          "depth": 3,
+          "name": "Swabs & Compresses",
+          "icon": "bandage",
+          "sourceUrl": "https://www.praxisdienst.com/dressing-material/bandage-material/swabs-compresses/"
+        },
+        {
+          "depth": 3,
+          "name": "Elastic Bandages",
+          "icon": "bandage",
+          "sourceUrl": "https://www.praxisdienst.com/dressing-material/bandage-material/elastic-bandages/"
+        },
+        {
+          "depth": 3,
+          "name": "Cohesive & Conforming Bandages",
+          "icon": "bandage",
+          "sourceUrl": "https://www.praxisdienst.com/dressing-material/bandage-material/cohesive-conforming-bandages/"
+        },
+        {
+          "depth": 3,
+          "name": "Tubular Bandages",
+          "icon": "bandage",
+          "sourceUrl": "https://www.praxisdienst.com/dressing-material/bandage-material/tubular-bandages/"
+        },
+        {
+          "depth": 3,
+          "name": "Orthopaedic Aids",
+          "icon": "bandage",
+          "sourceUrl": "https://www.praxisdienst.com/dressing-material/bandage-material/orthopaedic-aids/"
+        },
+        {
+          "depth": 3,
+          "name": "Padding",
+          "icon": "bandage",
+          "sourceUrl": "https://www.praxisdienst.com/dressing-material/bandage-material/padding/"
+        },
+        {
+          "depth": 3,
+          "name": "Ribbon Gauze",
+          "icon": "bandage",
+          "sourceUrl": "https://www.praxisdienst.com/dressing-material/bandage-material/ribbon-gauze/"
+        },
+        {
+          "depth": 3,
+          "name": "Gauze Balls & Foam Pellets",
+          "icon": "bandage",
+          "sourceUrl": "https://www.praxisdienst.com/dressing-material/bandage-material/gauze-balls-foam-pellets/"
+        },
+        {
+          "depth": 3,
+          "name": "Dressing Sheets",
+          "icon": "bandage",
+          "sourceUrl": "https://www.praxisdienst.com/dressing-material/bandage-material/dressing-sheets/"
+        },
+        {
+          "depth": 3,
+          "name": "Wound Cleansing",
+          "icon": "bandage",
+          "sourceLabel": "Wound Cleaning",
+          "sourceUrl": "https://www.praxisdienst.com/dressing-material/bandage-material/wound-cleaning/"
+        },
+        {
+          "depth": 2,
+          "name": "Wound Closure",
+          "icon": "bandage",
+          "sourceUrl": "https://www.praxisdienst.com/dressing-material/wound-closure/"
+        },
+        {
+          "depth": 3,
+          "name": "Skin Glue & Haemostatic Agents",
+          "icon": "bandage",
+          "sourceUrl": "https://www.praxisdienst.com/dressing-material/wound-closure/skin-glue-haemostatic-agents/"
+        },
+        {
+          "depth": 3,
+          "name": "Skin Staplers",
+          "icon": "bandage",
+          "sourceUrl": "https://www.praxisdienst.com/dressing-material/wound-closure/skin-staplers/"
+        },
+        {
+          "depth": 3,
+          "name": "Sutures",
+          "icon": "bandage",
+          "sourceLabel": "Suture",
+          "sourceUrl": "https://www.praxisdienst.com/dressing-material/wound-closure/suture/"
+        },
+        {
+          "depth": 3,
+          "name": "Steri-Strips",
+          "icon": "bandage",
+          "sourceUrl": "https://www.praxisdienst.com/dressing-material/wound-closure/steri-strips/"
+        },
+        {
+          "depth": 2,
+          "name": "Casting & Splinting",
+          "icon": "bandage",
+          "sourceLabel": "Cast Bandages",
+          "sourceUrl": "https://www.praxisdienst.com/dressing-material/cast-bandages/"
+        },
+        {
+          "depth": 3,
+          "name": "Splints",
+          "icon": "bandage",
+          "sourceUrl": "https://www.praxisdienst.com/dressing-material/cast-bandages/splints/"
+        },
+        {
+          "depth": 3,
+          "name": "Plaster Casts",
+          "icon": "bandage",
+          "sourceUrl": "https://www.praxisdienst.com/dressing-material/cast-bandages/plaster-casts/"
+        },
+        {
+          "depth": 3,
+          "name": "Synthetic Casts",
+          "icon": "bandage",
+          "sourceUrl": "https://www.praxisdienst.com/dressing-material/cast-bandages/synthetic-casts/"
+        },
+        {
+          "depth": 3,
+          "name": "Zinc Paste Bandages",
+          "icon": "bandage",
+          "sourceUrl": "https://www.praxisdienst.com/dressing-material/cast-bandages/zinc-paste-bandages/"
+        },
+        {
+          "depth": 2,
+          "name": "Plasters & Adhesive Dressings",
+          "icon": "bandage",
+          "sourceLabel": "Plasters",
+          "sourceUrl": "https://www.praxisdienst.com/dressing-material/plasters/"
+        },
+        {
+          "depth": 3,
+          "name": "Medical Adhesive Tape",
+          "icon": "bandage",
+          "sourceLabel": "Adhesive Tape",
+          "sourceUrl": "https://www.praxisdienst.com/dressing-material/plasters/adhesive-tape/"
+        },
+        {
+          "depth": 3,
+          "name": "Injection Plasters",
+          "icon": "syringe",
+          "sourceUrl": "https://www.praxisdienst.com/dressing-material/plasters/injection-plasters/"
+        },
+        {
+          "depth": 3,
+          "name": "Adhesive Wound Dressings",
+          "icon": "bandage",
+          "sourceUrl": "https://www.praxisdienst.com/dressing-material/plasters/adhesive-wound-dressings/"
+        },
+        {
+          "depth": 3,
+          "name": "Tapes",
+          "icon": "bandage",
+          "sourceUrl": "https://www.praxisdienst.com/dressing-material/plasters/tapes/"
+        },
+        {
+          "depth": 1,
+          "name": "Hygiene",
+          "icon": "infection",
+          "sourceUrl": "https://www.praxisdienst.com/hygiene/"
+        },
+        {
+          "depth": 2,
+          "name": "Protective Equipment",
+          "icon": "infection",
+          "sourceLabel": "Protective Wear",
+          "sourceUrl": "https://www.praxisdienst.com/hygiene/protective-wear/"
+        },
+        {
+          "depth": 3,
+          "name": "Examination Gloves",
+          "icon": "gloves",
+          "sourceUrl": "https://www.praxisdienst.com/hygiene/protective-wear/examination-gloves/"
+        },
+        {
+          "depth": 3,
+          "name": "Surgical Masks",
+          "icon": "infection",
+          "sourceUrl": "https://www.praxisdienst.com/hygiene/protective-wear/surgical-masks/"
+        },
+        {
+          "depth": 3,
+          "name": "Surgical Gloves",
+          "icon": "gloves",
+          "sourceUrl": "https://www.praxisdienst.com/hygiene/protective-wear/surgical-gloves/"
+        },
+        {
+          "depth": 3,
+          "name": "Surgical Clothing",
+          "icon": "gloves",
+          "sourceUrl": "https://www.praxisdienst.com/hygiene/protective-wear/surgical-clothing/"
+        },
+        {
+          "depth": 3,
+          "name": "Surgical Caps",
+          "icon": "infection",
+          "sourceUrl": "https://www.praxisdienst.com/hygiene/protective-wear/surgical-caps/"
+        },
+        {
+          "depth": 3,
+          "name": "Safety Glasses",
+          "icon": "infection",
+          "sourceUrl": "https://www.praxisdienst.com/hygiene/protective-wear/safety-glasses/"
+        },
+        {
+          "depth": 3,
+          "name": "X-Ray Protective Glasses",
+          "icon": "infection",
+          "sourceUrl": "https://www.praxisdienst.com/hygiene/protective-wear/x-ray-protective-glasses/"
+        },
+        {
+          "depth": 3,
+          "name": "Infection Prevention",
+          "icon": "infection",
+          "sourceUrl": "https://www.praxisdienst.com/hygiene/protective-wear/infection-prevention/"
+        },
+        {
+          "depth": 3,
+          "name": "Infection Protection",
+          "icon": "infection",
+          "sourceUrl": "https://www.praxisdienst.com/hygiene/protective-wear/infection-protection/"
+        },
+        {
+          "depth": 2,
+          "name": "Disinfectants",
+          "icon": "infection",
+          "sourceUrl": "https://www.praxisdienst.com/hygiene/disinfectants/"
+        },
+        {
+          "depth": 3,
+          "name": "Detergent Disinfectant",
+          "icon": "infection",
+          "sourceUrl": "https://www.praxisdienst.com/hygiene/disinfectants/detergent-disinfectant/"
+        },
+        {
+          "depth": 3,
+          "name": "Disinfectant Dispensers",
+          "icon": "infection",
+          "sourceUrl": "https://www.praxisdienst.com/hygiene/disinfectants/disinfectant-dispensers/"
+        },
+        {
+          "depth": 3,
+          "name": "Disinfection Accessories",
+          "icon": "infection",
+          "sourceUrl": "https://www.praxisdienst.com/hygiene/disinfectants/disinfection-accessories/"
+        },
+        {
+          "depth": 3,
+          "name": "Dosing Pumps",
+          "icon": "infection",
+          "sourceUrl": "https://www.praxisdienst.com/hygiene/disinfectants/dosing-pumps/"
+        },
+        {
+          "depth": 3,
+          "name": "Disinfecting Wipes",
+          "icon": "infection",
+          "sourceUrl": "https://www.praxisdienst.com/hygiene/disinfectants/disinfecting-wipes/"
+        },
+        {
+          "depth": 3,
+          "name": "Surface Disinfectants",
+          "icon": "infection",
+          "sourceUrl": "https://www.praxisdienst.com/hygiene/disinfectants/surface-disinfectants/"
+        },
+        {
+          "depth": 3,
+          "name": "Skin Disinfectants",
+          "icon": "infection",
+          "sourceUrl": "https://www.praxisdienst.com/hygiene/disinfectants/skin-disinfectants/"
+        },
+        {
+          "depth": 3,
+          "name": "Hand Sanitiser",
+          "icon": "infection",
+          "sourceUrl": "https://www.praxisdienst.com/hygiene/disinfectants/hand-sanitiser/"
+        },
+        {
+          "depth": 3,
+          "name": "Instrument Disinfection",
+          "icon": "infection",
+          "sourceUrl": "https://www.praxisdienst.com/hygiene/disinfectants/instrument-disinfection/"
+        },
+        {
+          "depth": 2,
+          "name": "Cleaning and Care",
+          "icon": "subcategory",
+          "sourceUrl": "https://www.praxisdienst.com/hygiene/cleaning-and-care/"
+        },
+        {
+          "depth": 3,
+          "name": "Soap Dispensers",
+          "icon": "stock",
+          "sourceUrl": "https://www.praxisdienst.com/hygiene/cleaning-and-care/soap-dispensers/"
+        },
+        {
+          "depth": 3,
+          "name": "Skin Care",
+          "icon": "subcategory",
+          "sourceUrl": "https://www.praxisdienst.com/hygiene/cleaning-and-care/skin-care/"
+        },
+        {
+          "depth": 3,
+          "name": "Ultrasonic Cleaners",
+          "icon": "subcategory",
+          "sourceUrl": "https://www.praxisdienst.com/hygiene/cleaning-and-care/ultrasonic-cleaners/"
+        },
+        {
+          "depth": 3,
+          "name": "Hand Soap & Body Wash",
+          "icon": "subcategory",
+          "sourceUrl": "https://www.praxisdienst.com/hygiene/cleaning-and-care/hand-soap-body-wash/"
+        },
+        {
+          "depth": 3,
+          "name": "Hand Wash Brushes & Wash Gloves",
+          "icon": "gloves",
+          "sourceUrl": "https://www.praxisdienst.com/hygiene/cleaning-and-care/hand-wash-brushes-wash-gloves/"
+        },
+        {
+          "depth": 3,
+          "name": "Biological Cleaners",
+          "icon": "subcategory",
+          "sourceUrl": "https://www.praxisdienst.com/hygiene/cleaning-and-care/biological-cleaners/"
+        },
+        {
+          "depth": 3,
+          "name": "Air Purification & Disinfection",
+          "icon": "infection",
+          "sourceUrl": "https://www.praxisdienst.com/hygiene/cleaning-and-care/air-purification-disinfection/"
+        },
+        {
+          "depth": 2,
+          "name": "Paper Products",
+          "icon": "subcategory",
+          "sourceUrl": "https://www.praxisdienst.com/hygiene/paper-products/"
+        },
+        {
+          "depth": 3,
+          "name": "Incontinence Pants & Pads",
+          "icon": "subcategory",
+          "sourceUrl": "https://www.praxisdienst.com/hygiene/paper-products/incontinence-pants-pads/"
+        },
+        {
+          "depth": 3,
+          "name": "Incontinence Bed Pads",
+          "icon": "subcategory",
+          "sourceUrl": "https://www.praxisdienst.com/hygiene/paper-products/incontinence-bed-pads/"
+        },
+        {
+          "depth": 3,
+          "name": "Couch Rolls",
+          "icon": "equipment",
+          "sourceUrl": "https://www.praxisdienst.com/hygiene/paper-products/couch-rolls/"
+        },
+        {
+          "depth": 3,
+          "name": "Multipurpose Towels & Cellulose Towels",
+          "icon": "subcategory",
+          "sourceUrl": "https://www.praxisdienst.com/hygiene/paper-products/multipurpose-towels-cellulose-towels/"
+        },
+        {
+          "depth": 3,
+          "name": "Paper Towels",
+          "icon": "subcategory",
+          "sourceUrl": "https://www.praxisdienst.com/hygiene/paper-products/paper-towels/"
+        },
+        {
+          "depth": 3,
+          "name": "Toilet Paper",
+          "icon": "subcategory",
+          "sourceUrl": "https://www.praxisdienst.com/hygiene/paper-products/toilet-paper/"
+        },
+        {
+          "depth": 2,
+          "name": "Massage & Wellbeing",
+          "icon": "subcategory",
+          "sourceLabel": "Wellness and Massage",
+          "sourceUrl": "https://www.praxisdienst.com/hygiene/wellness-and-massage/"
+        },
+        {
+          "depth": 3,
+          "name": "Liniments & Embrocations",
+          "icon": "veterinary",
+          "sourceUrl": "https://www.praxisdienst.com/hygiene/wellness-and-massage/liniments-embrocations/"
+        },
+        {
+          "depth": 3,
+          "name": "Massage Oils",
+          "icon": "subcategory",
+          "sourceUrl": "https://www.praxisdienst.com/hygiene/wellness-and-massage/massage-oils/"
+        },
+        {
+          "depth": 3,
+          "name": "Massage Guns",
+          "icon": "subcategory",
+          "sourceUrl": "https://www.praxisdienst.com/hygiene/wellness-and-massage/massage-guns/"
+        },
+        {
+          "depth": 3,
+          "name": "Massage Accessories",
+          "icon": "subcategory",
+          "sourceUrl": "https://www.praxisdienst.com/hygiene/wellness-and-massage/massage-accessories/"
+        },
+        {
+          "depth": 3,
+          "name": "Moor Packs",
+          "icon": "subcategory",
+          "sourceUrl": "https://www.praxisdienst.com/hygiene/wellness-and-massage/moor-packs/"
+        },
+        {
+          "depth": 3,
+          "name": "Bath Oils",
+          "icon": "subcategory",
+          "sourceUrl": "https://www.praxisdienst.com/hygiene/wellness-and-massage/bath-oils/"
+        },
+        {
+          "depth": 3,
+          "name": "Nutritional Drinks",
+          "icon": "subcategory",
+          "sourceUrl": "https://www.praxisdienst.com/hygiene/wellness-and-massage/nutritional-drinks/"
+        },
+        {
+          "depth": 1,
+          "name": "Diagnostics",
+          "icon": "stethoscope",
+          "sourceUrl": "https://www.praxisdienst.com/diagnostics/"
+        },
+        {
+          "depth": 2,
+          "name": "General Diagnostics",
+          "icon": "stethoscope",
+          "sourceUrl": "https://www.praxisdienst.com/diagnostics/general-diagnostics/"
+        },
+        {
+          "depth": 3,
+          "name": "Manual Blood Pressure Monitors",
+          "icon": "heart",
+          "sourceLabel": "Sphygmomanometers",
+          "sourceUrl": "https://www.praxisdienst.com/diagnostics/general-diagnostics/sphygmomanometers/"
+        },
+        {
+          "depth": 3,
+          "name": "Digital Blood Pressure Monitors",
+          "icon": "heart",
+          "sourceUrl": "https://www.praxisdienst.com/diagnostics/general-diagnostics/digital-blood-pressure-monitors/"
+        },
+        {
+          "depth": 3,
+          "name": "24-Hour Blood Pressure Monitors",
+          "icon": "heart",
+          "sourceLabel": "24 Hour Blood Pressure Monitors",
+          "sourceUrl": "https://www.praxisdienst.com/diagnostics/general-diagnostics/24-hour-blood-pressure-monitors/"
+        },
+        {
+          "depth": 3,
+          "name": "Pen Torches & Diagnostic Lights",
+          "icon": "stethoscope",
+          "sourceUrl": "https://www.praxisdienst.com/diagnostics/general-diagnostics/pen-torches-diagnostic-lights/"
+        },
+        {
+          "depth": 3,
+          "name": "Otoscopes",
+          "icon": "stethoscope",
+          "sourceUrl": "https://www.praxisdienst.com/diagnostics/general-diagnostics/otoscopes/"
+        },
+        {
+          "depth": 3,
+          "name": "Thermometers",
+          "icon": "thermometer",
+          "sourceUrl": "https://www.praxisdienst.com/diagnostics/general-diagnostics/thermometers/"
+        },
+        {
+          "depth": 3,
+          "name": "Scales",
+          "icon": "stethoscope",
+          "sourceUrl": "https://www.praxisdienst.com/diagnostics/general-diagnostics/scales/"
+        },
+        {
+          "depth": 3,
+          "name": "Reflex Hammers & Tuning Forks",
+          "icon": "stethoscope",
+          "sourceUrl": "https://www.praxisdienst.com/diagnostics/general-diagnostics/reflex-hammers-tuning-forks/"
+        },
+        {
+          "depth": 3,
+          "name": "Stethoscopes",
+          "icon": "stethoscope",
+          "sourceUrl": "https://www.praxisdienst.com/diagnostics/general-diagnostics/stethoscopes/"
+        },
+        {
+          "depth": 3,
+          "name": "Height & Body Measurement",
+          "icon": "stethoscope",
+          "sourceLabel": "Stadiometers & Tape Measures",
+          "sourceUrl": "https://www.praxisdienst.com/diagnostics/general-diagnostics/stadiometers-tape-measures/"
+        },
+        {
+          "depth": 3,
+          "name": "Vein Finders",
+          "icon": "stethoscope",
+          "sourceUrl": "https://www.praxisdienst.com/diagnostics/general-diagnostics/vein-finders/"
+        },
+        {
+          "depth": 3,
+          "name": "Clinometers & Goniometers",
+          "icon": "stethoscope",
+          "sourceUrl": "https://www.praxisdienst.com/diagnostics/general-diagnostics/clinometers-goniometers/"
+        },
+        {
+          "depth": 2,
+          "name": "Specialised Diagnostics",
+          "icon": "stethoscope",
+          "sourceUrl": "https://www.praxisdienst.com/diagnostics/specialised-diagnostics/"
+        },
+        {
+          "depth": 3,
+          "name": "ABI Systems",
+          "icon": "stethoscope",
+          "sourceUrl": "https://www.praxisdienst.com/diagnostics/specialised-diagnostics/abi-systems/"
+        },
+        {
+          "depth": 3,
+          "name": "Audiometers",
+          "icon": "stethoscope",
+          "sourceUrl": "https://www.praxisdienst.com/diagnostics/specialised-diagnostics/audiometers/"
+        },
+        {
+          "depth": 3,
+          "name": "ECG Monitors",
+          "icon": "heart",
+          "sourceUrl": "https://www.praxisdienst.com/diagnostics/specialised-diagnostics/ecg-monitors/"
+        },
+        {
+          "depth": 3,
+          "name": "Optometry",
+          "icon": "stethoscope",
+          "sourceUrl": "https://www.praxisdienst.com/diagnostics/specialised-diagnostics/optometry/"
+        },
+        {
+          "depth": 3,
+          "name": "Dermatoscopes",
+          "icon": "stethoscope",
+          "sourceUrl": "https://www.praxisdienst.com/diagnostics/specialised-diagnostics/dermatoscopes/"
+        },
+        {
+          "depth": 3,
+          "name": "Ophthalmoscopes",
+          "icon": "stethoscope",
+          "sourceUrl": "https://www.praxisdienst.com/diagnostics/specialised-diagnostics/ophthalmoscopes/"
+        },
+        {
+          "depth": 3,
+          "name": "Endoscopes",
+          "icon": "stethoscope",
+          "sourceUrl": "https://www.praxisdienst.com/diagnostics/specialised-diagnostics/endoscopes/"
+        },
+        {
+          "depth": 3,
+          "name": "Vascular & Foetal Dopplers",
+          "icon": "stethoscope",
+          "sourceUrl": "https://www.praxisdienst.com/diagnostics/specialised-diagnostics/vascular-foetal-dopplers/"
+        },
+        {
+          "depth": 3,
+          "name": "Headlamps & Loupes",
+          "icon": "stethoscope",
+          "sourceUrl": "https://www.praxisdienst.com/diagnostics/specialised-diagnostics/headlamps-loupes/"
+        },
+        {
+          "depth": 3,
+          "name": "Proctoscopy",
+          "icon": "stethoscope",
+          "sourceUrl": "https://www.praxisdienst.com/diagnostics/specialised-diagnostics/proctoscopy/"
+        },
+        {
+          "depth": 3,
+          "name": "Peak Flow Meters",
+          "icon": "stethoscope",
+          "sourceUrl": "https://www.praxisdienst.com/diagnostics/specialised-diagnostics/peak-flow-meters/"
+        },
+        {
+          "depth": 3,
+          "name": "Spirometers",
+          "icon": "stethoscope",
+          "sourceUrl": "https://www.praxisdienst.com/diagnostics/specialised-diagnostics/spirometers/"
+        },
+        {
+          "depth": 3,
+          "name": "FeNO Meters",
+          "icon": "stethoscope",
+          "sourceLabel": "FeNo Meters",
+          "sourceUrl": "https://www.praxisdienst.com/diagnostics/specialised-diagnostics/feno-meters/"
+        },
+        {
+          "depth": 3,
+          "name": "Ultrasound Machines",
+          "icon": "stethoscope",
+          "sourceUrl": "https://www.praxisdienst.com/diagnostics/specialised-diagnostics/ultrasound-machines/"
+        },
+        {
+          "depth": 2,
+          "name": "Diagnostic Accessories",
+          "icon": "stethoscope",
+          "sourceUrl": "https://www.praxisdienst.com/diagnostics/diagnostic-accessories/"
+        },
+        {
+          "depth": 3,
+          "name": "Batteries",
+          "icon": "stethoscope",
+          "sourceUrl": "https://www.praxisdienst.com/diagnostics/diagnostic-accessories/batteries/"
+        },
+        {
+          "depth": 3,
+          "name": "ECG Electrodes",
+          "icon": "heart",
+          "sourceUrl": "https://www.praxisdienst.com/diagnostics/diagnostic-accessories/ecg-electrodes/"
+        },
+        {
+          "depth": 3,
+          "name": "ECG Paper",
+          "icon": "heart",
+          "sourceUrl": "https://www.praxisdienst.com/diagnostics/diagnostic-accessories/ecg-paper/"
+        },
+        {
+          "depth": 3,
+          "name": "ECG Vacuum Systems",
+          "icon": "heart",
+          "sourceUrl": "https://www.praxisdienst.com/diagnostics/diagnostic-accessories/ecg-vacuum-systems/"
+        },
+        {
+          "depth": 3,
+          "name": "Ear Specula & Accessories",
+          "icon": "stethoscope",
+          "sourceUrl": "https://www.praxisdienst.com/diagnostics/diagnostic-accessories/ear-specula-accessories/"
+        },
+        {
+          "depth": 3,
+          "name": "Replacement Bulbs",
+          "icon": "stethoscope",
+          "sourceUrl": "https://www.praxisdienst.com/diagnostics/diagnostic-accessories/replacement-bulbs/"
+        },
+        {
+          "depth": 3,
+          "name": "Wall Units",
+          "icon": "stethoscope",
+          "sourceUrl": "https://www.praxisdienst.com/diagnostics/diagnostic-accessories/wall-units/"
+        },
+        {
+          "depth": 3,
+          "name": "Handles & Chargers",
+          "icon": "stethoscope",
+          "sourceUrl": "https://www.praxisdienst.com/diagnostics/diagnostic-accessories/handles-chargers/"
+        },
+        {
+          "depth": 3,
+          "name": "X-Ray Equipment",
+          "icon": "equipment",
+          "sourceUrl": "https://www.praxisdienst.com/diagnostics/diagnostic-accessories/x-ray-equipment/"
+        },
+        {
+          "depth": 3,
+          "name": "Medical Cameras",
+          "icon": "stethoscope",
+          "sourceUrl": "https://www.praxisdienst.com/diagnostics/diagnostic-accessories/medical-cameras/"
+        },
+        {
+          "depth": 3,
+          "name": "Medical Monitors",
+          "icon": "stethoscope",
+          "sourceUrl": "https://www.praxisdienst.com/diagnostics/diagnostic-accessories/medical-monitors/"
+        },
+        {
+          "depth": 3,
+          "name": "Medical Video Recorder",
+          "icon": "stethoscope",
+          "sourceUrl": "https://www.praxisdienst.com/diagnostics/diagnostic-accessories/medical-video-recorder/"
+        },
+        {
+          "depth": 3,
+          "name": "Video Printer Paper & Printers",
+          "icon": "stethoscope",
+          "sourceUrl": "https://www.praxisdienst.com/diagnostics/diagnostic-accessories/video-printer-paper-printers/"
+        },
+        {
+          "depth": 3,
+          "name": "Ultrasound Gel & Accessories",
+          "icon": "stethoscope",
+          "sourceUrl": "https://www.praxisdienst.com/diagnostics/diagnostic-accessories/ultrasound-gel-accessories/"
+        },
+        {
+          "depth": 3,
+          "name": "Ultrasound Transducers",
+          "icon": "stethoscope",
+          "sourceUrl": "https://www.praxisdienst.com/diagnostics/diagnostic-accessories/ultrasound-transducers/"
+        },
+        {
+          "depth": 2,
+          "name": "Therapy & Rehabilitation",
+          "icon": "subcategory",
+          "sourceLabel": "Therapy & Wellness",
+          "sourceUrl": "https://www.praxisdienst.com/diagnostics/therapy-wellness/"
+        },
+        {
+          "depth": 3,
+          "name": "Acupuncture Needles & Accessories",
+          "icon": "subcategory",
+          "sourceUrl": "https://www.praxisdienst.com/diagnostics/therapy-wellness/acupuncture-needles-accessories/"
+        },
+        {
+          "depth": 3,
+          "name": "Nebulisers",
+          "icon": "subcategory",
+          "sourceUrl": "https://www.praxisdienst.com/diagnostics/therapy-wellness/nebulisers/"
+        },
+        {
+          "depth": 3,
+          "name": "Kinesiology Tape",
+          "icon": "subcategory",
+          "sourceUrl": "https://www.praxisdienst.com/diagnostics/therapy-wellness/kinesiology-tape/"
+        },
+        {
+          "depth": 3,
+          "name": "Mobility & Care Supplies",
+          "icon": "accessibility",
+          "sourceUrl": "https://www.praxisdienst.com/diagnostics/therapy-wellness/mobility-care-supplies/"
+        },
+        {
+          "depth": 3,
+          "name": "Cupping Glasses",
+          "icon": "subcategory",
+          "sourceUrl": "https://www.praxisdienst.com/diagnostics/therapy-wellness/cupping-glasses/"
+        },
+        {
+          "depth": 3,
+          "name": "Therapy Tools",
+          "icon": "subcategory",
+          "sourceUrl": "https://www.praxisdienst.com/diagnostics/therapy-wellness/therapy-tools/"
+        },
+        {
+          "depth": 3,
+          "name": "TENS Machines",
+          "icon": "subcategory",
+          "sourceUrl": "https://www.praxisdienst.com/diagnostics/therapy-wellness/tens-machines/"
+        },
+        {
+          "depth": 3,
+          "name": "Heat Therapy",
+          "icon": "subcategory",
+          "sourceUrl": "https://www.praxisdienst.com/diagnostics/therapy-wellness/heat-therapy/"
+        },
+        {
+          "depth": 2,
+          "name": "Anatomical Models & Teaching Aids",
+          "icon": "subcategory",
+          "sourceUrl": "https://www.praxisdienst.com/diagnostics/anatomical-models-teaching-aids/"
+        },
+        {
+          "depth": 3,
+          "name": "Acupuncture Models",
+          "icon": "subcategory",
+          "sourceUrl": "https://www.praxisdienst.com/diagnostics/anatomical-models-teaching-aids/acupuncture-models/"
+        },
+        {
+          "depth": 3,
+          "name": "Wall Charts",
+          "icon": "subcategory",
+          "sourceUrl": "https://www.praxisdienst.com/diagnostics/anatomical-models-teaching-aids/wall-charts/"
+        },
+        {
+          "depth": 3,
+          "name": "Organs & Structures",
+          "icon": "subcategory",
+          "sourceUrl": "https://www.praxisdienst.com/diagnostics/anatomical-models-teaching-aids/organs-structures/"
+        },
+        {
+          "depth": 3,
+          "name": "Skeletal Models",
+          "icon": "subcategory",
+          "sourceUrl": "https://www.praxisdienst.com/diagnostics/anatomical-models-teaching-aids/skeletal-models/"
+        },
+        {
+          "depth": 3,
+          "name": "Training Models",
+          "icon": "subcategory",
+          "sourceUrl": "https://www.praxisdienst.com/diagnostics/anatomical-models-teaching-aids/training-models/"
+        },
+        {
+          "depth": 1,
+          "name": "Emergency",
+          "icon": "firstAid",
+          "sourceUrl": "https://www.praxisdienst.com/emergency/"
+        },
+        {
+          "depth": 2,
+          "name": "Ventilation & Intubation",
+          "icon": "subcategory",
+          "sourceLabel": "Artificial Respiration & Intubation",
+          "sourceUrl": "https://www.praxisdienst.com/emergency/artificial-respiration-intubation/"
+        },
+        {
+          "depth": 3,
+          "name": "Bag Valve Masks & Resuscitators",
+          "icon": "firstAid",
+          "sourceUrl": "https://www.praxisdienst.com/emergency/artificial-respiration-intubation/bag-valve-masks-resuscitators/"
+        },
+        {
+          "depth": 3,
+          "name": "Laryngoscopes & Accessories",
+          "icon": "subcategory",
+          "sourceUrl": "https://www.praxisdienst.com/emergency/artificial-respiration-intubation/laryngoscopes-accessories/"
+        },
+        {
+          "depth": 3,
+          "name": "CPR Masks",
+          "icon": "subcategory",
+          "sourceUrl": "https://www.praxisdienst.com/emergency/artificial-respiration-intubation/cpr-masks/"
+        },
+        {
+          "depth": 3,
+          "name": "Oxygen Systems, Tanks & Accessories",
+          "icon": "subcategory",
+          "sourceUrl": "https://www.praxisdienst.com/emergency/artificial-respiration-intubation/oxygen-systems-tanks-accessories/"
+        },
+        {
+          "depth": 2,
+          "name": "Resuscitation",
+          "icon": "firstAid",
+          "sourceLabel": "Reanimation",
+          "sourceUrl": "https://www.praxisdienst.com/emergency/reanimation/"
+        },
+        {
+          "depth": 3,
+          "name": "Defibrillators (AED)",
+          "icon": "heart",
+          "sourceUrl": "https://www.praxisdienst.com/emergency/reanimation/defibrillators-aed/"
+        },
+        {
+          "depth": 3,
+          "name": "Defibrillator Accessories",
+          "icon": "heart",
+          "sourceUrl": "https://www.praxisdienst.com/emergency/reanimation/defibrillator-accessories/"
+        },
+        {
+          "depth": 2,
+          "name": "Monitoring",
+          "icon": "subcategory",
+          "sourceUrl": "https://www.praxisdienst.com/emergency/monitoring/"
+        },
+        {
+          "depth": 3,
+          "name": "Pulse Oximeters",
+          "icon": "heart",
+          "sourceUrl": "https://www.praxisdienst.com/emergency/monitoring/pulse-oximeters/"
+        },
+        {
+          "depth": 3,
+          "name": "Sensors and Accessories",
+          "icon": "subcategory",
+          "sourceUrl": "https://www.praxisdienst.com/emergency/monitoring/sensors-and-accessories/"
+        },
+        {
+          "depth": 3,
+          "name": "Patient Monitors",
+          "icon": "subcategory",
+          "sourceUrl": "https://www.praxisdienst.com/emergency/monitoring/patient-monitors/"
+        },
+        {
+          "depth": 2,
+          "name": "Emergency Bags & Kits",
+          "icon": "firstAid",
+          "sourceLabel": "Bags and Kits",
+          "sourceUrl": "https://www.praxisdienst.com/emergency/bags-and-kits/"
+        },
+        {
+          "depth": 3,
+          "name": "First Aid Kits",
+          "icon": "firstAid",
+          "sourceUrl": "https://www.praxisdienst.com/emergency/bags-and-kits/first-aid-kits/"
+        },
+        {
+          "depth": 3,
+          "name": "Emergency Cases",
+          "icon": "firstAid",
+          "sourceUrl": "https://www.praxisdienst.com/emergency/bags-and-kits/emergency-cases/"
+        },
+        {
+          "depth": 3,
+          "name": "Emergency Bags & Rucksacks",
+          "icon": "firstAid",
+          "sourceUrl": "https://www.praxisdienst.com/emergency/bags-and-kits/emergency-bags-rucksacks/"
+        },
+        {
+          "depth": 2,
+          "name": "First Aid Equipment",
+          "icon": "firstAid",
+          "sourceUrl": "https://www.praxisdienst.com/emergency/first-aid-equipment/"
+        },
+        {
+          "depth": 3,
+          "name": "Eye Wash",
+          "icon": "firstAid",
+          "sourceUrl": "https://www.praxisdienst.com/emergency/first-aid-equipment/eye-wash/"
+        },
+        {
+          "depth": 3,
+          "name": "First Aid Consumables",
+          "icon": "firstAid",
+          "sourceUrl": "https://www.praxisdienst.com/emergency/first-aid-equipment/first-aid-consumables/"
+        },
+        {
+          "depth": 3,
+          "name": "Rescue & Transport",
+          "icon": "firstAid",
+          "sourceUrl": "https://www.praxisdienst.com/emergency/first-aid-equipment/rescue-transport/"
+        },
+        {
+          "depth": 1,
+          "name": "Medical Instruments",
+          "icon": "equipment",
+          "sourceUrl": "https://www.praxisdienst.com/medical-instruments/"
+        },
+        {
+          "depth": 2,
+          "name": "Surgical Instruments",
+          "icon": "equipment",
+          "sourceUrl": "https://www.praxisdienst.com/medical-instruments/surgical-instruments/"
+        },
+        {
+          "depth": 3,
+          "name": "Single-Use Instruments",
+          "icon": "equipment",
+          "sourceUrl": "https://www.praxisdienst.com/medical-instruments/surgical-instruments/single-use-instruments/"
+        },
+        {
+          "depth": 3,
+          "name": "Plaster Saws and Cast Breakers",
+          "icon": "bandage",
+          "sourceUrl": "https://www.praxisdienst.com/medical-instruments/surgical-instruments/plaster-saws-and-cast-breakers/"
+        },
+        {
+          "depth": 3,
+          "name": "Gynaecological Instruments",
+          "icon": "equipment",
+          "sourceUrl": "https://www.praxisdienst.com/medical-instruments/surgical-instruments/gynaecological-instruments/"
+        },
+        {
+          "depth": 3,
+          "name": "Biopsy Punches & Curettes",
+          "icon": "equipment",
+          "sourceUrl": "https://www.praxisdienst.com/medical-instruments/surgical-instruments/biopsy-punches-curettes/"
+        },
+        {
+          "depth": 3,
+          "name": "Clamps",
+          "icon": "equipment",
+          "sourceUrl": "https://www.praxisdienst.com/medical-instruments/surgical-instruments/clamps/"
+        },
+        {
+          "depth": 3,
+          "name": "Manicure & Pedicure",
+          "icon": "equipment",
+          "sourceUrl": "https://www.praxisdienst.com/medical-instruments/surgical-instruments/manicure-pedicure/"
+        },
+        {
+          "depth": 3,
+          "name": "Needle Holders",
+          "icon": "equipment",
+          "sourceUrl": "https://www.praxisdienst.com/medical-instruments/surgical-instruments/needle-holders/"
+        },
+        {
+          "depth": 3,
+          "name": "Nasal Specula",
+          "icon": "equipment",
+          "sourceUrl": "https://www.praxisdienst.com/medical-instruments/surgical-instruments/nasal-specula/"
+        },
+        {
+          "depth": 3,
+          "name": "Ear Syringes & Ear Irrigators",
+          "icon": "syringe",
+          "sourceUrl": "https://www.praxisdienst.com/medical-instruments/surgical-instruments/ear-syringes-ear-irrigators/"
+        },
+        {
+          "depth": 3,
+          "name": "Thumb Forceps",
+          "icon": "equipment",
+          "sourceUrl": "https://www.praxisdienst.com/medical-instruments/surgical-instruments/thumb-forceps/"
+        },
+        {
+          "depth": 3,
+          "name": "Bone Curettes",
+          "icon": "equipment",
+          "sourceUrl": "https://www.praxisdienst.com/medical-instruments/surgical-instruments/bone-curettes/"
+        },
+        {
+          "depth": 3,
+          "name": "Scissors",
+          "icon": "equipment",
+          "sourceUrl": "https://www.praxisdienst.com/medical-instruments/surgical-instruments/scissors/"
+        },
+        {
+          "depth": 3,
+          "name": "Scalpels and Blades",
+          "icon": "equipment",
+          "sourceUrl": "https://www.praxisdienst.com/medical-instruments/surgical-instruments/scalpels-and-blades/"
+        },
+        {
+          "depth": 3,
+          "name": "Retractors & Spreaders",
+          "icon": "equipment",
+          "sourceUrl": "https://www.praxisdienst.com/medical-instruments/surgical-instruments/retractors-spreaders/"
+        },
+        {
+          "depth": 3,
+          "name": "Forceps",
+          "icon": "equipment",
+          "sourceUrl": "https://www.praxisdienst.com/medical-instruments/surgical-instruments/forceps/"
+        },
+        {
+          "depth": 3,
+          "name": "Tongue Depressors & Laryngeal Mirrors",
+          "icon": "equipment",
+          "sourceUrl": "https://www.praxisdienst.com/medical-instruments/surgical-instruments/tongue-depressors-laryngeal-mirrors/"
+        },
+        {
+          "depth": 2,
+          "name": "Instrument Kits",
+          "icon": "kit",
+          "sourceUrl": "https://www.praxisdienst.com/medical-instruments/instrument-kits/"
+        },
+        {
+          "depth": 3,
+          "name": "Surgical Kits",
+          "icon": "kit",
+          "sourceLabel": "Surgery Kits",
+          "sourceUrl": "https://www.praxisdienst.com/medical-instruments/instrument-kits/surgery-kits/"
+        },
+        {
+          "depth": 3,
+          "name": "Suture Removal Kits",
+          "icon": "bandage",
+          "sourceUrl": "https://www.praxisdienst.com/medical-instruments/instrument-kits/suture-removal-kits/"
+        },
+        {
+          "depth": 3,
+          "name": "Gynaecology Kits",
+          "icon": "kit",
+          "sourceUrl": "https://www.praxisdienst.com/medical-instruments/instrument-kits/gynaecology-kits/"
+        },
+        {
+          "depth": 3,
+          "name": "Suture Kits",
+          "icon": "bandage",
+          "sourceUrl": "https://www.praxisdienst.com/medical-instruments/instrument-kits/suture-kits/"
+        },
+        {
+          "depth": 3,
+          "name": "Wound Care Packs",
+          "icon": "bandage",
+          "sourceUrl": "https://www.praxisdienst.com/medical-instruments/instrument-kits/wound-care-packs/"
+        },
+        {
+          "depth": 2,
+          "name": "Surgical Supplies",
+          "icon": "subcategory",
+          "sourceUrl": "https://www.praxisdienst.com/medical-instruments/surgical-supplies/"
+        },
+        {
+          "depth": 3,
+          "name": "Electrosurgery",
+          "icon": "subcategory",
+          "sourceUrl": "https://www.praxisdienst.com/medical-instruments/surgical-supplies/electrosurgery/"
+        },
+        {
+          "depth": 3,
+          "name": "Skin Markers",
+          "icon": "subcategory",
+          "sourceUrl": "https://www.praxisdienst.com/medical-instruments/surgical-supplies/skin-markers/"
+        },
+        {
+          "depth": 3,
+          "name": "Cautery",
+          "icon": "subcategory",
+          "sourceUrl": "https://www.praxisdienst.com/medical-instruments/surgical-supplies/cautery/"
+        },
+        {
+          "depth": 3,
+          "name": "Cryotherapy/Cryosurgery",
+          "icon": "subcategory",
+          "sourceUrl": "https://www.praxisdienst.com/medical-instruments/surgical-supplies/cryotherapy-cryosurgery/"
+        },
+        {
+          "depth": 3,
+          "name": "Surgical Drapes",
+          "icon": "subcategory",
+          "sourceUrl": "https://www.praxisdienst.com/medical-instruments/surgical-supplies/surgical-drapes/"
+        },
+        {
+          "depth": 3,
+          "name": "Surgical Razors",
+          "icon": "subcategory",
+          "sourceUrl": "https://www.praxisdienst.com/medical-instruments/surgical-supplies/surgical-razors/"
+        },
+        {
+          "depth": 3,
+          "name": "Secretion Aspirators",
+          "icon": "subcategory",
+          "sourceUrl": "https://www.praxisdienst.com/medical-instruments/surgical-supplies/secretion-aspirators/"
+        },
+        {
+          "depth": 3,
+          "name": "Wound Drainage",
+          "icon": "bandage",
+          "sourceUrl": "https://www.praxisdienst.com/medical-instruments/surgical-supplies/wound-drainage/"
+        },
+        {
+          "depth": 2,
+          "name": "Sterilisation",
+          "icon": "infection",
+          "sourceUrl": "https://www.praxisdienst.com/medical-instruments/sterilisation/"
+        },
+        {
+          "depth": 3,
+          "name": "Washer-Disinfectors",
+          "icon": "infection",
+          "sourceLabel": "Thermodesinfektor",
+          "sourceUrl": "https://www.praxisdienst.com/medical-instruments/sterilisation/thermodesinfektor/"
+        },
+        {
+          "depth": 3,
+          "name": "Instrument Care",
+          "icon": "infection",
+          "sourceUrl": "https://www.praxisdienst.com/medical-instruments/sterilisation/instrument-care/"
+        },
+        {
+          "depth": 3,
+          "name": "Autoclaves",
+          "icon": "infection",
+          "sourceUrl": "https://www.praxisdienst.com/medical-instruments/sterilisation/autoclaves/"
+        },
+        {
+          "depth": 3,
+          "name": "Heat Sealers",
+          "icon": "infection",
+          "sourceUrl": "https://www.praxisdienst.com/medical-instruments/sterilisation/heat-sealers/"
+        },
+        {
+          "depth": 3,
+          "name": "Hot Air Sterilisers",
+          "icon": "infection",
+          "sourceUrl": "https://www.praxisdienst.com/medical-instruments/sterilisation/hot-air-sterilisers/"
+        },
+        {
+          "depth": 3,
+          "name": "Sterilisation Packaging & Containers",
+          "icon": "infection",
+          "sourceUrl": "https://www.praxisdienst.com/medical-instruments/sterilisation/sterilisation-packaging-containers/"
+        },
+        {
+          "depth": 2,
+          "name": "Aesthetic Medicine",
+          "icon": "subcategory",
+          "sourceUrl": "https://www.praxisdienst.com/medical-instruments/aesthetic-medicine/"
+        },
+        {
+          "depth": 3,
+          "name": "Microneedling Pens",
+          "icon": "subcategory",
+          "sourceUrl": "https://www.praxisdienst.com/medical-instruments/aesthetic-medicine/microneedling-pens/"
+        },
+        {
+          "depth": 3,
+          "name": "PRP Therapy",
+          "icon": "subcategory",
+          "sourceUrl": "https://www.praxisdienst.com/medical-instruments/aesthetic-medicine/prp-therapy/"
+        },
+        {
+          "depth": 3,
+          "name": "Cosmetic Skin Care",
+          "icon": "subcategory",
+          "sourceUrl": "https://www.praxisdienst.com/medical-instruments/aesthetic-medicine/cosmetic-skin-care/"
+        },
+        {
+          "depth": 3,
+          "name": "Cosmetic Devices",
+          "icon": "subcategory",
+          "sourceUrl": "https://www.praxisdienst.com/medical-instruments/aesthetic-medicine/cosmetic-devices/"
+        },
+        {
+          "depth": 1,
+          "name": "Lab Equipment",
+          "icon": "laboratory",
+          "sourceUrl": "https://www.praxisdienst.com/lab-equipment/"
+        },
+        {
+          "depth": 2,
+          "name": "Laboratory Instruments",
+          "icon": "laboratory",
+          "sourceLabel": "Lab Devices",
+          "sourceUrl": "https://www.praxisdienst.com/lab-equipment/lab-devices/"
+        },
+        {
+          "depth": 3,
+          "name": "Label Printers & Accessories",
+          "icon": "laboratory",
+          "sourceUrl": "https://www.praxisdienst.com/lab-equipment/lab-devices/label-printers-accessories/"
+        },
+        {
+          "depth": 3,
+          "name": "Urine Analysers",
+          "icon": "laboratory",
+          "sourceUrl": "https://www.praxisdienst.com/lab-equipment/lab-devices/urine-analysers/"
+        },
+        {
+          "depth": 3,
+          "name": "Analysis Devices",
+          "icon": "laboratory",
+          "sourceUrl": "https://www.praxisdienst.com/lab-equipment/lab-devices/analysis-devices/"
+        },
+        {
+          "depth": 3,
+          "name": "Blood Sugar Monitors",
+          "icon": "laboratory",
+          "sourceUrl": "https://www.praxisdienst.com/lab-equipment/lab-devices/blood-sugar-monitors/"
+        },
+        {
+          "depth": 3,
+          "name": "Breathalysers",
+          "icon": "laboratory",
+          "sourceUrl": "https://www.praxisdienst.com/lab-equipment/lab-devices/breathalysers/"
+        },
+        {
+          "depth": 3,
+          "name": "INR Machines",
+          "icon": "laboratory",
+          "sourceUrl": "https://www.praxisdienst.com/lab-equipment/lab-devices/inr-machines/"
+        },
+        {
+          "depth": 3,
+          "name": "Hydrogen Breath Testers",
+          "icon": "laboratory",
+          "sourceUrl": "https://www.praxisdienst.com/lab-equipment/lab-devices/hydrogen-breath-testers/"
+        },
+        {
+          "depth": 3,
+          "name": "Lab Timers",
+          "icon": "laboratory",
+          "sourceUrl": "https://www.praxisdienst.com/lab-equipment/lab-devices/lab-timers/"
+        },
+        {
+          "depth": 3,
+          "name": "Lab Scales",
+          "icon": "laboratory",
+          "sourceUrl": "https://www.praxisdienst.com/lab-equipment/lab-devices/lab-scales/"
+        },
+        {
+          "depth": 3,
+          "name": "Lab Stirrers",
+          "icon": "laboratory",
+          "sourceUrl": "https://www.praxisdienst.com/lab-equipment/lab-devices/lab-stirrers/"
+        },
+        {
+          "depth": 3,
+          "name": "Lactate Meters",
+          "icon": "laboratory",
+          "sourceUrl": "https://www.praxisdienst.com/lab-equipment/lab-devices/lactate-meters/"
+        },
+        {
+          "depth": 3,
+          "name": "Microscopes",
+          "icon": "laboratory",
+          "sourceUrl": "https://www.praxisdienst.com/lab-equipment/lab-devices/microscopes/"
+        },
+        {
+          "depth": 3,
+          "name": "Analysis Device Test Strips",
+          "icon": "laboratory",
+          "sourceUrl": "https://www.praxisdienst.com/lab-equipment/lab-devices/analysis-device-test-strips/"
+        },
+        {
+          "depth": 3,
+          "name": "Centrifuges",
+          "icon": "laboratory",
+          "sourceUrl": "https://www.praxisdienst.com/lab-equipment/lab-devices/centrifuges/"
+        },
+        {
+          "depth": 2,
+          "name": "Diagnostic Tests",
+          "icon": "stethoscope",
+          "sourceLabel": "Tests",
+          "sourceUrl": "https://www.praxisdienst.com/lab-equipment/tests/"
+        },
+        {
+          "depth": 3,
+          "name": "Blood Glucose Test Strips",
+          "icon": "laboratory",
+          "sourceUrl": "https://www.praxisdienst.com/lab-equipment/tests/blood-glucose-test-strips/"
+        },
+        {
+          "depth": 3,
+          "name": "COVID-19 Rapid Tests",
+          "icon": "stethoscope",
+          "sourceUrl": "https://www.praxisdienst.com/lab-equipment/tests/covid-19-rapid-tests/"
+        },
+        {
+          "depth": 3,
+          "name": "Point-of-Care Testing Devices",
+          "icon": "stethoscope",
+          "sourceUrl": "https://www.praxisdienst.com/lab-equipment/tests/point-of-care-testing-devices/"
+        },
+        {
+          "depth": 3,
+          "name": "Test Strips & Control Solutions",
+          "icon": "laboratory",
+          "sourceUrl": "https://www.praxisdienst.com/lab-equipment/tests/test-strips-control-solutions/"
+        },
+        {
+          "depth": 3,
+          "name": "Urine Test Strips",
+          "icon": "laboratory",
+          "sourceUrl": "https://www.praxisdienst.com/lab-equipment/tests/urine-test-strips/"
+        },
+        {
+          "depth": 3,
+          "name": "Stool Tests",
+          "icon": "stethoscope",
+          "sourceUrl": "https://www.praxisdienst.com/lab-equipment/tests/stool-tests/"
+        },
+        {
+          "depth": 3,
+          "name": "Drug Tests",
+          "icon": "stethoscope",
+          "sourceUrl": "https://www.praxisdienst.com/lab-equipment/tests/drug-tests/"
+        },
+        {
+          "depth": 3,
+          "name": "Lancing Devices",
+          "icon": "stethoscope",
+          "sourceUrl": "https://www.praxisdienst.com/lab-equipment/tests/lancing-devices/"
+        },
+        {
+          "depth": 2,
+          "name": "Consumables",
+          "icon": "subcategory",
+          "sourceUrl": "https://www.praxisdienst.com/lab-equipment/consumables/"
+        },
+        {
+          "depth": 3,
+          "name": "Alcohol Swabs",
+          "icon": "subcategory",
+          "sourceUrl": "https://www.praxisdienst.com/lab-equipment/consumables/alcohol-swabs/"
+        },
+        {
+          "depth": 3,
+          "name": "Distilled Water",
+          "icon": "subcategory",
+          "sourceUrl": "https://www.praxisdienst.com/lab-equipment/consumables/distilled-water/"
+        },
+        {
+          "depth": 3,
+          "name": "Lancets",
+          "icon": "subcategory",
+          "sourceUrl": "https://www.praxisdienst.com/lab-equipment/consumables/lancets/"
+        },
+        {
+          "depth": 3,
+          "name": "Tongue Depressors, Cotton Swabs",
+          "icon": "subcategory",
+          "sourceUrl": "https://www.praxisdienst.com/lab-equipment/consumables/tongue-depressors-cotton-swabs/"
+        },
+        {
+          "depth": 3,
+          "name": "Kidney Dishes",
+          "icon": "subcategory",
+          "sourceUrl": "https://www.praxisdienst.com/lab-equipment/consumables/kidney-dishes/"
+        },
+        {
+          "depth": 3,
+          "name": "Sample Containers & Urine Pots",
+          "icon": "subcategory",
+          "sourceUrl": "https://www.praxisdienst.com/lab-equipment/consumables/sample-containers-urine-pots/"
+        },
+        {
+          "depth": 3,
+          "name": "Ointment Jars & Dropper Bottles",
+          "icon": "medication",
+          "sourceUrl": "https://www.praxisdienst.com/lab-equipment/consumables/ointment-jars-dropper-bottles/"
+        },
+        {
+          "depth": 3,
+          "name": "Catheter Bags",
+          "icon": "veterinary",
+          "sourceUrl": "https://www.praxisdienst.com/lab-equipment/consumables/catheter-bags/"
+        },
+        {
+          "depth": 3,
+          "name": "Indwelling Catheters",
+          "icon": "veterinary",
+          "sourceUrl": "https://www.praxisdienst.com/lab-equipment/consumables/indwelling-catheters/"
+        },
+        {
+          "depth": 3,
+          "name": "Catheter Sets",
+          "icon": "veterinary",
+          "sourceUrl": "https://www.praxisdienst.com/lab-equipment/consumables/catheter-sets/"
+        },
+        {
+          "depth": 2,
+          "name": "Sampling & Laboratory Slides",
+          "icon": "laboratory",
+          "sourceLabel": "Carriers",
+          "sourceUrl": "https://www.praxisdienst.com/lab-equipment/carriers/"
+        },
+        {
+          "depth": 3,
+          "name": "Sampling Utensils",
+          "icon": "laboratory",
+          "sourceUrl": "https://www.praxisdienst.com/lab-equipment/carriers/sampling-utensils/"
+        },
+        {
+          "depth": 3,
+          "name": "Agar Plates & Dip Slides",
+          "icon": "laboratory",
+          "sourceUrl": "https://www.praxisdienst.com/lab-equipment/carriers/agar-plates-dip-slides/"
+        },
+        {
+          "depth": 3,
+          "name": "Microscope Specimens",
+          "icon": "laboratory",
+          "sourceUrl": "https://www.praxisdienst.com/lab-equipment/carriers/microscope-specimens/"
+        },
+        {
+          "depth": 3,
+          "name": "Microscope Slides & Haemocytometers",
+          "icon": "laboratory",
+          "sourceUrl": "https://www.praxisdienst.com/lab-equipment/carriers/microscope-slides-haemocytometers/"
+        },
+        {
+          "depth": 2,
+          "name": "Laboratory Accessories",
+          "icon": "laboratory",
+          "sourceLabel": "Miscellaneous Items",
+          "sourceUrl": "https://www.praxisdienst.com/lab-equipment/miscellaneous-items/"
+        },
+        {
+          "depth": 3,
+          "name": "Bunsen Burners & Butane",
+          "icon": "laboratory",
+          "sourceUrl": "https://www.praxisdienst.com/lab-equipment/miscellaneous-items/bunsen-burners-butane/"
+        },
+        {
+          "depth": 3,
+          "name": "Bottles & Containers",
+          "icon": "laboratory",
+          "sourceUrl": "https://www.praxisdienst.com/lab-equipment/miscellaneous-items/bottles-containers/"
+        },
+        {
+          "depth": 3,
+          "name": "Instrument Trays & Jars",
+          "icon": "laboratory",
+          "sourceUrl": "https://www.praxisdienst.com/lab-equipment/miscellaneous-items/instrument-trays-jars/"
+        },
+        {
+          "depth": 3,
+          "name": "Pipettes and Pipette Tips",
+          "icon": "laboratory",
+          "sourceUrl": "https://www.praxisdienst.com/lab-equipment/miscellaneous-items/pipettes-and-pipette-tips/"
+        },
+        {
+          "depth": 3,
+          "name": "Sample Vessels & Transport Containers",
+          "icon": "laboratory",
+          "sourceUrl": "https://www.praxisdienst.com/lab-equipment/miscellaneous-items/sample-vessels-transport-containers/"
+        },
+        {
+          "depth": 3,
+          "name": "Test Tube Racks",
+          "icon": "laboratory",
+          "sourceUrl": "https://www.praxisdienst.com/lab-equipment/miscellaneous-items/test-tube-racks/"
+        },
+        {
+          "depth": 3,
+          "name": "Test Tubes",
+          "icon": "laboratory",
+          "sourceUrl": "https://www.praxisdienst.com/lab-equipment/miscellaneous-items/test-tubes/"
+        },
+        {
+          "depth": 3,
+          "name": "Pill Cutters & Crushers",
+          "icon": "medication",
+          "sourceUrl": "https://www.praxisdienst.com/lab-equipment/miscellaneous-items/pill-cutters-crushers/"
+        },
+        {
+          "depth": 1,
+          "name": "Furniture",
+          "icon": "equipment",
+          "sourceUrl": "https://www.praxisdienst.com/furniture/"
+        },
+        {
+          "depth": 2,
+          "name": "Examination Couches & Treatment Tables",
+          "icon": "equipment",
+          "sourceLabel": "Medical Couches and Tables",
+          "sourceUrl": "https://www.praxisdienst.com/furniture/medical-couches-and-tables/"
+        },
+        {
+          "depth": 3,
+          "name": "ECG Tables",
+          "icon": "heart",
+          "sourceUrl": "https://www.praxisdienst.com/furniture/medical-couches-and-tables/ecg-tables/"
+        },
+        {
+          "depth": 3,
+          "name": "Gynaecology Chairs",
+          "icon": "equipment",
+          "sourceUrl": "https://www.praxisdienst.com/furniture/medical-couches-and-tables/gynaecology-chairs/"
+        },
+        {
+          "depth": 3,
+          "name": "Table Covers & Sheets",
+          "icon": "equipment",
+          "sourceUrl": "https://www.praxisdienst.com/furniture/medical-couches-and-tables/table-covers-sheets/"
+        },
+        {
+          "depth": 3,
+          "name": "Massage Tables",
+          "icon": "equipment",
+          "sourceUrl": "https://www.praxisdienst.com/furniture/medical-couches-and-tables/massage-tables/"
+        },
+        {
+          "depth": 3,
+          "name": "Operating Tables",
+          "icon": "equipment",
+          "sourceUrl": "https://www.praxisdienst.com/furniture/medical-couches-and-tables/operating-tables/"
+        },
+        {
+          "depth": 3,
+          "name": "Paediatric Exam Tables",
+          "icon": "equipment",
+          "sourceUrl": "https://www.praxisdienst.com/furniture/medical-couches-and-tables/paediatric-exam-tables/"
+        },
+        {
+          "depth": 3,
+          "name": "Nursing Beds",
+          "icon": "equipment",
+          "sourceUrl": "https://www.praxisdienst.com/furniture/medical-couches-and-tables/nursing-beds/"
+        },
+        {
+          "depth": 3,
+          "name": "Transport & PACU Beds",
+          "icon": "equipment",
+          "sourceUrl": "https://www.praxisdienst.com/furniture/medical-couches-and-tables/transport-pacu-beds/"
+        },
+        {
+          "depth": 3,
+          "name": "Examination Couches",
+          "icon": "equipment",
+          "sourceUrl": "https://www.praxisdienst.com/furniture/medical-couches-and-tables/examination-couches/"
+        },
+        {
+          "depth": 2,
+          "name": "Seating",
+          "icon": "subcategory",
+          "sourceUrl": "https://www.praxisdienst.com/furniture/seating/"
+        },
+        {
+          "depth": 3,
+          "name": "Phlebotomy & Dialysis Chairs",
+          "icon": "syringe",
+          "sourceUrl": "https://www.praxisdienst.com/furniture/seating/phlebotomy-dialysis-chairs/"
+        },
+        {
+          "depth": 3,
+          "name": "Swivel Stools",
+          "icon": "subcategory",
+          "sourceUrl": "https://www.praxisdienst.com/furniture/seating/swivel-stools/"
+        },
+        {
+          "depth": 3,
+          "name": "Swivel Chairs",
+          "icon": "equipment",
+          "sourceUrl": "https://www.praxisdienst.com/furniture/seating/swivel-chairs/"
+        },
+        {
+          "depth": 3,
+          "name": "Shower Seats",
+          "icon": "subcategory",
+          "sourceUrl": "https://www.praxisdienst.com/furniture/seating/shower-seats/"
+        },
+        {
+          "depth": 3,
+          "name": "Recliners & Treatment Chairs",
+          "icon": "equipment",
+          "sourceUrl": "https://www.praxisdienst.com/furniture/seating/recliners-treatment-chairs/"
+        },
+        {
+          "depth": 3,
+          "name": "Professional Office Chairs",
+          "icon": "equipment",
+          "sourceUrl": "https://www.praxisdienst.com/furniture/seating/professional-office-chairs/"
+        },
+        {
+          "depth": 3,
+          "name": "Wheelchairs",
+          "icon": "equipment",
+          "sourceUrl": "https://www.praxisdienst.com/furniture/seating/wheelchairs/"
+        },
+        {
+          "depth": 3,
+          "name": "Cantilever Chairs",
+          "icon": "equipment",
+          "sourceUrl": "https://www.praxisdienst.com/furniture/seating/cantilever-chairs/"
+        },
+        {
+          "depth": 3,
+          "name": "Stools",
+          "icon": "subcategory",
+          "sourceUrl": "https://www.praxisdienst.com/furniture/seating/stools/"
+        },
+        {
+          "depth": 3,
+          "name": "Waiting Room & Visitor Chairs",
+          "icon": "equipment",
+          "sourceUrl": "https://www.praxisdienst.com/furniture/seating/waiting-room-visitor-chairs/"
+        },
+        {
+          "depth": 2,
+          "name": "Filing & Storage",
+          "icon": "stock",
+          "sourceLabel": "Filing and Storage",
+          "sourceUrl": "https://www.praxisdienst.com/furniture/filing-and-storage/"
+        },
+        {
+          "depth": 3,
+          "name": "Dressing & Medicine Cupboards",
+          "icon": "bandage",
+          "sourceUrl": "https://www.praxisdienst.com/furniture/filing-and-storage/dressing-medicine-cupboards/"
+        },
+        {
+          "depth": 3,
+          "name": "Cabinets",
+          "icon": "stock",
+          "sourceUrl": "https://www.praxisdienst.com/furniture/filing-and-storage/cabinets/"
+        },
+        {
+          "depth": 3,
+          "name": "Wardrobes & Lockers",
+          "icon": "stock",
+          "sourceUrl": "https://www.praxisdienst.com/furniture/filing-and-storage/wardrobes-lockers/"
+        },
+        {
+          "depth": 3,
+          "name": "Instrument Tables",
+          "icon": "stock",
+          "sourceUrl": "https://www.praxisdienst.com/furniture/filing-and-storage/instrument-tables/"
+        },
+        {
+          "depth": 3,
+          "name": "Index Card Boxes",
+          "icon": "stock",
+          "sourceUrl": "https://www.praxisdienst.com/furniture/filing-and-storage/index-card-boxes/"
+        },
+        {
+          "depth": 3,
+          "name": "File Cabinets",
+          "icon": "stock",
+          "sourceUrl": "https://www.praxisdienst.com/furniture/filing-and-storage/file-cabinets/"
+        },
+        {
+          "depth": 3,
+          "name": "Medical Fridges",
+          "icon": "stock",
+          "sourceUrl": "https://www.praxisdienst.com/furniture/filing-and-storage/medical-fridges/"
+        },
+        {
+          "depth": 3,
+          "name": "Medicine Cabinets",
+          "icon": "stock",
+          "sourceUrl": "https://www.praxisdienst.com/furniture/filing-and-storage/medicine-cabinets/"
+        },
+        {
+          "depth": 3,
+          "name": "Surgical Furniture",
+          "icon": "equipment",
+          "sourceUrl": "https://www.praxisdienst.com/furniture/filing-and-storage/surgical-furniture/"
+        },
+        {
+          "depth": 3,
+          "name": "Dispensers",
+          "icon": "stock",
+          "sourceUrl": "https://www.praxisdienst.com/furniture/filing-and-storage/dispensers/"
+        },
+        {
+          "depth": 3,
+          "name": "Laboratory Furniture",
+          "icon": "laboratory",
+          "sourceUrl": "https://www.praxisdienst.com/furniture/filing-and-storage/laboratory-furniture/"
+        },
+        {
+          "depth": 3,
+          "name": "Multipurpose & Instrument Trolleys",
+          "icon": "stock",
+          "sourceUrl": "https://www.praxisdienst.com/furniture/filing-and-storage/multipurpose-instrument-trolleys/"
+        },
+        {
+          "depth": 2,
+          "name": "Clinical Lighting",
+          "icon": "subcategory",
+          "sourceLabel": "Lighting and Viewing",
+          "sourceUrl": "https://www.praxisdienst.com/furniture/lighting-and-viewing/"
+        },
+        {
+          "depth": 3,
+          "name": "Surgical Lamps",
+          "icon": "subcategory",
+          "sourceUrl": "https://www.praxisdienst.com/furniture/lighting-and-viewing/surgical-lamps/"
+        },
+        {
+          "depth": 3,
+          "name": "Examination Lights",
+          "icon": "subcategory",
+          "sourceUrl": "https://www.praxisdienst.com/furniture/lighting-and-viewing/examination-lights/"
+        },
+        {
+          "depth": 2,
+          "name": "Furniture Accessories",
+          "icon": "equipment",
+          "sourceLabel": "Miscellaneous Products",
+          "sourceUrl": "https://www.praxisdienst.com/furniture/miscellaneous-products/"
+        },
+        {
+          "depth": 3,
+          "name": "Rubbish Bins",
+          "icon": "equipment",
+          "sourceUrl": "https://www.praxisdienst.com/furniture/miscellaneous-products/rubbish-bins/"
+        },
+        {
+          "depth": 3,
+          "name": "Armrests and Legrests",
+          "icon": "equipment",
+          "sourceUrl": "https://www.praxisdienst.com/furniture/miscellaneous-products/armrests-and-legrests/"
+        },
+        {
+          "depth": 3,
+          "name": "Step Stools",
+          "icon": "equipment",
+          "sourceUrl": "https://www.praxisdienst.com/furniture/miscellaneous-products/step-stools/"
+        },
+        {
+          "depth": 3,
+          "name": "Glove Dispensers",
+          "icon": "gloves",
+          "sourceUrl": "https://www.praxisdienst.com/furniture/miscellaneous-products/glove-dispensers/"
+        },
+        {
+          "depth": 3,
+          "name": "Positioning Aids",
+          "icon": "equipment",
+          "sourceUrl": "https://www.praxisdienst.com/furniture/miscellaneous-products/positioning-aids/"
+        },
+        {
+          "depth": 3,
+          "name": "Paper Towel Dispensers",
+          "icon": "stock",
+          "sourceUrl": "https://www.praxisdienst.com/furniture/miscellaneous-products/paper-towel-dispensers/"
+        },
+        {
+          "depth": 3,
+          "name": "Medical Privacy Screens",
+          "icon": "equipment",
+          "sourceUrl": "https://www.praxisdienst.com/furniture/miscellaneous-products/medical-privacy-screens/"
+        },
+        {
+          "depth": 3,
+          "name": "Wall-Mounted Dispensers",
+          "icon": "stock",
+          "sourceUrl": "https://www.praxisdienst.com/furniture/miscellaneous-products/wall-mounted-dispensers/"
+        },
+        {
+          "depth": 3,
+          "name": "Play Corner",
+          "icon": "equipment",
+          "sourceUrl": "https://www.praxisdienst.com/furniture/miscellaneous-products/play-corner/"
+        },
+        {
+          "depth": 3,
+          "name": "Energy Conservation & Smart Home",
+          "icon": "equipment",
+          "sourceUrl": "https://www.praxisdienst.com/furniture/miscellaneous-products/energy-conservation-smart-home/"
+        },
+        {
+          "depth": 1,
+          "name": "Organisation",
+          "icon": "stock",
+          "sourceUrl": "https://www.praxisdienst.com/organisation/"
+        },
+        {
+          "depth": 2,
+          "name": "Doctors' Bags & Cases",
+          "icon": "stock",
+          "sourceLabel": "Doctors' Bags and Briefcases",
+          "sourceUrl": "https://www.praxisdienst.com/organisation/doctors-bags-and-briefcases/"
+        },
+        {
+          "depth": 3,
+          "name": "Ampoule Holders",
+          "icon": "equipment",
+          "sourceUrl": "https://www.praxisdienst.com/organisation/doctors-bags-and-briefcases/ampoule-holders/"
+        },
+        {
+          "depth": 3,
+          "name": "Doctors' Cases",
+          "icon": "stock",
+          "sourceUrl": "https://www.praxisdienst.com/organisation/doctors-bags-and-briefcases/doctors-cases/"
+        },
+        {
+          "depth": 3,
+          "name": "Gladstone Bags & Nurse Bags",
+          "icon": "stock",
+          "sourceUrl": "https://www.praxisdienst.com/organisation/doctors-bags-and-briefcases/gladstone-bags-nurse-bags/"
+        },
+        {
+          "depth": 3,
+          "name": "Expanding Folders",
+          "icon": "stock",
+          "sourceUrl": "https://www.praxisdienst.com/organisation/doctors-bags-and-briefcases/expanding-folders/"
+        },
+        {
+          "depth": 2,
+          "name": "Office Supplies",
+          "icon": "subcategory",
+          "sourceUrl": "https://www.praxisdienst.com/organisation/office-supplies/"
+        },
+        {
+          "depth": 3,
+          "name": "File Card Holders & Brochure Stands",
+          "icon": "equipment",
+          "sourceUrl": "https://www.praxisdienst.com/organisation/office-supplies/file-card-holders-brochure-stands/"
+        },
+        {
+          "depth": 3,
+          "name": "Medical File Cards",
+          "icon": "subcategory",
+          "sourceUrl": "https://www.praxisdienst.com/organisation/office-supplies/medical-file-cards/"
+        },
+        {
+          "depth": 3,
+          "name": "Card Readers",
+          "icon": "subcategory",
+          "sourceUrl": "https://www.praxisdienst.com/organisation/office-supplies/card-readers/"
+        },
+        {
+          "depth": 3,
+          "name": "Medical Keyboards & Mice",
+          "icon": "subcategory",
+          "sourceLabel": "Medical Keyboards & Mouses",
+          "sourceUrl": "https://www.praxisdienst.com/organisation/office-supplies/medical-keyboards-mouses/"
+        },
+        {
+          "depth": 3,
+          "name": "Name Badges",
+          "icon": "subcategory",
+          "sourceUrl": "https://www.praxisdienst.com/organisation/office-supplies/name-badges/"
+        },
+        {
+          "depth": 3,
+          "name": "Appointment Books",
+          "icon": "medication",
+          "sourceUrl": "https://www.praxisdienst.com/organisation/office-supplies/appointment-books/"
+        },
+        {
+          "depth": 1,
+          "name": "Medical Clothing",
+          "icon": "gloves",
+          "sourceUrl": "https://www.praxisdienst.com/medical-clothing/"
+        },
+        {
+          "depth": 2,
+          "name": "Medical Workwear",
+          "icon": "gloves",
+          "sourceUrl": "https://www.praxisdienst.com/medical-clothing/medical-workwear/"
+        },
+        {
+          "depth": 3,
+          "name": "Doctor's Trousers",
+          "icon": "gloves",
+          "sourceUrl": "https://www.praxisdienst.com/medical-clothing/medical-workwear/doctor-s-trousers/"
+        },
+        {
+          "depth": 3,
+          "name": "Lab Coats",
+          "icon": "gloves",
+          "sourceUrl": "https://www.praxisdienst.com/medical-clothing/medical-workwear/lab-coats/"
+        },
+        {
+          "depth": 3,
+          "name": "Jackets",
+          "icon": "gloves",
+          "sourceUrl": "https://www.praxisdienst.com/medical-clothing/medical-workwear/jackets/"
+        },
+        {
+          "depth": 3,
+          "name": "Scrub Tops",
+          "icon": "gloves",
+          "sourceUrl": "https://www.praxisdienst.com/medical-clothing/medical-workwear/scrub-tops/"
+        },
+        {
+          "depth": 3,
+          "name": "Lab Clothing",
+          "icon": "gloves",
+          "sourceUrl": "https://www.praxisdienst.com/medical-clothing/medical-workwear/lab-clothing/"
+        },
+        {
+          "depth": 3,
+          "name": "Medical Shirts",
+          "icon": "gloves",
+          "sourceUrl": "https://www.praxisdienst.com/medical-clothing/medical-workwear/medical-shirts/"
+        },
+        {
+          "depth": 2,
+          "name": "Medical Shoes",
+          "icon": "gloves",
+          "sourceUrl": "https://www.praxisdienst.com/medical-clothing/medical-shoes/"
+        },
+        {
+          "depth": 3,
+          "name": "Nursing Shoes & Safety Shoes",
+          "icon": "gloves",
+          "sourceUrl": "https://www.praxisdienst.com/medical-clothing/medical-shoes/nursing-shoes-safety-shoes/"
+        },
+        {
+          "depth": 3,
+          "name": "Socks and Stockings",
+          "icon": "gloves",
+          "sourceUrl": "https://www.praxisdienst.com/medical-clothing/medical-shoes/socks-and-stockings/"
+        },
+        {
+          "depth": 3,
+          "name": "Safety Shoes",
+          "icon": "gloves",
+          "sourceUrl": "https://www.praxisdienst.com/medical-clothing/medical-shoes/safety-shoes/"
+        },
+        {
+          "depth": 2,
+          "name": "Textiles",
+          "icon": "subcategory",
+          "sourceUrl": "https://www.praxisdienst.com/medical-clothing/textiles/"
+        },
+        {
+          "depth": 3,
+          "name": "Towels",
+          "icon": "subcategory",
+          "sourceUrl": "https://www.praxisdienst.com/medical-clothing/textiles/towels/"
+        },
+        {
+          "depth": 3,
+          "name": "Blankets",
+          "icon": "subcategory",
+          "sourceUrl": "https://www.praxisdienst.com/medical-clothing/textiles/blankets/"
+        },
+        {
+          "depth": 3,
+          "name": "Textile Covers",
+          "icon": "subcategory",
+          "sourceUrl": "https://www.praxisdienst.com/medical-clothing/textiles/textile-covers/"
+        }
+      ]
+    },
+    {
+      "sourceDepartment": "Dental",
+      "sourceUrl": "https://www.praxisdienst.com/dental/",
+      "name": "Dental",
+      "icon": "dental",
+      "nodes": [
+        {
+          "depth": 1,
+          "name": "Dental Treatment",
+          "icon": "dental",
+          "sourceLabel": "Treatment"
+        },
+        {
+          "depth": 2,
+          "name": "Impressions",
+          "icon": "dental"
+        },
+        {
+          "depth": 3,
+          "name": "Impression Material",
+          "icon": "dental"
+        },
+        {
+          "depth": 3,
+          "name": "Mixing",
+          "icon": "dental"
+        },
+        {
+          "depth": 3,
+          "name": "Impression Trays",
+          "icon": "dental"
+        },
+        {
+          "depth": 3,
+          "name": "Adhesives",
+          "icon": "dental"
+        },
+        {
+          "depth": 2,
+          "name": "Endodontics",
+          "icon": "dental"
+        },
+        {
+          "depth": 3,
+          "name": "Gutta Percha",
+          "icon": "dental"
+        },
+        {
+          "depth": 3,
+          "name": "Paper Points",
+          "icon": "dental"
+        },
+        {
+          "depth": 3,
+          "name": "Root Canal Fillings",
+          "icon": "dental"
+        },
+        {
+          "depth": 3,
+          "name": "Irrigation Solution",
+          "icon": "dental"
+        },
+        {
+          "depth": 2,
+          "name": "Filling Material",
+          "icon": "subcategory"
+        },
+        {
+          "depth": 3,
+          "name": "Enamel & Dentine Etching",
+          "icon": "subcategory"
+        },
+        {
+          "depth": 3,
+          "name": "Bonding",
+          "icon": "subcategory"
+        },
+        {
+          "depth": 3,
+          "name": "Light-Curing Composites",
+          "icon": "subcategory"
+        },
+        {
+          "depth": 3,
+          "name": "Cavity Liners & Pulp Protection",
+          "icon": "subcategory",
+          "sourceLabel": "Underfilling/Pulp Protection"
+        },
+        {
+          "depth": 3,
+          "name": "Cements",
+          "icon": "subcategory"
+        },
+        {
+          "depth": 3,
+          "name": "Matrices & Accessories",
+          "icon": "subcategory"
+        },
+        {
+          "depth": 3,
+          "name": "Articulating Paper",
+          "icon": "subcategory"
+        },
+        {
+          "depth": 3,
+          "name": "Accessories",
+          "icon": "subcategory",
+          "sourceLabel": "Acessories"
+        },
+        {
+          "depth": 2,
+          "name": "Preventive Dental Care",
+          "icon": "dental",
+          "sourceLabel": "Prophylaxis"
+        },
+        {
+          "depth": 3,
+          "name": "Desensitisation",
+          "icon": "dental"
+        },
+        {
+          "depth": 3,
+          "name": "Tooth Models",
+          "icon": "dental"
+        },
+        {
+          "depth": 3,
+          "name": "Teeth Cleaning",
+          "icon": "dental"
+        },
+        {
+          "depth": 3,
+          "name": "Periodontal Care",
+          "icon": "dental"
+        },
+        {
+          "depth": 2,
+          "name": "Wound Care",
+          "icon": "bandage"
+        },
+        {
+          "depth": 3,
+          "name": "Suture Material",
+          "icon": "bandage"
+        },
+        {
+          "depth": 3,
+          "name": "Cooling Compresses",
+          "icon": "bandage"
+        },
+        {
+          "depth": 1,
+          "name": "Dental Practice Hygiene",
+          "icon": "infection",
+          "sourceLabel": "Practice Hygiene"
+        },
+        {
+          "depth": 2,
+          "name": "Disinfection",
+          "icon": "infection"
+        },
+        {
+          "depth": 3,
+          "name": "Disinfection for Surfaces & Floors",
+          "icon": "infection"
+        },
+        {
+          "depth": 3,
+          "name": "Disinfection for Hands",
+          "icon": "infection"
+        },
+        {
+          "depth": 3,
+          "name": "Disinfection Units for Rooms",
+          "icon": "infection"
+        },
+        {
+          "depth": 3,
+          "name": "Disinfection for Instruments",
+          "icon": "infection"
+        },
+        {
+          "depth": 3,
+          "name": "Instrument Sterilisation",
+          "icon": "infection"
+        },
+        {
+          "depth": 3,
+          "name": "Disinfection for Aspirators",
+          "icon": "infection"
+        },
+        {
+          "depth": 2,
+          "name": "Care",
+          "icon": "subcategory"
+        },
+        {
+          "depth": 3,
+          "name": "Washing Lotion",
+          "icon": "subcategory"
+        },
+        {
+          "depth": 3,
+          "name": "Skincare Products",
+          "icon": "subcategory"
+        },
+        {
+          "depth": 3,
+          "name": "Washing Powder",
+          "icon": "subcategory"
+        },
+        {
+          "depth": 2,
+          "name": "Paper & Textile Articles",
+          "icon": "subcategory"
+        },
+        {
+          "depth": 3,
+          "name": "Paper Tissues",
+          "icon": "subcategory"
+        },
+        {
+          "depth": 3,
+          "name": "Dental Napkins",
+          "icon": "dental"
+        },
+        {
+          "depth": 3,
+          "name": "Dental Bibs",
+          "icon": "dental"
+        },
+        {
+          "depth": 3,
+          "name": "Treatment Covers",
+          "icon": "subcategory"
+        },
+        {
+          "depth": 3,
+          "name": "Tray Paper",
+          "icon": "subcategory"
+        },
+        {
+          "depth": 3,
+          "name": "Operating Theatre Drapes",
+          "icon": "subcategory"
+        },
+        {
+          "depth": 1,
+          "name": "Consumables",
+          "icon": "category"
+        },
+        {
+          "depth": 2,
+          "name": "Aspiration & Rinsing Cups",
+          "icon": "subcategory"
+        },
+        {
+          "depth": 3,
+          "name": "Saliva Ejectors",
+          "icon": "subcategory"
+        },
+        {
+          "depth": 3,
+          "name": "Aspirator Tips",
+          "icon": "subcategory"
+        },
+        {
+          "depth": 2,
+          "name": "Syringes & Hypodermic Needles",
+          "icon": "syringe"
+        },
+        {
+          "depth": 3,
+          "name": "Ampoule Syringes",
+          "icon": "syringe"
+        },
+        {
+          "depth": 3,
+          "name": "Application Cannulas",
+          "icon": "syringe"
+        },
+        {
+          "depth": 3,
+          "name": "Single-Use Cannulas",
+          "icon": "syringe"
+        },
+        {
+          "depth": 3,
+          "name": "Disposable Syringes",
+          "icon": "syringe"
+        },
+        {
+          "depth": 3,
+          "name": "Dental Irrigation Cannulas",
+          "icon": "syringe"
+        },
+        {
+          "depth": 3,
+          "name": "Sharps Boxes",
+          "icon": "syringe"
+        },
+        {
+          "depth": 3,
+          "name": "Mixing Tips",
+          "icon": "syringe"
+        },
+        {
+          "depth": 2,
+          "name": "Cotton & Cellulose",
+          "icon": "subcategory"
+        },
+        {
+          "depth": 3,
+          "name": "Dental Swabs",
+          "icon": "dental"
+        },
+        {
+          "depth": 3,
+          "name": "Cotton Pellets",
+          "icon": "subcategory"
+        },
+        {
+          "depth": 3,
+          "name": "Cotton Rolls",
+          "icon": "subcategory"
+        },
+        {
+          "depth": 2,
+          "name": "Reward",
+          "icon": "subcategory"
+        },
+        {
+          "depth": 3,
+          "name": "Toys",
+          "icon": "subcategory"
+        },
+        {
+          "depth": 3,
+          "name": "Motivation Aids",
+          "icon": "subcategory"
+        },
+        {
+          "depth": 1,
+          "name": "Personal Protective Equipment",
+          "icon": "infection",
+          "sourceLabel": "Protective Clothing"
+        },
+        {
+          "depth": 2,
+          "name": "Dental Gloves",
+          "icon": "gloves"
+        },
+        {
+          "depth": 3,
+          "name": "Cleaning Gloves",
+          "icon": "gloves"
+        },
+        {
+          "depth": 3,
+          "name": "Sterile Disposable Gloves",
+          "icon": "gloves"
+        },
+        {
+          "depth": 3,
+          "name": "Non-Sterile Disposable Gloves",
+          "icon": "gloves"
+        },
+        {
+          "depth": 2,
+          "name": "Mouth & Face Protection",
+          "icon": "subcategory"
+        },
+        {
+          "depth": 3,
+          "name": "Eye Protection",
+          "icon": "subcategory"
+        },
+        {
+          "depth": 3,
+          "name": "Caps",
+          "icon": "subcategory"
+        },
+        {
+          "depth": 3,
+          "name": "Mouth & Nose Protection",
+          "icon": "subcategory"
+        },
+        {
+          "depth": 2,
+          "name": "Dental Clothing",
+          "icon": "gloves"
+        },
+        {
+          "depth": 3,
+          "name": "Dentist Clothing",
+          "icon": "gloves"
+        },
+        {
+          "depth": 3,
+          "name": "Disposable Protective Clothing",
+          "icon": "infection"
+        },
+        {
+          "depth": 3,
+          "name": "Surgical Clothing",
+          "icon": "gloves"
+        },
+        {
+          "depth": 3,
+          "name": "Radiation Protection",
+          "icon": "gloves"
+        },
+        {
+          "depth": 1,
+          "name": "Dental Instruments",
+          "icon": "dental"
+        },
+        {
+          "depth": 2,
+          "name": "Dental Tools & Instruments",
+          "icon": "dental"
+        },
+        {
+          "depth": 3,
+          "name": "Filling Instruments",
+          "icon": "dental"
+        },
+        {
+          "depth": 3,
+          "name": "Crown Instruments",
+          "icon": "dental"
+        },
+        {
+          "depth": 3,
+          "name": "Dental Mirrors",
+          "icon": "dental"
+        },
+        {
+          "depth": 3,
+          "name": "Periodontometers",
+          "icon": "dental"
+        },
+        {
+          "depth": 3,
+          "name": "Rotary Instruments",
+          "icon": "dental"
+        },
+        {
+          "depth": 3,
+          "name": "Dental Tweezers",
+          "icon": "dental"
+        },
+        {
+          "depth": 3,
+          "name": "Dental Scissors",
+          "icon": "dental"
+        },
+        {
+          "depth": 3,
+          "name": "Dental Sets",
+          "icon": "dental"
+        },
+        {
+          "depth": 3,
+          "name": "Scalers",
+          "icon": "dental"
+        },
+        {
+          "depth": 3,
+          "name": "Dental Probes",
+          "icon": "dental"
+        },
+        {
+          "depth": 2,
+          "name": "Trays & Accessories",
+          "icon": "subcategory"
+        },
+        {
+          "depth": 3,
+          "name": "Instrument Trays",
+          "icon": "subcategory"
+        },
+        {
+          "depth": 3,
+          "name": "Kidney Dishes",
+          "icon": "subcategory"
+        },
+        {
+          "depth": 3,
+          "name": "Trays",
+          "icon": "subcategory"
+        },
+        {
+          "depth": 2,
+          "name": "Surgical Dental Instruments",
+          "icon": "dental"
+        },
+        {
+          "depth": 3,
+          "name": "Surgical Needle Holders",
+          "icon": "equipment"
+        },
+        {
+          "depth": 3,
+          "name": "Scalpels, Blades & Handles",
+          "icon": "dental"
+        },
+        {
+          "depth": 3,
+          "name": "Root Elevators",
+          "icon": "dental"
+        },
+        {
+          "depth": 3,
+          "name": "Forceps",
+          "icon": "equipment"
+        },
+        {
+          "depth": 1,
+          "name": "Dental Equipment",
+          "icon": "dental"
+        },
+        {
+          "depth": 2,
+          "name": "Equipment",
+          "icon": "equipment"
+        },
+        {
+          "depth": 3,
+          "name": "Electrocautery Devices",
+          "icon": "equipment",
+          "sourceLabel": "Electrocauters"
+        },
+        {
+          "depth": 3,
+          "name": "Electrosurgical Units",
+          "icon": "equipment"
+        },
+        {
+          "depth": 3,
+          "name": "Capsule Mixers",
+          "icon": "equipment"
+        },
+        {
+          "depth": 3,
+          "name": "Clinical Refrigerators",
+          "icon": "equipment",
+          "sourceLabel": "Refrigerator"
+        },
+        {
+          "depth": 3,
+          "name": "Card Readers",
+          "icon": "equipment"
+        },
+        {
+          "depth": 3,
+          "name": "Material Dispensers",
+          "icon": "stock"
+        },
+        {
+          "depth": 3,
+          "name": "Polymerisation Lamps",
+          "icon": "equipment"
+        },
+        {
+          "depth": 2,
+          "name": "Headlamps & Loupes",
+          "icon": "subcategory"
+        },
+        {
+          "depth": 3,
+          "name": "Headlamps",
+          "icon": "subcategory"
+        },
+        {
+          "depth": 3,
+          "name": "Loupes",
+          "icon": "subcategory"
+        }
+      ]
+    },
+    {
+      "sourceDepartment": "Veterinary",
+      "sourceUrl": "https://www.praxisdienst.com/veterinary/",
+      "name": "Veterinary",
+      "icon": "veterinary",
+      "nodes": [
+        {
+          "depth": 1,
+          "name": "Injection & Infusion",
+          "icon": "syringe",
+          "sourceLabel": "Injections"
+        },
+        {
+          "depth": 2,
+          "name": "Blood Collection",
+          "icon": "syringe"
+        },
+        {
+          "depth": 3,
+          "name": "Blood Collection Systems",
+          "icon": "syringe"
+        },
+        {
+          "depth": 3,
+          "name": "Blood Sedimentation Devices",
+          "icon": "syringe"
+        },
+        {
+          "depth": 3,
+          "name": "Phlebotomy",
+          "icon": "syringe"
+        },
+        {
+          "depth": 2,
+          "name": "Infusion & Transfusion",
+          "icon": "syringe"
+        },
+        {
+          "depth": 3,
+          "name": "Infusion Devices",
+          "icon": "syringe"
+        },
+        {
+          "depth": 3,
+          "name": "Infusion Holders",
+          "icon": "syringe"
+        },
+        {
+          "depth": 3,
+          "name": "Infusion Solution",
+          "icon": "syringe"
+        },
+        {
+          "depth": 3,
+          "name": "Perfusion Sets",
+          "icon": "heart"
+        },
+        {
+          "depth": 3,
+          "name": "Transfusion Sets",
+          "icon": "syringe"
+        },
+        {
+          "depth": 2,
+          "name": "Needles",
+          "icon": "subcategory"
+        },
+        {
+          "depth": 3,
+          "name": "Single-Use Cannulae",
+          "icon": "syringe"
+        },
+        {
+          "depth": 3,
+          "name": "Reusable Hypodermic Needles",
+          "icon": "subcategory"
+        },
+        {
+          "depth": 3,
+          "name": "IV Catheters",
+          "icon": "veterinary"
+        },
+        {
+          "depth": 2,
+          "name": "Injection Accessories",
+          "icon": "syringe"
+        },
+        {
+          "depth": 3,
+          "name": "Ampoule Breaker",
+          "icon": "medication"
+        },
+        {
+          "depth": 3,
+          "name": "Tourniquets",
+          "icon": "syringe"
+        },
+        {
+          "depth": 2,
+          "name": "Veterinary Syringes",
+          "icon": "syringe"
+        },
+        {
+          "depth": 3,
+          "name": "Disposable Syringes",
+          "icon": "syringe"
+        },
+        {
+          "depth": 3,
+          "name": "Vaccination Guns",
+          "icon": "syringe"
+        },
+        {
+          "depth": 3,
+          "name": "Needleless Syringes",
+          "icon": "syringe"
+        },
+        {
+          "depth": 1,
+          "name": "Diagnostics & Emergency Care",
+          "icon": "stethoscope",
+          "sourceLabel": "Diagnostics & Emergency"
+        },
+        {
+          "depth": 2,
+          "name": "General Examination",
+          "icon": "subcategory"
+        },
+        {
+          "depth": 3,
+          "name": "Blood Pressure Monitor",
+          "icon": "heart"
+        },
+        {
+          "depth": 3,
+          "name": "Diagnostic Lamps",
+          "icon": "stethoscope"
+        },
+        {
+          "depth": 3,
+          "name": "Otoscopes",
+          "icon": "stethoscope"
+        },
+        {
+          "depth": 3,
+          "name": "Animal Thermometer",
+          "icon": "thermometer"
+        },
+        {
+          "depth": 3,
+          "name": "Veterinary Stethoscopes",
+          "icon": "stethoscope"
+        },
+        {
+          "depth": 3,
+          "name": "Scales & Tape Measures",
+          "icon": "subcategory"
+        },
+        {
+          "depth": 2,
+          "name": "Diagnostic Accessories",
+          "icon": "stethoscope"
+        },
+        {
+          "depth": 3,
+          "name": "Battery, Battery Handles & Chargers",
+          "icon": "stethoscope"
+        },
+        {
+          "depth": 3,
+          "name": "Disposable Batteries & Accumulators",
+          "icon": "stethoscope"
+        },
+        {
+          "depth": 2,
+          "name": "Emergency & First Aid",
+          "icon": "firstAid",
+          "sourceLabel": "Emergency"
+        },
+        {
+          "depth": 3,
+          "name": "Aspirators & Pumps",
+          "icon": "firstAid"
+        },
+        {
+          "depth": 3,
+          "name": "Rescue & Transport",
+          "icon": "firstAid"
+        },
+        {
+          "depth": 3,
+          "name": "Emergency Bags & Kits",
+          "icon": "firstAid"
+        },
+        {
+          "depth": 3,
+          "name": "First Aid Supplies",
+          "icon": "firstAid"
+        },
+        {
+          "depth": 2,
+          "name": "Specific Diagnostics",
+          "icon": "stethoscope"
+        },
+        {
+          "depth": 3,
+          "name": "Ophthalmoscopes",
+          "icon": "stethoscope"
+        },
+        {
+          "depth": 3,
+          "name": "Dermatoscopy",
+          "icon": "stethoscope"
+        },
+        {
+          "depth": 3,
+          "name": "Electrocardiographs",
+          "icon": "stethoscope"
+        },
+        {
+          "depth": 3,
+          "name": "Glucometer",
+          "icon": "stethoscope"
+        },
+        {
+          "depth": 3,
+          "name": "Endoscopy",
+          "icon": "stethoscope"
+        },
+        {
+          "depth": 3,
+          "name": "Headlamps & Magnifying Glasses",
+          "icon": "stethoscope"
+        },
+        {
+          "depth": 3,
+          "name": "Lasers",
+          "icon": "stethoscope"
+        },
+        {
+          "depth": 3,
+          "name": "Percussion Hammers",
+          "icon": "stethoscope"
+        },
+        {
+          "depth": 3,
+          "name": "X-Ray Equipment",
+          "icon": "equipment"
+        },
+        {
+          "depth": 3,
+          "name": "Veterinary Tonometer",
+          "icon": "veterinary"
+        },
+        {
+          "depth": 3,
+          "name": "Sonography",
+          "icon": "stethoscope"
+        },
+        {
+          "depth": 2,
+          "name": "Anatomical Animal Models",
+          "icon": "veterinary"
+        },
+        {
+          "depth": 3,
+          "name": "Animal Acupuncture Models",
+          "icon": "veterinary"
+        },
+        {
+          "depth": 3,
+          "name": "Veterinary Anatomy Charts",
+          "icon": "veterinary"
+        },
+        {
+          "depth": 3,
+          "name": "Animal Organ Models",
+          "icon": "veterinary"
+        },
+        {
+          "depth": 3,
+          "name": "Animal Preparations",
+          "icon": "veterinary"
+        },
+        {
+          "depth": 3,
+          "name": "Animal Skeleton Models",
+          "icon": "veterinary"
+        },
+        {
+          "depth": 3,
+          "name": "Animal Training Models",
+          "icon": "veterinary"
+        },
+        {
+          "depth": 1,
+          "name": "Hygiene & Infection Control",
+          "icon": "infection",
+          "sourceLabel": "Hygiene"
+        },
+        {
+          "depth": 2,
+          "name": "Disinfectants",
+          "icon": "infection"
+        },
+        {
+          "depth": 3,
+          "name": "Surfaces",
+          "icon": "infection"
+        },
+        {
+          "depth": 3,
+          "name": "Skin & Hands",
+          "icon": "infection"
+        },
+        {
+          "depth": 3,
+          "name": "Instruments",
+          "icon": "infection"
+        },
+        {
+          "depth": 3,
+          "name": "Stable",
+          "icon": "infection"
+        },
+        {
+          "depth": 3,
+          "name": "Air & Room",
+          "icon": "infection"
+        },
+        {
+          "depth": 3,
+          "name": "Laundry",
+          "icon": "infection"
+        },
+        {
+          "depth": 3,
+          "name": "Wounds",
+          "icon": "bandage"
+        },
+        {
+          "depth": 2,
+          "name": "Disposal",
+          "icon": "subcategory"
+        },
+        {
+          "depth": 3,
+          "name": "Waste Bins & Refuse Sacks",
+          "icon": "subcategory"
+        },
+        {
+          "depth": 3,
+          "name": "Sharps Containers",
+          "icon": "subcategory"
+        },
+        {
+          "depth": 3,
+          "name": "Animal Carcass Disposal",
+          "icon": "veterinary"
+        },
+        {
+          "depth": 2,
+          "name": "Paper & Textiles",
+          "icon": "subcategory"
+        },
+        {
+          "depth": 3,
+          "name": "Covers",
+          "icon": "subcategory"
+        },
+        {
+          "depth": 3,
+          "name": "Terry Towels",
+          "icon": "subcategory"
+        },
+        {
+          "depth": 3,
+          "name": "Multipurpose Towels",
+          "icon": "subcategory"
+        },
+        {
+          "depth": 3,
+          "name": "Surgical Drapes",
+          "icon": "subcategory"
+        },
+        {
+          "depth": 3,
+          "name": "Paper Towels",
+          "icon": "subcategory"
+        },
+        {
+          "depth": 3,
+          "name": "Paper Underlays",
+          "icon": "subcategory"
+        },
+        {
+          "depth": 2,
+          "name": "Cleaning & Care Products",
+          "icon": "subcategory"
+        },
+        {
+          "depth": 3,
+          "name": "Instrument Care Products",
+          "icon": "subcategory"
+        },
+        {
+          "depth": 3,
+          "name": "Skin Care",
+          "icon": "subcategory"
+        },
+        {
+          "depth": 3,
+          "name": "Probiotic Cleaners",
+          "icon": "subcategory"
+        },
+        {
+          "depth": 3,
+          "name": "Soaps & Lotions",
+          "icon": "subcategory"
+        },
+        {
+          "depth": 3,
+          "name": "Pest Control",
+          "icon": "subcategory"
+        },
+        {
+          "depth": 3,
+          "name": "Wound Care",
+          "icon": "bandage"
+        },
+        {
+          "depth": 2,
+          "name": "Cleaning & Disinfection Accessories",
+          "icon": "infection"
+        },
+        {
+          "depth": 3,
+          "name": "Dosing Aids",
+          "icon": "infection"
+        },
+        {
+          "depth": 3,
+          "name": "Instrument Trays",
+          "icon": "infection"
+        },
+        {
+          "depth": 3,
+          "name": "Cleaning Brushes",
+          "icon": "infection"
+        },
+        {
+          "depth": 3,
+          "name": "Ultrasonic Cleaners",
+          "icon": "infection"
+        },
+        {
+          "depth": 3,
+          "name": "High Pressure Cleaners",
+          "icon": "infection"
+        },
+        {
+          "depth": 1,
+          "name": "Veterinary Workwear",
+          "icon": "gloves",
+          "sourceLabel": "Clothing"
+        },
+        {
+          "depth": 2,
+          "name": "Specific Protective Equipment",
+          "icon": "infection"
+        },
+        {
+          "depth": 3,
+          "name": "Protective Masks",
+          "icon": "infection"
+        },
+        {
+          "depth": 3,
+          "name": "X-Ray Protection",
+          "icon": "infection"
+        },
+        {
+          "depth": 3,
+          "name": "Overshoes",
+          "icon": "gloves"
+        },
+        {
+          "depth": 3,
+          "name": "Safety Glasses",
+          "icon": "infection"
+        },
+        {
+          "depth": 2,
+          "name": "Protective Clothes",
+          "icon": "infection"
+        },
+        {
+          "depth": 3,
+          "name": "Coats & Aprons",
+          "icon": "infection"
+        },
+        {
+          "depth": 3,
+          "name": "Headgear",
+          "icon": "infection"
+        },
+        {
+          "depth": 3,
+          "name": "Scrub Trousers",
+          "icon": "gloves"
+        },
+        {
+          "depth": 3,
+          "name": "Scrub Tunics",
+          "icon": "gloves"
+        },
+        {
+          "depth": 2,
+          "name": "Workwear",
+          "icon": "gloves"
+        },
+        {
+          "depth": 3,
+          "name": "Trousers",
+          "icon": "gloves"
+        },
+        {
+          "depth": 3,
+          "name": "Outerwear",
+          "icon": "gloves"
+        },
+        {
+          "depth": 3,
+          "name": "Shoes & Socks",
+          "icon": "gloves"
+        },
+        {
+          "depth": 2,
+          "name": "Veterinary Gloves",
+          "icon": "gloves"
+        },
+        {
+          "depth": 3,
+          "name": "Sterile Surgical Gloves",
+          "icon": "gloves"
+        },
+        {
+          "depth": 3,
+          "name": "Non-Sterile Gloves",
+          "icon": "gloves"
+        },
+        {
+          "depth": 1,
+          "name": "Veterinary Therapy",
+          "icon": "veterinary",
+          "sourceLabel": "Therapy"
+        },
+        {
+          "depth": 2,
+          "name": "Anaesthesia",
+          "icon": "subcategory"
+        },
+        {
+          "depth": 3,
+          "name": "Ventilation",
+          "icon": "subcategory"
+        },
+        {
+          "depth": 3,
+          "name": "Positioning Aids",
+          "icon": "subcategory"
+        },
+        {
+          "depth": 3,
+          "name": "Pulse Oximeters",
+          "icon": "heart"
+        },
+        {
+          "depth": 3,
+          "name": "Oxygen Supply",
+          "icon": "subcategory"
+        },
+        {
+          "depth": 3,
+          "name": "Patient Monitors",
+          "icon": "subcategory"
+        },
+        {
+          "depth": 2,
+          "name": "Animal Control",
+          "icon": "veterinary"
+        },
+        {
+          "depth": 3,
+          "name": "Tranquilizing",
+          "icon": "veterinary"
+        },
+        {
+          "depth": 3,
+          "name": "Catching",
+          "icon": "veterinary"
+        },
+        {
+          "depth": 3,
+          "name": "Restraining",
+          "icon": "veterinary"
+        },
+        {
+          "depth": 2,
+          "name": "Treatment & Care",
+          "icon": "subcategory"
+        },
+        {
+          "depth": 3,
+          "name": "Drenchers",
+          "icon": "subcategory"
+        },
+        {
+          "depth": 3,
+          "name": "Acupuncture",
+          "icon": "subcategory"
+        },
+        {
+          "depth": 3,
+          "name": "Obstetrics",
+          "icon": "subcategory"
+        },
+        {
+          "depth": 3,
+          "name": "Farrier Tools",
+          "icon": "subcategory"
+        },
+        {
+          "depth": 3,
+          "name": "Ruminal Magnets",
+          "icon": "subcategory"
+        },
+        {
+          "depth": 3,
+          "name": "Inhalation",
+          "icon": "subcategory"
+        },
+        {
+          "depth": 3,
+          "name": "Specula",
+          "icon": "subcategory"
+        },
+        {
+          "depth": 3,
+          "name": "Animal Identification",
+          "icon": "veterinary"
+        },
+        {
+          "depth": 3,
+          "name": "Veterinary Physiotherapy",
+          "icon": "veterinary"
+        },
+        {
+          "depth": 2,
+          "name": "Surgery",
+          "icon": "subcategory"
+        },
+        {
+          "depth": 3,
+          "name": "Disposable Instruments",
+          "icon": "subcategory"
+        },
+        {
+          "depth": 3,
+          "name": "Disposable Razors",
+          "icon": "subcategory"
+        },
+        {
+          "depth": 3,
+          "name": "Skin Punches & Curettes",
+          "icon": "subcategory"
+        },
+        {
+          "depth": 3,
+          "name": "Instrument Trays",
+          "icon": "subcategory"
+        },
+        {
+          "depth": 3,
+          "name": "Wound Treatment Sets",
+          "icon": "bandage"
+        },
+        {
+          "depth": 3,
+          "name": "Cryotherapy",
+          "icon": "subcategory"
+        },
+        {
+          "depth": 3,
+          "name": "Catheters",
+          "icon": "veterinary"
+        },
+        {
+          "depth": 3,
+          "name": "Castration & Mating Prevention",
+          "icon": "subcategory"
+        },
+        {
+          "depth": 3,
+          "name": "Cauters",
+          "icon": "subcategory"
+        },
+        {
+          "depth": 3,
+          "name": "Reusable Instruments",
+          "icon": "subcategory"
+        },
+        {
+          "depth": 3,
+          "name": "Osteosynthesis",
+          "icon": "subcategory"
+        },
+        {
+          "depth": 3,
+          "name": "Secretion Aspirators",
+          "icon": "subcategory"
+        },
+        {
+          "depth": 3,
+          "name": "Dentistry",
+          "icon": "subcategory"
+        },
+        {
+          "depth": 2,
+          "name": "Grooming Supplies",
+          "icon": "subcategory"
+        },
+        {
+          "depth": 3,
+          "name": "Brushes & Combs",
+          "icon": "subcategory"
+        },
+        {
+          "depth": 3,
+          "name": "Grooming Scissors",
+          "icon": "equipment"
+        },
+        {
+          "depth": 3,
+          "name": "Nail Scissors & Nail Clippers",
+          "icon": "equipment"
+        },
+        {
+          "depth": 3,
+          "name": "Animal Clippers",
+          "icon": "veterinary"
+        },
+        {
+          "depth": 3,
+          "name": "Tick Removers",
+          "icon": "subcategory"
+        },
+        {
+          "depth": 1,
+          "name": "Dressings & Wound Care",
+          "icon": "bandage",
+          "sourceLabel": "Dressing Material"
+        },
+        {
+          "depth": 2,
+          "name": "Bandaging Material",
+          "icon": "bandage"
+        },
+        {
+          "depth": 3,
+          "name": "Compresses",
+          "icon": "bandage"
+        },
+        {
+          "depth": 3,
+          "name": "Compression Bandages",
+          "icon": "bandage"
+        },
+        {
+          "depth": 3,
+          "name": "Gauze & Conforming Bandages",
+          "icon": "bandage"
+        },
+        {
+          "depth": 3,
+          "name": "Net & Tubular Bandages",
+          "icon": "bandage"
+        },
+        {
+          "depth": 3,
+          "name": "Padded Bandages",
+          "icon": "bandage"
+        },
+        {
+          "depth": 3,
+          "name": "Swabs",
+          "icon": "bandage"
+        },
+        {
+          "depth": 3,
+          "name": "Plasters & Tapes",
+          "icon": "bandage"
+        },
+        {
+          "depth": 2,
+          "name": "Stabilisation",
+          "icon": "subcategory"
+        },
+        {
+          "depth": 3,
+          "name": "Splints",
+          "icon": "bandage"
+        },
+        {
+          "depth": 3,
+          "name": "Plaster Casts & Casting Bandages",
+          "icon": "bandage"
+        },
+        {
+          "depth": 3,
+          "name": "Zinc Paste Bandages",
+          "icon": "bandage"
+        },
+        {
+          "depth": 2,
+          "name": "Wound Protection",
+          "icon": "bandage"
+        },
+        {
+          "depth": 3,
+          "name": "Elizabethan Collars",
+          "icon": "bandage"
+        },
+        {
+          "depth": 3,
+          "name": "Boots & Paw Protectors",
+          "icon": "bandage"
+        },
+        {
+          "depth": 3,
+          "name": "Wound Protection Bodysuits",
+          "icon": "bandage"
+        },
+        {
+          "depth": 2,
+          "name": "Wound Closure",
+          "icon": "bandage"
+        },
+        {
+          "depth": 3,
+          "name": "Surgical Needles",
+          "icon": "bandage"
+        },
+        {
+          "depth": 3,
+          "name": "Skin Staplers",
+          "icon": "bandage"
+        },
+        {
+          "depth": 3,
+          "name": "Tissue Adhesive",
+          "icon": "bandage"
+        },
+        {
+          "depth": 3,
+          "name": "Needles & Threads",
+          "icon": "bandage"
+        },
+        {
+          "depth": 1,
+          "name": "Veterinary Laboratory Supplies",
+          "icon": "laboratory",
+          "sourceLabel": "Laboratory Supplies"
+        },
+        {
+          "depth": 2,
+          "name": "Instrument Reprocessing",
+          "icon": "subcategory"
+        },
+        {
+          "depth": 3,
+          "name": "Bag Sealing Devices",
+          "icon": "subcategory"
+        },
+        {
+          "depth": 3,
+          "name": "Autoclave",
+          "icon": "subcategory"
+        },
+        {
+          "depth": 3,
+          "name": "Sterilisation Packaging & Containers",
+          "icon": "infection"
+        },
+        {
+          "depth": 2,
+          "name": "Laboratory Equipment",
+          "icon": "laboratory"
+        },
+        {
+          "depth": 3,
+          "name": "Bunsen Burners & Cartridges",
+          "icon": "laboratory"
+        },
+        {
+          "depth": 3,
+          "name": "Laboratory Vessels",
+          "icon": "laboratory"
+        },
+        {
+          "depth": 3,
+          "name": "Pipettes & Tips",
+          "icon": "laboratory"
+        },
+        {
+          "depth": 3,
+          "name": "Test Tube Stands",
+          "icon": "laboratory"
+        },
+        {
+          "depth": 3,
+          "name": "Dispatch Packaging",
+          "icon": "laboratory"
+        },
+        {
+          "depth": 2,
+          "name": "Laboratory Technology",
+          "icon": "laboratory"
+        },
+        {
+          "depth": 3,
+          "name": "Analysis Devices",
+          "icon": "laboratory"
+        },
+        {
+          "depth": 3,
+          "name": "Incubators",
+          "icon": "laboratory"
+        },
+        {
+          "depth": 3,
+          "name": "Laboratory Scales",
+          "icon": "laboratory"
+        },
+        {
+          "depth": 3,
+          "name": "Microscopes",
+          "icon": "laboratory"
+        },
+        {
+          "depth": 3,
+          "name": "Centrifuges",
+          "icon": "laboratory"
+        },
+        {
+          "depth": 2,
+          "name": "Rapid Tests",
+          "icon": "subcategory"
+        },
+        {
+          "depth": 3,
+          "name": "Urine Test Strips",
+          "icon": "laboratory"
+        },
+        {
+          "depth": 3,
+          "name": "Test Kits",
+          "icon": "kit"
+        },
+        {
+          "depth": 3,
+          "name": "Test Strips for Analysis Devices",
+          "icon": "laboratory"
+        },
+        {
+          "depth": 3,
+          "name": "Test Strips & Solutions",
+          "icon": "laboratory"
+        },
+        {
+          "depth": 2,
+          "name": "Specimen Collection",
+          "icon": "laboratory"
+        },
+        {
+          "depth": 3,
+          "name": "Smear Utensils",
+          "icon": "laboratory"
+        },
+        {
+          "depth": 3,
+          "name": "Capillary Tubes",
+          "icon": "medication"
+        },
+        {
+          "depth": 3,
+          "name": "Dip Slides & Agar Plates",
+          "icon": "laboratory"
+        },
+        {
+          "depth": 3,
+          "name": "Slides",
+          "icon": "laboratory"
+        },
+        {
+          "depth": 1,
+          "name": "Furniture & Organisation",
+          "icon": "equipment"
+        },
+        {
+          "depth": 2,
+          "name": "Office Supplies",
+          "icon": "subcategory"
+        },
+        {
+          "depth": 3,
+          "name": "Document Racks & Leaflet Stands",
+          "icon": "subcategory"
+        },
+        {
+          "depth": 3,
+          "name": "File-Card Boxes & Holders",
+          "icon": "equipment"
+        },
+        {
+          "depth": 3,
+          "name": "Medical File Cards & Accessories",
+          "icon": "subcategory"
+        },
+        {
+          "depth": 3,
+          "name": "Name Badges & Plaques",
+          "icon": "subcategory"
+        },
+        {
+          "depth": 3,
+          "name": "Scheduling Supplies",
+          "icon": "subcategory"
+        },
+        {
+          "depth": 2,
+          "name": "Cases & Bags",
+          "icon": "stock"
+        },
+        {
+          "depth": 3,
+          "name": "Ampoule Cases & Folders",
+          "icon": "medication"
+        },
+        {
+          "depth": 3,
+          "name": "Cooler Boxes",
+          "icon": "stock"
+        },
+        {
+          "depth": 3,
+          "name": "Veterinarian Cases",
+          "icon": "veterinary"
+        },
+        {
+          "depth": 3,
+          "name": "Medical Bags",
+          "icon": "stock"
+        },
+        {
+          "depth": 2,
+          "name": "Clinical Furniture",
+          "icon": "equipment"
+        },
+        {
+          "depth": 3,
+          "name": "Stools",
+          "icon": "equipment"
+        },
+        {
+          "depth": 3,
+          "name": "Instrument Tables",
+          "icon": "equipment"
+        },
+        {
+          "depth": 3,
+          "name": "Refrigerators",
+          "icon": "equipment"
+        },
+        {
+          "depth": 3,
+          "name": "Lights",
+          "icon": "equipment"
+        },
+        {
+          "depth": 3,
+          "name": "Operating Tables & Tubs",
+          "icon": "equipment"
+        },
+        {
+          "depth": 3,
+          "name": "Cabinets",
+          "icon": "stock"
+        },
+        {
+          "depth": 3,
+          "name": "Trolleys",
+          "icon": "stock"
+        },
+        {
+          "depth": 3,
+          "name": "Chairs",
+          "icon": "equipment"
+        },
+        {
+          "depth": 2,
+          "name": "Dispensers",
+          "icon": "stock"
+        },
+        {
+          "depth": 3,
+          "name": "Glove Dispensers",
+          "icon": "gloves"
+        },
+        {
+          "depth": 3,
+          "name": "Paper Towel Dispensers",
+          "icon": "stock"
+        },
+        {
+          "depth": 3,
+          "name": "Dispensing Systems",
+          "icon": "stock"
+        },
+        {
+          "depth": 3,
+          "name": "Wall-Mounted Dispensers",
+          "icon": "stock"
+        },
+        {
+          "depth": 2,
+          "name": "Ward & Animal Housing",
+          "icon": "veterinary",
+          "sourceLabel": "Ward"
+        },
+        {
+          "depth": 3,
+          "name": "Cage Accessories",
+          "icon": "veterinary"
+        },
+        {
+          "depth": 3,
+          "name": "Baskets & Cushions",
+          "icon": "veterinary"
+        },
+        {
+          "depth": 3,
+          "name": "Food & Water Bowls",
+          "icon": "veterinary"
+        },
+        {
+          "depth": 3,
+          "name": "Tablet Splitters & Mortars",
+          "icon": "medication"
+        },
+        {
+          "depth": 3,
+          "name": "Cages & Kennels",
+          "icon": "veterinary"
+        },
+        {
+          "depth": 3,
+          "name": "Heat Lamps",
+          "icon": "veterinary"
+        },
+        {
+          "depth": 3,
+          "name": "Stable Cameras",
+          "icon": "veterinary"
+        },
+        {
+          "depth": 1,
+          "name": "Animal Nutrition",
+          "icon": "veterinary",
+          "sourceLabel": "Animal Feed"
+        },
+        {
+          "depth": 2,
+          "name": "Dietary Supplements",
+          "icon": "medication"
+        },
+        {
+          "depth": 3,
+          "name": "Dogs",
+          "icon": "veterinary"
+        },
+        {
+          "depth": 3,
+          "name": "Calves & Cows",
+          "icon": "veterinary"
+        },
+        {
+          "depth": 3,
+          "name": "Cats",
+          "icon": "veterinary"
+        },
+        {
+          "depth": 3,
+          "name": "Rodents",
+          "icon": "medication"
+        },
+        {
+          "depth": 3,
+          "name": "Horses",
+          "icon": "veterinary"
+        },
+        {
+          "depth": 2,
+          "name": "Snacks & Treats",
+          "icon": "subcategory"
+        },
+        {
+          "depth": 3,
+          "name": "Dog Snacks",
+          "icon": "veterinary"
+        },
+        {
+          "depth": 3,
+          "name": "Horse Snacks",
+          "icon": "subcategory"
+        }
+      ]
+    }
+  ]
+}

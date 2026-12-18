@@ -14,7 +14,7 @@ function readPreferences(): Preferences {
   } catch { return essentialOnly; }
 }
 
-export function Preferences() {
+export function Preferences({ serverBacked=false }: {serverBacked?:boolean}) {
   const [preferences, setPreferences] = useState(essentialOnly);
   const [ready, setReady] = useState(false);
   const [saved, setSaved] = useState('');
@@ -32,7 +32,7 @@ export function Preferences() {
   }
   return <section className="se-service-card se-preferences">
     <h2>Your choices</h2><p>Optional settings start switched off. This frontend loads no analytics or advertising services.</p>
-    <div><h3>Essential storage</h3><p>Keeps items in your basket, remembers the signed-in demo session and saves orders and preferences on this browser.</p></div>
+    <div><h3>Essential storage</h3><p>{serverBacked ? 'A session cookie remembers your account. Your browser keeps basket items, saved products, guest order access and preferences.' : 'Keeps items in your basket, remembers the signed-in demo session and saves orders and preferences on this browser.'}</p></div>
     <div><Switch label="Analytics" checked={preferences.analytics} disabled={!ready} onCheckedChange={analytics => { setPreferences({ ...preferences, analytics }); setSaved(''); }}
       hint="Allow measurement of page visits and shopping journeys when an analytics service is connected."/></div>
     <div><Switch label="Marketing" checked={preferences.marketing} disabled={!ready} onCheckedChange={marketing => { setPreferences({ ...preferences, marketing }); setSaved(''); }}

@@ -1,0 +1,550 @@
+{
+  "schemaVersion": "1.0.0",
+  "sources": [
+    {
+      "id": "synthetic-source",
+      "kind": "internal_review",
+      "title": "Synthetic example data for contract validation",
+      "checkedOn": "2026-12-05",
+      "locator": "urn:silvermedical:catalogue:synthetic-example",
+      "access": "internal"
+    }
+  ],
+  "parties": [
+    {
+      "id": "demo-maker",
+      "name": "Illustrative manufacturer",
+      "roles": [
+        "manufacturer"
+      ]
+    },
+    {
+      "id": "demo-supplier",
+      "name": "Illustrative supplier",
+      "roles": [
+        "supplier"
+      ]
+    }
+  ],
+  "categories": [
+    {
+      "id": "gloves",
+      "label": "Gloves",
+      "templateId": "glove"
+    },
+    {
+      "id": "tips",
+      "label": "Tips",
+      "templateId": "tip"
+    },
+    {
+      "id": "training",
+      "label": "Training supplies",
+      "templateId": "training-supply"
+    }
+  ],
+  "templates": [
+    {
+      "id": "glove",
+      "revision": 1,
+      "attributes": [
+        {
+          "key": "size",
+          "label": "Size",
+          "valueType": "enum",
+          "role": "variant_axis",
+          "filterable": true,
+          "comparable": true,
+          "requiredForPublish": true,
+          "allowedValues": [
+            "s",
+            "m",
+            "l",
+            "xl"
+          ]
+        },
+        {
+          "key": "material",
+          "label": "Material",
+          "valueType": "enum",
+          "role": "specification",
+          "filterable": true,
+          "comparable": true,
+          "requiredForPublish": true,
+          "allowedValues": [
+            "nitrile",
+            "latex",
+            "vinyl"
+          ]
+        },
+        {
+          "key": "sterile",
+          "label": "Sterile",
+          "valueType": "boolean",
+          "role": "specification",
+          "filterable": true,
+          "comparable": true,
+          "requiredForPublish": true
+        }
+      ]
+    },
+    {
+      "id": "tip",
+      "revision": 1,
+      "attributes": [
+        {
+          "key": "diameter",
+          "label": "Diameter",
+          "valueType": "measurement",
+          "role": "variant_axis",
+          "filterable": true,
+          "comparable": true,
+          "requiredForPublish": true,
+          "unit": "mm"
+        },
+        {
+          "key": "single-use",
+          "label": "Single use",
+          "valueType": "boolean",
+          "role": "specification",
+          "filterable": true,
+          "comparable": true,
+          "requiredForPublish": true
+        }
+      ]
+    },
+    {
+      "id": "training-supply",
+      "revision": 1,
+      "attributes": [
+        {
+          "key": "use",
+          "label": "Intended use",
+          "valueType": "enum",
+          "role": "specification",
+          "filterable": true,
+          "comparable": true,
+          "requiredForPublish": true,
+          "allowedValues": [
+            "classroom_training"
+          ]
+        }
+      ]
+    }
+  ],
+  "families": [
+    {
+      "id": "demo-gloves",
+      "brandName": "Illustrative brand",
+      "modelName": "Example glove",
+      "manufacturerId": "demo-maker",
+      "primaryCategoryId": "gloves"
+    },
+    {
+      "id": "demo-tips",
+      "brandName": "Illustrative brand",
+      "modelName": "Example accessory",
+      "manufacturerId": "demo-maker",
+      "primaryCategoryId": "tips"
+    },
+    {
+      "id": "demo-tray",
+      "brandName": "Illustrative brand",
+      "modelName": "Example training tray",
+      "manufacturerId": "demo-maker",
+      "primaryCategoryId": "training"
+    },
+    {
+      "id": "demo-kit",
+      "brandName": "Illustrative brand",
+      "modelName": "Example classroom kit",
+      "manufacturerId": "demo-maker",
+      "primaryCategoryId": "training"
+    }
+  ],
+  "skus": [
+    {
+      "sku": "DEMO-GLOVE-M-BOX",
+      "revision": 1,
+      "familyId": "demo-gloves",
+      "templateRevision": 1,
+      "status": "draft",
+      "identifiers": [
+        {
+          "type": "gtin",
+          "value": "00000000000017",
+          "sourceIds": [
+            "synthetic-source"
+          ],
+          "verification": "reported"
+        },
+        {
+          "type": "mpn",
+          "value": "EX-GLV-M-100",
+          "issuerId": "demo-maker",
+          "sourceIds": [
+            "synthetic-source"
+          ],
+          "verification": "reported"
+        }
+      ],
+      "attributes": [
+        {
+          "key": "size",
+          "value": "m",
+          "sourceIds": [
+            "synthetic-source"
+          ]
+        },
+        {
+          "key": "material",
+          "value": "nitrile",
+          "sourceIds": [
+            "synthetic-source"
+          ]
+        },
+        {
+          "key": "sterile",
+          "value": false,
+          "sourceIds": [
+            "synthetic-source"
+          ]
+        }
+      ],
+      "pack": {
+        "level": "box",
+        "configuration": "homogeneous_pack",
+        "quantity": 100,
+        "unit": "glove"
+      },
+      "inventoryPolicy": {
+        "method": "own_stock",
+        "stockItemId": "demo-glove-boxes",
+        "unitsPerSellablePack": 1,
+        "tracking": "lot",
+        "expiryTracking": false,
+        "deliveryProfileId": "standard"
+      },
+      "sourceIds": [
+        "synthetic-source"
+      ]
+    },
+    {
+      "sku": "DEMO-GLOVE-M-CASE",
+      "revision": 1,
+      "familyId": "demo-gloves",
+      "templateRevision": 1,
+      "status": "draft",
+      "identifiers": [
+        {
+          "type": "gtin",
+          "value": "00000000000024",
+          "sourceIds": [
+            "synthetic-source"
+          ],
+          "verification": "reported"
+        }
+      ],
+      "attributes": [
+        {
+          "key": "size",
+          "value": "m",
+          "sourceIds": [
+            "synthetic-source"
+          ]
+        },
+        {
+          "key": "material",
+          "value": "nitrile",
+          "sourceIds": [
+            "synthetic-source"
+          ]
+        },
+        {
+          "key": "sterile",
+          "value": false,
+          "sourceIds": [
+            "synthetic-source"
+          ]
+        }
+      ],
+      "pack": {
+        "level": "case",
+        "configuration": "homogeneous_pack",
+        "child": {
+          "sku": "DEMO-GLOVE-M-BOX",
+          "quantity": 10
+        }
+      },
+      "inventoryPolicy": {
+        "method": "own_stock",
+        "stockItemId": "demo-sealed-glove-cases",
+        "unitsPerSellablePack": 1,
+        "tracking": "lot",
+        "expiryTracking": false,
+        "deliveryProfileId": "standard"
+      },
+      "sourceIds": [
+        "synthetic-source"
+      ]
+    },
+    {
+      "sku": "DEMO-TIP-BOX",
+      "revision": 1,
+      "familyId": "demo-tips",
+      "templateRevision": 1,
+      "status": "draft",
+      "identifiers": [],
+      "attributes": [
+        {
+          "key": "diameter",
+          "value": {
+            "decimal": "4.25",
+            "unit": "mm"
+          },
+          "sourceIds": [
+            "synthetic-source"
+          ]
+        },
+        {
+          "key": "single-use",
+          "value": true,
+          "sourceIds": [
+            "synthetic-source"
+          ]
+        }
+      ],
+      "pack": {
+        "level": "box",
+        "configuration": "homogeneous_pack",
+        "quantity": 850,
+        "unit": "tip"
+      },
+      "inventoryPolicy": {
+        "method": "own_stock",
+        "stockItemId": "demo-tips-boxes",
+        "unitsPerSellablePack": 1,
+        "tracking": "lot",
+        "expiryTracking": false,
+        "deliveryProfileId": "standard"
+      },
+      "sourceIds": [
+        "synthetic-source"
+      ]
+    },
+    {
+      "sku": "DEMO-TRAIN-TRAY",
+      "revision": 1,
+      "familyId": "demo-tray",
+      "templateRevision": 1,
+      "status": "draft",
+      "identifiers": [],
+      "attributes": [
+        {
+          "key": "use",
+          "value": "classroom_training",
+          "sourceIds": [
+            "synthetic-source"
+          ]
+        }
+      ],
+      "pack": {
+        "level": "each",
+        "configuration": "single_item",
+        "quantity": 1,
+        "unit": "tray"
+      },
+      "inventoryPolicy": {
+        "method": "own_stock",
+        "stockItemId": "demo-training-trays",
+        "unitsPerSellablePack": 1,
+        "tracking": "lot",
+        "expiryTracking": false,
+        "deliveryProfileId": "standard"
+      },
+      "sourceIds": [
+        "synthetic-source"
+      ]
+    },
+    {
+      "sku": "DEMO-TRAIN-KIT",
+      "revision": 1,
+      "familyId": "demo-kit",
+      "templateRevision": 1,
+      "status": "draft",
+      "identifiers": [],
+      "attributes": [
+        {
+          "key": "use",
+          "value": "classroom_training",
+          "sourceIds": [
+            "synthetic-source"
+          ]
+        }
+      ],
+      "pack": {
+        "level": "kit",
+        "configuration": "assortment",
+        "assembly": "store_assembled",
+        "components": [
+          {
+            "sku": "DEMO-TRAIN-TRAY",
+            "quantity": 1
+          },
+          {
+            "sku": "DEMO-GLOVE-M-BOX",
+            "quantity": 1
+          }
+        ],
+        "compositionEvidenceIds": [
+          "synthetic-source"
+        ]
+      },
+      "inventoryPolicy": {
+        "method": "assemble_on_order",
+        "tracking": "lot",
+        "expiryTracking": false,
+        "deliveryProfileId": "standard"
+      },
+      "sourceIds": [
+        "synthetic-source"
+      ]
+    }
+  ],
+  "supplyLanes": [
+    {
+      "id": "demo-supply-tip",
+      "item": {
+        "sku": "DEMO-TIP-BOX",
+        "revision": 1
+      },
+      "supplierId": "demo-supplier",
+      "supplierCode": "EX-SUP-TIP-850",
+      "markets": [
+        "GB",
+        "NI"
+      ],
+      "supplierPackQty": 1,
+      "sourceIds": [
+        "synthetic-source"
+      ],
+      "status": "pending"
+    }
+  ],
+  "documents": [
+    {
+      "id": "demo-tip-datasheet",
+      "type": "datasheet",
+      "documentRevision": "A",
+      "items": [
+        {
+          "sku": "DEMO-TIP-BOX",
+          "revision": 1
+        }
+      ],
+      "markets": [
+        "GB"
+      ],
+      "language": "en-GB",
+      "sourceId": "synthetic-source",
+      "visibility": "internal",
+      "status": "pending"
+    }
+  ],
+  "listings": [
+    {
+      "item": {
+        "sku": "DEMO-TIP-BOX",
+        "revision": 1
+      },
+      "market": "GB",
+      "locale": "en-GB",
+      "slug": "example-otoscope-tip-4-25-mm-box-of-850",
+      "title": "Illustrative otoscope tip, 4.25 mm, box of 850",
+      "status": "pending"
+    }
+  ],
+  "relationships": [
+    {
+      "from": {
+        "sku": "DEMO-TIP-BOX",
+        "revision": 1
+      },
+      "relation": "compatible_with",
+      "target": {
+        "manufacturerId": "demo-maker",
+        "modelRef": "EX-OT-1",
+        "modelRevision": "A"
+      },
+      "conditions": "Illustrative fit claim awaiting verification",
+      "sourceIds": [
+        "synthetic-source"
+      ],
+      "status": "pending"
+    }
+  ],
+  "eligibility": [
+    {
+      "item": {
+        "sku": "DEMO-TIP-BOX",
+        "revision": 1
+      },
+      "market": "GB",
+      "supplyLaneId": "demo-supply-tip",
+      "buyer": {
+        "type": "consumer",
+        "entitlementIds": []
+      },
+      "channel": "storefront",
+      "listing": "pending",
+      "sale": "pending",
+      "profiles": []
+    },
+    {
+      "item": {
+        "sku": "DEMO-TIP-BOX",
+        "revision": 1
+      },
+      "market": "NI",
+      "supplyLaneId": "demo-supply-tip",
+      "buyer": {
+        "type": "consumer",
+        "entitlementIds": []
+      },
+      "channel": "storefront",
+      "listing": "pending",
+      "sale": "held",
+      "statusReason": "Illustrative market review pending",
+      "profiles": []
+    }
+  ],
+  "offers": [
+    {
+      "item": {
+        "sku": "DEMO-TIP-BOX",
+        "revision": 1
+      },
+      "market": "GB",
+      "buyer": {
+        "type": "consumer",
+        "entitlementIds": []
+      },
+      "priceListId": "demo-retail",
+      "currency": "GBP",
+      "taxProfileId": "demo-tax",
+      "netMinor": 2500,
+      "minPacks": 1,
+      "orderMultiple": 1,
+      "tiers": [
+        {
+          "minPacks": 10,
+          "netMinor": 2200
+        }
+      ],
+      "startsAt": "2026-12-05T00:00:00Z",
+      "status": "draft",
+      "checkoutMode": "online",
+      "stockCondition": "standard"
+    }
+  ]
+}

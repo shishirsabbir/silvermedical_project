@@ -8,26 +8,36 @@ The selected homepage design is **The Silver Edit**. In the client preview, choo
 
 ## Start development
 
-From the workspace root, install the dependencies and start Next.js:
+Use Node.js 24 from the workspace root.
 
 ```powershell
-npm install
-npm run dev
+pnpm install
+pnpm dev
 ```
 
-Open the [storefront](http://localhost:3000), [guided shopping demo](http://localhost:3000/demo) or [design system](http://localhost:3000/design-system). Use the port printed by Next.js. The [storefront guide](apps/storefront/README.md) covers test cards, accounts, tracking and release dependencies.
+The command starts the Silver Edit storefront, Tilework staff workspace, Fastify API and service email worker with persistent local SQLite. Open the two **127.0.0.1 URLs printed in the terminal**. A repeat launch prints the existing stack's URLs. The original terminal owns the running services and stops them with Ctrl+C. The pnpm cache is stored under `.local/pnpm-store` on the project drive. The npm workflow still uses `npm install` and `npm run dev`. Choose the development payment method to try an order.
+
+New databases start with the Human, Dental and Veterinary catalogue structure. To load ten synthetic SKUs and example delivery rates, set `SILVER_SEED=1` before starting the development stack. On a fixture database with a generated development account, run `node scripts/seed-photo-catalogue.mjs` to load ten additional demo products with licensed photographs across the three departments. The importer uses local SQLite and local media. Its stock and prices are illustrative. [Photo catalogue assets](assets/catalogue/photo-demo/catalogue.json)
+
+On first launch, open the staff URL and choose **Set up WorkSpace** to create and sign in as the Super Admin. Development fixtures can opt into a generated account using `SILVER_AUTO_STAFF=1` or `npm run staff:setup`. That account's credentials and the local mailbox are under `.local/commerce/`. [Staff guide](apps/admin/README.md)
+
+In the signed-in staff workspace, choose **Add product** to create a draft with photos. **Product images** opens existing galleries by SKU. Development stores uploads in `.local/media/images/`. [Product and photo guide](apps/admin/README.md#add-a-product-with-photos)
+
+The [admin feature inventory](ADMIN_PANEL_FEATURES.md) lists the controls for running the business and publishing the storefront. The isolated customer demo runs with `npm run dev:storefront-preview` when the commerce API URL is unset. The [offline Pine & Pearl preview](deliverables/html/SILVER_MEDICAL_ADMIN_THEME.html) records the previous staff design. See [implementation and acceptance status](docs/development/IMPLEMENTATION_STATUS.md) for verified journeys and release dependencies.
+
+Run `npm test` for the API and worker regression suites. Use `npm run build:all` to build both user interfaces.
 
 1. Read [project instructions](AGENTS.md), [project memory](memory/PROJECT_MEMORY.md), [decisions](memory/DECISIONS.md) and [open questions](memory/OPEN_QUESTIONS.md).
-2. Follow the [development handoff](docs/development/README.md) for scope, unresolved technology choices and the first implementation steps.
-3. Use the [technical specification](docs/plans/UK_MEDICAL_ECOMMERCE_TECHNICAL_SPECIFICATION.md), [25-day plan](docs/plans/UK_MEDICAL_ECOMMERCE_25_DAY_DEVELOPMENT_PLAN.md) and [feature register](docs/registers/DAY_25_FEATURE_REGISTER.json) as the proposed implementation baseline.
+2. Follow the [development handoff](docs/development/README.md) for the application boundaries, integration instructions and acceptance work.
+3. Use the [25-day completion plan](docs/plans/SILVER_MEDICAL_25_DAY_COMPLETION_PLAN.md) to sequence the remaining work. The [original 25-day plan](docs/plans/UK_MEDICAL_ECOMMERCE_25_DAY_DEVELOPMENT_PLAN.md), [technical specification](docs/plans/UK_MEDICAL_ECOMMERCE_TECHNICAL_SPECIFICATION.md) and [feature register](docs/registers/DAY_25_FEATURE_REGISTER.json) define the baseline scope.
 
 ## Repository layout
 
 ```text
 dev/designs/homepage-concepts/  The Silver Edit homepage preview
-apps/                  Next.js storefront and planned admin, API and worker
-packages/              Shared React UI and planned contracts and database code
-infra/                 Future deployment and local-service configuration
+apps/                  Next.js storefront, React staff admin, Fastify API and email worker
+packages/              Shared React UI, commerce contracts and database adapters
+infra/                 Deployment examples and recovery guidance
 docs/
   development/         Development handoff and file-move manifest
   plans/               Readable project, technical and delivery plans
@@ -46,7 +56,7 @@ deliverables/          Current PDFs/HTML and clearly separated archive
 .local/                Ignored previews, bundled tools and migration backup
 ```
 
-The frontend uses Next.js, React, TypeScript and npm workspaces. The confirmed platform direction also includes a React admin, PostgreSQL, Hostinger hosting, Cloudflare R2, Revolut/wallets and PayPal. API framework, ORM and authentication libraries still need selection. The full product-range ambition remains; each product and destination needs its own release eligibility.
+The Next.js storefront and React admin use component-driven design. The Fastify API uses Node SQLite locally and pg for PostgreSQL. Customer and staff sessions are scoped separately. Staff sign in with their work email and password. The production plan uses Hostinger and Cloudflare R2. The intended payment methods are Revolut, wallets and PayPal for eligible products and destinations, subject to merchant approval. The full product range remains the business objective.
 
 ## Useful commands
 

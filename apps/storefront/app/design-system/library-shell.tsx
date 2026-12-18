@@ -20,7 +20,7 @@ export function LibraryShell({ children }: { children: ReactNode }) {
     <a className="lib-skip" href="#library-content">Skip to examples</a>
     <header className="lib-header">
       <div className="lib-header-inner">
-        <div className="lib-identity"><Link href="/" aria-label="Silver Medical homepage"><BrandLogo size={171}/></Link><span className="lib-brand-divider" /><Link className="lib-identity-text" href="/design-system">Design system</Link></div>
+        <div className="lib-identity"><Link href="/" aria-label="SilverMedical homepage"><BrandLogo size={171}/></Link><span className="lib-brand-divider" /><Link className="lib-identity-text" href="/design-system">Design system</Link></div>
         <div className="lib-header-tools">
           <Dialog title="Mobile preview" description="Explore the gallery at a phone width of 390 pixels."
             trigger={<Button size="sm" variant="ghost" className="lib-preview-trigger"><Smartphone size={15}/>Mobile preview</Button>}>
@@ -53,7 +53,7 @@ export function LibraryShell({ children }: { children: ReactNode }) {
           <Select label="Library section" value={active.slug} onChange={e => router.push(sectionPath(e.target.value as Section))} options={sections.map(s => ({ value: s.slug, label: s.title }))}/>
         </div>
         {children}
-        <footer className="lib-footer"><span>Silver Medical UK</span><span>The Silver Edit</span></footer>
+        <footer className="lib-footer"><span>SilverMedical</span><span>The Silver Edit</span></footer>
       </main>
     </div>
   </div>;

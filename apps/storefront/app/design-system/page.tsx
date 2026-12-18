@@ -11,7 +11,7 @@ export default function LibraryOverview() {
     <section className="lib-cover" aria-labelledby="overview-title">
       <img className="lib-cover-photo" src="/images/editorial.webp" alt="" width="1536" height="1024" fetchPriority="high"/>
       <div className="lib-cover-copy">
-        <p className="lib-kicker">Silver Medical design system</p>
+        <p className="lib-kicker">SilverMedical design system</p>
         <h1 id="overview-title">The <em>Silver</em> Edit.</h1>
         <p>Deep emerald and silver set the palette. Cormorant Garamond headlines pair with Manrope for product names, prices and controls.</p>
         <Link className="lib-cover-link" href="#component-index">Explore components <ArrowRight size={16} aria-hidden="true"/></Link>

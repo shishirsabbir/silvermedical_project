@@ -185,6 +185,7 @@ export function ShopProvider({ children }: { children: ReactNode }) {
     trackOrder: (reference, postcode) => state.orders.find(order => accessible(order) && order.reference === reference.trim().toUpperCase() && formatPostcode(order.address.postcode) === formatPostcode(postcode)) };
   return <context.Provider value={value}>{children}</context.Provider>;
 }
+export const useOptionalShop = () => useContext(context);
 export function useShop() {
   const shop = useContext(context);
   if (!shop) throw new Error('The shopping routes require ShopProvider.');

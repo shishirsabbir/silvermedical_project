@@ -7,11 +7,13 @@ import './assets.css';
 const logoArtwork = [
   { variant: 'light', label: 'Primary wordmark', file: 'silver-medical.svg', size: 157 },
   { variant: 'reversed', label: 'Reversed wordmark', file: 'silver-medical-reversed.svg', size: 157 },
-  { variant: 'mark', label: 'Silver emblem', file: 'silver-medical-mark.svg', size: 66 },
+  { variant: 'tile', label: 'Approved emblem', file: 'silvermedical-tile.svg', size: 80 },
   { variant: 'stacked', label: 'Stacked signature', file: 'silver-medical-stacked.svg', size: 88 },
 ] as const satisfies readonly { variant: BrandLogoProps['variant']; label: string; file: string; size: number }[];
 
 const deviceArtwork = [
+  { title: 'Approved emblem', format: '2048 × 2048 · PNG', href: '/brand/silvermedical-tile-2048.png', preview: '/brand/silvermedical-tile.svg' },
+  { title: 'Transparent silver emblem', format: 'SVG', href: '/brand/silver-medical-mark.svg' },
   { title: 'Order message header', format: '900 × 150 · PNG', href: '/brand/identity/service-email-header.png' },
   { title: 'Shopping demo sharing card', format: '1200 × 630 · JPEG', href: '/brand/identity/shopping-demo-social.jpg' },
   { title: 'Dispatch photograph', format: '960 × 720 · WebP', href: '/images/dispatch.webp' },
@@ -70,7 +72,7 @@ export function AssetExamples() {
     <section className="asset-section" id="brand-exports" aria-labelledby="brand-export-heading">
       <div className="lib-specimen-head">
         <h2 id="brand-export-heading">Brand exports</h2>
-        <p>Download the original Silver Medical signatures, sharing card and browser artwork.</p>
+        <p>Download the approved emblem, SilverMedical wordmarks and sharing assets.</p>
       </div>
       <div className="asset-logos">
         {logoArtwork.map(logo => (
@@ -89,12 +91,12 @@ export function AssetExamples() {
           </a>
         </article>
         <article>
-          <h3>Browser &amp; app icons</h3>
+          <h3>Emblem &amp; icons</h3>
           <ul className="asset-files">
             {deviceArtwork.map(file => <li key={file.href}>
               <a href={file.href} download className="asset-file" aria-label={'Download ' + file.title + ', ' + file.format}>
                 {file.href.endsWith('.webmanifest') ? <span className="asset-manifest-icon" aria-hidden="true">{'{ }'}</span>
-                  : <img src={file.href} alt="" width={29} height={29} loading="lazy" />}
+                  : <img src={file.preview ?? file.href} alt="" width={29} height={29} loading="lazy" />}
                 <span><strong>{file.title}</strong><small>{file.format}</small></span><Download aria-hidden="true" size={16} />
               </a>
             </li>)}

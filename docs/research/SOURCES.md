@@ -80,6 +80,10 @@ This register supports the linked analysis. Government/regulator material establ
 
 ## Market and competitor observations
 
+The [UK supplier shortlist](../analysis/04_PRAXISDIENST_AND_COMPETITORS.md#uk-supplier-shortlist) holds the 5 December 2026 source links and scopes for eight UK-facing stores, including catalogue claims, selected delivery and credit terms, manufacturer dealer confirmation and Trustpilot's ranking method.
+
+The [nine-store product data audit](../analysis/04_PRAXISDIENST_AND_COMPETITORS.md#product-data-audit-for-the-catalogue-schema) records the 5 December 2026 product samples and the conflicting retailer barcode examples. The [Silver Medical catalogue contract](../analysis/11_STORE_AND_PRODUCT_DATA.md#silver-medical-catalogue-schema-v100) records GS1 healthcare packaging, JSON Schema, MHRA operating scope and Google channel specifications checked for the design.
+
 | ID | Source | Use and boundary |
 |---|---|---|
 | M01 | [CQC data](https://www.cqc.org.uk/about-us/transparency/using-cqc-data) | England locations, OGL, update caveats; no dataset-count analysis completed |

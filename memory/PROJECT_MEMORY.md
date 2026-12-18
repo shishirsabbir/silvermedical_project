@@ -1,12 +1,54 @@
 # Project memory
 
-Last updated: 22 November 2026. The 8 November business brief remains in memory/BRIEF_2026-11-08.md; the latest requirements are recorded below.
+Updated 8 December 2026. The 8 November business brief remains in memory/BRIEF_2026-11-08.md.
+
+## UK competitor research
+
+On 5 December 2026 the user supplied eight UK medical ecommerce sites for verification. The [UK supplier shortlist](../docs/analysis/04_PRAXISDIENST_AND_COMPETITORS.md#uk-supplier-shortlist) records their published catalogues, retailer-reported stock counts, delivery and credit caveats, and review sources. A market ranking and a matched-price basket remain open.
+
+The follow-up [product data audit](../docs/analysis/04_PRAXISDIENST_AND_COMPETITORS.md#product-data-audit-for-the-catalogue-schema) used samples from all eight stores and Praxisdienst to define [catalogue schema v1.0.0](../docs/analysis/11_STORE_AND_PRODUCT_DATA.md#silver-medical-catalogue-schema-v100). The connected app now saves versioned catalogue records, prepares their publication and checks stock against approved supply lanes. Staff use the [guided product editor](../apps/admin/README.md#add-a-product-with-photos) or enter a single SKU through the JSON contract. Real warehouse intake and advanced fulfilment workflows remain open.
+
+## Tilework staff redesign and feature review
+
+On 4 December 2026 the user chose the Tilework UI library from the supplied local project for the live admin. The redesign uses the local library package in the staff shell and workflow controls. The user will review the [root admin feature inventory](../ADMIN_PANEL_FEATURES.md) and request items individually. The inventory includes editorial storefront controls, alongside the catalogue, order, finance and operations tools. [Decision log](DECISIONS.md) · [Staff guide](../apps/admin/README.md)
+
+## Local commerce implementation
+
+On 8 December 2026 the user authorised Markets, editable Country Data and the first-deployment asset loader. The bundled MobiOrbit snapshot covers 249 countries and territories. Great Britain and Northern Ireland are distinct configured sales destinations. New markets start in Draft. International market settings, per-SKU prices and sale approvals are implemented. Non-GBP payments have been verified with the development simulator. [Decision D060](DECISIONS.md) · [Country sources](../apps/api/assets/countries/README.md)
+
+On 8 December 2026 the user confirmed that every new product photo must fit proportionally on a white 1000 × 1000 px canvas. Upload review shows the source dimensions and square output even when staff skip editing. [Decision D059](DECISIONS.md)
+
+On 7 December 2026 the user approved automatic department-prefixed SKUs with one serial sequence, pencil-controlled slug editing, rich-text product descriptions and contained-pack matching. WorkSpace can record own stock or dropshipping per SKU, with private supplier details for dropshipping. Supplier order routing remains an operational dependency. [Product editor guide](../apps/admin/README.md#add-a-product-with-photos)
+
+On 7 December 2026 the user confirmed **Human**, **Dental** and **Veterinary** as the WorkSpace departments. The four-level starter tree loads on a fresh database. The local database was reset and opens the Quiet Clinical first-run screen to create a Super Admin. Production requires the deployment setup token over HTTPS. [Catalogue guide](../apps/admin/README.md#catalogue-structure) · [Deployment guide](../infra/README.md#prepare-a-release) · [Changelog](../CHANGELOG.md)
+
+On 6 December 2026 the user requested a MobiOrbit-style media library and image editor with an edge-to-edge workspace. Staff can browse SKU-linked uploads as files or by product, with paginated metadata and lazy thumbnails. The image editor saves a new copy for catalogue review. [Staff media workflow](../apps/admin/README.md#add-a-product-with-photos)
+
+The development launcher supports pnpm workspace installs and returns the existing service URLs on repeat launches from the same checkout. The pnpm store is under the ignored `.local/` directory on the project drive. [Development startup](../README.md#start-development)
+
+On 5 December 2026 the user requested ten products across departments with real images. Ten photo-backed SKUs were loaded into the local catalogue across all eight departments, with source and licence links on product pages. The SKU data, prices and stock are demo records. [Photo sources and fixture data](../assets/catalogue/photo-demo/catalogue.json) · [Local importer](../scripts/seed-photo-catalogue.mjs)
+
+On 1 December 2026 the user requested a dedicated product editor with image uploads, local storage during development and Cloudflare R2 later. Staff can add a draft, preview multiple photos, choose its main image and manage existing galleries from WorkSpace. The Fastify API writes optimized WebP files and thumbnails to local disk and tracks them in SQLite. The connected shop shows the approved gallery for the selected territory. The private production bucket and migration of existing uploads still need verification. [Staff guide](../apps/admin/README.md#add-a-product-with-photos)
+
+On 30 November 2026 the user requested implementation of the business platform, API, staff admin and storefront. The repository now has a connected Next.js shop, React staff workspace, standalone Fastify API, database-backed order and inventory records, and a service email worker. The local data and payment examples are synthetic. Browser journeys, database tests and a recovery rehearsal are recorded separately from owner and provider acceptance. The actual 250-record stock intake and commercial launch remain open. [Run the system](../README.md#start-development) · [Implementation evidence](../docs/development/IMPLEMENTATION_STATUS.md)
+
+On 1 December 2026 the user chose email and password for WorkSpace staff sign-in and requested a reset of the development SQLite database. Invited staff activate their accounts by setting a password. [Decision log](DECISIONS.md)
+
+## Development database
+
+Use SQLite for local development. Staging and production use PostgreSQL. The Days 2–3 stack spike validates both database profiles and Day 5 verifies the integrated sandbox flow on staging PostgreSQL. [Decision log](DECISIONS.md) · [25-day completion plan](../docs/plans/SILVER_MEDICAL_25_DAY_COMPLETION_PLAN.md)
+
+## Admin theme and component-driven build
+
+On 30 November the user selected Fastify directly for the API and supplied the local MobiOrbit project and Pine & Pearl image as the design reference for the staff interface. Reuse the Silver Edit storefront components. Build and review the corresponding admin components, then assemble the customer and staff workflows. The theme and plan preceded the connected application build. [Admin theme](../apps/admin/README.md) · [Decision log](DECISIONS.md)
 
 ## Silver Edit frontend design system
 
+The client selected the silver interlocking emblem on dark green. The `SilverMedical` wordmark is used without a country suffix. [Storefront brand assets](../apps/storefront/README.md#approved-logo-artwork).
+
 The client preview links the storefront to the live design system through its header. The Cloudflare Workers setup for reviewing both on one origin is documented in the [storefront handoff](../apps/storefront/README.md#cloudflare-workers-client-preview).
 
-The customer frontend now covers the plan's F01–F10 journeys with ten sample SKUs. Open `/demo` to place a browser-local test order or try account and delivery states. Live payment processing, identity, inventory, notifications and owner-approved listings require the integration phase. See the [frontend handoff](../apps/storefront/README.md).
+The design preview covers the plan's F01–F10 journeys with ten sample SKUs. Its isolated mode supports browser-local orders. Running the complete development stack connects the customer pages to Fastify, durable inventory, customer identity and the notification worker. The commercial assortment and provider acceptance remain open. See the [frontend handoff](../apps/storefront/README.md).
 
 The asset gallery at `/design-system/assets` contains the storefront's responsive editorial banners, custom icons for the eight departments, logo variants, app icons and social sharing card. The project retains photo masters and crop settings so the artwork can be exported again.
 
@@ -113,7 +155,7 @@ Latest task, later on 16 November: the user explicitly asked to start the 25-day
 - Buy the domain through Cloudflare Registrar; silvermedical.co.uk was supplied on 18 November 2026, while purchase/control and actual price remain unverified.
 - Launch purchasing supports both consumers and verified professional/business customers, confirmed 8 November. Product-specific entitlement remains separate from business verification and consumer contract status.
 - Prescription-only medicines are undecided. Present the requirements and operating-model decision separately; neither authorisation nor permanent exclusion is established.
-- The user wants a regular React admin application, Next.js storefront and PostgreSQL database. API framework remains open; Vite, TypeScript, NestJS/Fastify and Prisma are recommendations rather than accepted choices.
+- The user selected a React admin, Next.js storefront, standalone Fastify API, local SQLite and PostgreSQL for staging and production. The local build uses direct SQL adapters, server sessions and scrypt password hashes.
 - Immediate deliverable: a proposal for the owners covering UK selling rules, Google Merchant Center/campaigns, tax and the technical build, followed by discussion. No client sending or application implementation is authorised by this request.
 - The user requested a gap review and specifically identified email and WhatsApp marketing as insufficiently discussed. Research and proposal coverage now include customer messaging/retention and related CRM/admin/cost scope; no marketing provider, channel activation or campaign spend is selected.
 - The user has promised the owners a first selling phase within 25 days of the agreed start, followed by remaining features. Record this as the target for a complete initial purchase/fulfilment journey, not a guaranteed finish of every future feature or external approval.
@@ -137,14 +179,14 @@ Economed.co.uk was researched before this planning request. It identifies Econom
 - Avoid adopting manufacturer, UK Responsible Person, private-label or medicines-wholesaler obligations by accident.
 - Evaluate an EU fulfilment route before scaling EU orders from a GB warehouse.
 - Make dependable supply, clear pack quantities, documentation, expiry information and repeat ordering core differentiators.
-- Use NestJS with its Fastify adapter for a modular API, React/Vite for the admin and a separate worker; compare plain Fastify before acceptance. See docs/analysis/20_API_FRAMEWORK_AND_ADMIN_ARCHITECTURE.md.
+- Validate the data access, authentication and worker choices with Fastify and both database profiles in the planned integration pilot.
 - Keep prescription-medicine activation disabled pending the separate business decision and substantiated supply arrangements. This is a recommended release gate, not a user decision to remove medicines from the eventual range.
 - Prioritise service email, preferences/suppression and reviewed email automations; assess WhatsApp feasibility before committing it and treat SMS/loyalty/referrals as scope options. See docs/analysis/21_CUSTOMER_MESSAGING_AND_RETENTION.md and docs/analysis/22_PROPOSAL_GAP_REVIEW.md. Do not assume legacy customer data or messaging permission transfers to the new business.
 - Use the bounded Day 25 backlog and acceptance gates in docs/analysis/23. Earlier 8 November expanded-service cost example: 200 developer hours at GBP30/hour plus 20% reserve, GBP150 unquoted AI/tools and GBP317.84 initial technology cash totals GBP7,667.84. Proposed technology envelope GBP85/month initially and GBP105 at VPS renewal. These are analyst inputs, not a user-approved quotation or complete retail operating budget.
 
 ## Unconfirmed facts
 
-Silver Medical is the confirmed brand name as of 18 November 2026. Legal entity, ownership, registrations, professional staff, premises, 3PL, budget, supplier contracts, launch date, commerce/backend platform, inventory availability and launch countries remain unconfirmed. The frontend framework and intended hosting split are recorded above; deployment tooling is not selected. Local design work exists; no production store has been published through this work.
+Silver Medical is the confirmed brand name as of 18 November 2026. Legal entity, ownership, registrations, professional staff, premises, 3PL, budget, supplier contracts, launch date, inventory availability and launch countries remain unconfirmed. Production deployment and commerce integration are pending.
 
 ## Evidence baseline
 
@@ -152,9 +194,9 @@ Research date: 7 November 2026, using the user's Asia/Shanghai date context. Law
 
 ## Current project state
 
-A research and planning library and a client discussion proposal have been created. The workspace was organized for upcoming development on 16 November 2026; application folders contain boundary notes only. Next decisions concern the legal operator, detailed buyer entitlement, medicines activities, initial category activation order, funding and fulfilment. Full commercial validation requires supplier quotes, a matched product basket and customer interviews. The latest client-facing proposal is deliverables/pdf/UK_MEDICAL_ECOMMERCE_CLIENT_PROPOSAL.pdf, issued 9 November; the earlier discussion draft remains in docs/proposals/UK_MEDICAL_ECOMMERCE_PROPOSAL_2026-11-08.md. Neither establishes licence, payment-provider or Google approval.
+The connected Silver Edit storefront and WorkSpace staff application use the Fastify API, database and service email worker. The isolated shopping demo and offline theme are also available. The legal seller, verified warehouse catalogue, fulfilment and eligible live payment route remain release dependencies. See the [implementation and acceptance record](../docs/development/IMPLEMENTATION_STATUS.md) and the [completion plan](../docs/plans/SILVER_MEDICAL_25_DAY_COMPLETION_PLAN.md).
 
-The Cloudflare frontend scenarios in docs/analysis/17_HOSTING_ARCHITECTURE_AND_COSTS.md are historical after the 8 November move to Hostinger frontend hosting. R2 and the Cloudflare domain remain selected; upload-time image optimisation remains planned. Frontend/API/database capacity together, delivery/cache configuration and actual traffic remain unmeasured.
+The Cloudflare frontend scenarios in docs/analysis/17_HOSTING_ARCHITECTURE_AND_COSTS.md are historical after the 8 November move to Hostinger frontend hosting. R2 and the Cloudflare domain remain selected. The API now optimizes images during upload. Frontend/API/database capacity, delivery/cache configuration and actual traffic remain unmeasured.
 
 docs/analysis/18_TECHNICAL_RUNNING_COST_BUDGET.md preserves the earlier running-cost estimate. It needs revision for Hostinger frontend hosting and Revolut/PayPal; Stripe rates are not an active cost assumption. No revised payment quote, final capacity validation or accepted budget exists.
 
@@ -162,4 +204,4 @@ The prior GBP40/55 planning targets were conditional on the earlier architecture
 
 The user intends to develop alongside AI models. docs/analysis/19_AI_DEVELOPMENT_TOKEN_ESTIMATE.md proposes approximately 50 million cumulative input+output tokens for a bounded initial production UK build, with a 25–65 million planning range; broader full-scope work could be 60–150 million or more. These are unmeasured analyst estimates, not an approved token/spend limit. Model/provider, commerce reuse and release backlog remain open; pilot usage should replace assumptions.
 
-Current stage: The Silver Edit is selected as the visual direction. Production integration and launch work remain open. Existing requirements/regulatory research remains the baseline. The user clarified that the owners selected their own-stock retailer over a multi-vendor marketplace. That earlier business-model clarification did not itself authorize implementation; the 16 November mockup request above now authorizes the recorded local design work. Prescription, product approval, Google feeds and payment acceptance must be modelled as distinct requirements if implemented.
+The implementation plan covers the owners' own-stock retail model. Production integration and launch work remain open. The purchase flow must distinguish product approval, buyer requirements, Google feed eligibility and payment acceptance.

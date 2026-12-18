@@ -1,9 +1,5 @@
 # Shared packages
 
-The storefront consumes `@silver-medical/ui` through npm workspaces. The contracts and database directories describe planned package boundaries.
-
-- [Contracts](contracts/README.md): browser-safe API schemas and types.
-- [UI](ui/README.md): presentation code worth sharing across applications.
-- [Database](database/README.md): server-only schema, migrations and access.
-
-See the [development handoff](../docs/development/README.md) before adding dependencies.
+- [Commerce contracts](contracts/README.md) hold the response projections used by the storefront and staff app and the request schemas registered by Fastify.
+- [UI](ui/README.md) supplies presentation components and design tokens.
+- [Database](database/README.md) supplies the SQLite and PostgreSQL adapters for the API and worker.

@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Product families · WorkSpace</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="../catalogue-data.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to catalogue</a>
+  <div class="workspace">
+    <aside class="rail">
+      <a class="wordmark" href="../index.html" aria-label="WorkSpace, compare catalogue mockups">
+        <img src="../../../../../apps/storefront/public/brand/silver-medical-mark.svg" alt="" width="28" height="28">
+        <span>Work<strong>Space</strong></span>
+      </a>
+      <section class="department-section" aria-labelledby="department-title">
+        <h2 id="department-title">Departments</h2>
+        <ul id="department-list" class="department-list"></ul>
+      </section>
+    </aside>
+
+    <div class="workspace-content">
+      <header class="topbar">
+        <nav aria-label="Breadcrumb">
+          <a href="../index.html">Catalogue mockups</a>
+          <i class="chevron" aria-hidden="true"></i>
+          <span aria-current="page">Product families</span>
+        </nav>
+      </header>
+
+      <main id="main" tabindex="-1">
+        <div class="page-heading">
+          <h1>Product catalogue</h1>
+          <button id="add-product" type="button" class="button button-primary"><span class="plus" aria-hidden="true">+</span> Add product</button>
+        </div>
+
+        <section class="catalogue" aria-labelledby="catalogue-title">
+          <div class="toolbar">
+            <div class="field search-field">
+              <label for="search">Search catalogue</label>
+              <span class="search-input"><i class="search-icon" aria-hidden="true"></i><input id="search" type="search" placeholder="Product name, variant or SKU" autocomplete="off"></span>
+            </div>
+            <div class="field department-field">
+              <label for="department-filter">Department</label>
+              <select id="department-filter"></select>
+            </div>
+            <div class="field">
+              <label for="status-filter">Publication status</label>
+              <select id="status-filter">
+                <option value="">All statuses</option>
+                <option>Approved</option>
+                <option>Draft</option>
+                <option>On hold</option>
+              </select>
+            </div>
+          </div>
+          <div class="list-heading">
+            <div>
+              <h2 id="catalogue-title">Product families</h2>
+              <p id="result-count" role="status"></p>
+            </div>
+            <button id="toggle-families" type="button" class="button button-secondary">Expand all</button>
+          </div>
+          <div id="column-headings" class="family-grid column-headings" aria-hidden="true">
+            <span>Family</span><span>SKUs</span><span>Stock</span><span></span>
+          </div>
+          <div id="family-list"></div>
+          <div id="empty-state" class="empty-state" hidden>
+            <h3>No matching products</h3>
+            <p>Try another search or clear the selected filters.</p>
+            <button id="reset-filters" type="button" class="button button-secondary">Clear filters</button>
+          </div>
+        </section>
+        <p class="feedback" id="feedback" role="status"></p>
+      </main>
+    </div>
+  </div>
+
+  <dialog id="product-dialog" aria-labelledby="dialog-title">
+    <form id="product-form">
+      <div class="dialog-heading">
+        <h2 id="dialog-title">Edit variant</h2>
+        <button type="button" data-close-dialog class="close-button" aria-label="Close product form">×</button>
+      </div>
+      <div class="dialog-fields">
+        <div class="field"><label for="form-name">Product name</label><input name="name" id="form-name" required maxlength="80" autofocus></div>
+        <div class="field"><label for="form-sku">SKU</label><input name="sku" id="form-sku" required maxlength="32"></div>
+        <div class="field"><label for="form-family">Product family</label><input name="family" id="form-family" list="family-options" required maxlength="80"><datalist id="family-options"></datalist></div>
+        <div class="field"><label for="form-category">Department</label><select name="category" id="form-category" required></select></div>
+        <div class="field"><label for="form-variant">Variant</label><input name="variant" id="form-variant" placeholder="e.g. Medium" maxlength="45"></div>
+        <div class="field"><label for="form-pack">Pack</label><input name="pack" id="form-pack" placeholder="e.g. Box of 100" required maxlength="45"></div>
+        <div class="field"><label for="form-price">Price (£)</label><input type="number" name="price" id="form-price" required min="0" step="0.01"></div>
+        <div class="field"><label for="form-stock">Available stock</label><input type="number" name="stock" id="form-stock" required min="0" step="1"></div>
+        <div class="field"><label for="form-status">Publication status</label><select name="status" id="form-status"><option>Draft</option><option>Approved</option><option>On hold</option></select></div>
+      </div>
+      <div class="dialog-actions">
+        <button type="button" data-close-dialog class="button button-secondary">Cancel</button>
+        <button type="submit" class="button button-primary">Save in preview</button>
+      </div>
+    </form>
+  </dialog>
+</body>
+</html>

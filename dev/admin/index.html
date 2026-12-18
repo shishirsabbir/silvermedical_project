@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Canvas-first · Image editor · Silver Medical</title>
+  <link rel="stylesheet" href="editor.css">
+  <script defer src="editor.js"></script>
+</head>
+<body data-layout="canvas">
+  <main id="workspace" aria-label="Canvas-first image editor"></main>
+  <dialog id="review" aria-labelledby="review-title">
+    <header class="review-heading"><h2 id="review-title">Review image</h2><button class="close" aria-label="Close review">×</button></header>
+    <div class="review-body"><canvas aria-label="Reviewed stethoscope image"></canvas><div><h3>stethoscope.webp</h3><p id="review-size"></p><button data-action="edit" class="primary">Edit image</button></div></div>
+  </dialog>
+  <p id="announcement" class="sr" aria-live="polite"></p>
+  <noscript>Enable JavaScript to try the image editor.</noscript>
+</body>
+</html>

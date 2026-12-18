@@ -1,0 +1,14 @@
+packages:
+  - apps/storefront
+  - apps/admin
+  - apps/api
+  - apps/worker
+  - packages/contracts
+  - packages/ui
+
+linkWorkspacePackages: true
+nodeLinker: hoisted
+storeDir: .local/pnpm-store
+allowBuilds:
+  esbuild: true
+  workerd: true

@@ -105,7 +105,7 @@
 .lib-status-line { color: var(--sm-muted); font-size: .83rem; margin-top: 15px; }
 .lib-status-line:empty { margin: 0; }
 .lib-inverse { background: var(--sm-deep); padding: 18px; margin-top: 20px; border-radius: 5px; }
-.lib-lockups { display: grid; grid-template-columns: 1fr 1fr; border: 1px solid var(--sm-line); border-radius: 5px; overflow: hidden; }
+.lib-lockups { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); border: 1px solid var(--sm-line); border-radius: 5px; overflow: hidden; }
 .lib-lockups > div { position: relative; display: flex; justify-content: center; align-items: center; height: 155px; padding: 12px 15px 25px; }
 .lib-lockups > div:nth-child(n+2) { background: var(--sm-deep); color: #e2ecde; }
 .lib-lockups > div:nth-child(3) { background: #183a32; }

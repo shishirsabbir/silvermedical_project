@@ -1,0 +1,6234 @@
+{
+  "version": "cldr-48.2.3+tzdb-2026e+2026-10-19.25040eda877d",
+  "as_of": "2026-10-19",
+  "countries": [
+    {
+      "id": "ad",
+      "code": "AD",
+      "alpha3": "AND",
+      "numeric_code": "020",
+      "name": "Andorra",
+      "slug": "andorra",
+      "region": "Europe",
+      "subregion": "Southern Europe",
+      "timezones": [
+        "Europe/Andorra"
+      ],
+      "currencies": [
+        {
+          "code": "EUR",
+          "name": "Euro",
+          "symbol": "€",
+          "decimal_digits": 2
+        }
+      ],
+      "tlds": [
+        ".ad"
+      ]
+    },
+    {
+      "id": "ae",
+      "code": "AE",
+      "alpha3": "ARE",
+      "numeric_code": "784",
+      "name": "United Arab Emirates",
+      "slug": "united-arab-emirates",
+      "region": "Asia",
+      "subregion": "Western Asia",
+      "timezones": [
+        "Asia/Dubai"
+      ],
+      "currencies": [
+        {
+          "code": "AED",
+          "name": "United Arab Emirates Dirham",
+          "symbol": "AED",
+          "decimal_digits": 2
+        }
+      ],
+      "tlds": [
+        ".ae",
+        ".xn--mgbaam7a8h"
+      ]
+    },
+    {
+      "id": "af",
+      "code": "AF",
+      "alpha3": "AFG",
+      "numeric_code": "004",
+      "name": "Afghanistan",
+      "slug": "afghanistan",
+      "region": "Asia",
+      "subregion": "Southern Asia",
+      "timezones": [
+        "Asia/Kabul"
+      ],
+      "currencies": [
+        {
+          "code": "AFN",
+          "name": "Afghan Afghani",
+          "symbol": "AFN",
+          "decimal_digits": 0
+        }
+      ],
+      "tlds": [
+        ".af"
+      ]
+    },
+    {
+      "id": "ag",
+      "code": "AG",
+      "alpha3": "ATG",
+      "numeric_code": "028",
+      "name": "Antigua & Barbuda",
+      "slug": "antigua-barbuda",
+      "region": "Americas",
+      "subregion": "Latin America and the Caribbean",
+      "timezones": [
+        "America/Antigua"
+      ],
+      "currencies": [
+        {
+          "code": "XCD",
+          "name": "East Caribbean Dollar",
+          "symbol": "EC$",
+          "decimal_digits": 2
+        }
+      ],
+      "tlds": [
+        ".ag"
+      ]
+    },
+    {
+      "id": "ai",
+      "code": "AI",
+      "alpha3": "AIA",
+      "numeric_code": "660",
+      "name": "Anguilla",
+      "slug": "anguilla",
+      "region": "Americas",
+      "subregion": "Latin America and the Caribbean",
+      "timezones": [
+        "America/Anguilla"
+      ],
+      "currencies": [
+        {
+          "code": "XCD",
+          "name": "East Caribbean Dollar",
+          "symbol": "EC$",
+          "decimal_digits": 2
+        }
+      ],
+      "tlds": [
+        ".ai"
+      ]
+    },
+    {
+      "id": "al",
+      "code": "AL",
+      "alpha3": "ALB",
+      "numeric_code": "008",
+      "name": "Albania",
+      "slug": "albania",
+      "region": "Europe",
+      "subregion": "Southern Europe",
+      "timezones": [
+        "Europe/Tirane"
+      ],
+      "currencies": [
+        {
+          "code": "ALL",
+          "name": "Albanian Lek",
+          "symbol": "ALL",
+          "decimal_digits": 0
+        }
+      ],
+      "tlds": [
+        ".al"
+      ]
+    },
+    {
+      "id": "am",
+      "code": "AM",
+      "alpha3": "ARM",
+      "numeric_code": "051",
+      "name": "Armenia",
+      "slug": "armenia",
+      "region": "Asia",
+      "subregion": "Western Asia",
+      "timezones": [
+        "Asia/Yerevan"
+      ],
+      "currencies": [
+        {
+          "code": "AMD",
+          "name": "Armenian Dram",
+          "symbol": "AMD",
+          "decimal_digits": 2
+        }
+      ],
+      "tlds": [
+        ".am",
+        ".xn--y9a3aq"
+      ]
+    },
+    {
+      "id": "ao",
+      "code": "AO",
+      "alpha3": "AGO",
+      "numeric_code": "024",
+      "name": "Angola",
+      "slug": "angola",
+      "region": "Africa",
+      "subregion": "Sub-Saharan Africa",
+      "timezones": [
+        "Africa/Luanda"
+      ],
+      "currencies": [
+        {
+          "code": "AOA",
+          "name": "Angolan Kwanza",
+          "symbol": "AOA",
+          "decimal_digits": 2
+        }
+      ],
+      "tlds": [
+        ".ao"
+      ]
+    },
+    {
+      "id": "aq",
+      "code": "AQ",
+      "alpha3": "ATA",
+      "numeric_code": "010",
+      "name": "Antarctica",
+      "slug": "antarctica",
+      "region": null,
+      "subregion": null,
+      "timezones": [
+        "Antarctica/Casey",
+        "Antarctica/Davis",
+        "Antarctica/DumontDUrville",
+        "Antarctica/Mawson",
+        "Antarctica/McMurdo",
+        "Antarctica/Palmer",
+        "Antarctica/Rothera",
+        "Antarctica/Syowa",
+        "Antarctica/Troll",
+        "Antarctica/Vostok"
+      ],
+      "currencies": [],
+      "tlds": [
+        ".aq"
+      ]
+    },
+    {
+      "id": "ar",
+      "code": "AR",
+      "alpha3": "ARG",
+      "numeric_code": "032",
+      "name": "Argentina",
+      "slug": "argentina",
+      "region": "Americas",
+      "subregion": "Latin America and the Caribbean",
+      "timezones": [
+        "America/Argentina/Buenos_Aires",
+        "America/Argentina/Catamarca",
+        "America/Argentina/Cordoba",
+        "America/Argentina/Jujuy",
+        "America/Argentina/La_Rioja",
+        "America/Argentina/Mendoza",
+        "America/Argentina/Rio_Gallegos",
+        "America/Argentina/Salta",
+        "America/Argentina/San_Juan",
+        "America/Argentina/San_Luis",
+        "America/Argentina/Tucuman",
+        "America/Argentina/Ushuaia"
+      ],
+      "currencies": [
+        {
+          "code": "ARS",
+          "name": "Argentine Peso",
+          "symbol": "ARS",
+          "decimal_digits": 2
+        }
+      ],
+      "tlds": [
+        ".ar"
+      ]
+    },
+    {
+      "id": "as",
+      "code": "AS",
+      "alpha3": "ASM",
+      "numeric_code": "016",
+      "name": "American Samoa",
+      "slug": "american-samoa",
+      "region": "Oceania",
+      "subregion": "Polynesia",
+      "timezones": [
+        "Pacific/Pago_Pago"
+      ],
+      "currencies": [
+        {
+          "code": "USD",
+          "name": "US Dollar",
+          "symbol": "$",
+          "decimal_digits": 2
+        }
+      ],
+      "tlds": [
+        ".as"
+      ]
+    },
+    {
+      "id": "at",
+      "code": "AT",
+      "alpha3": "AUT",
+      "numeric_code": "040",
+      "name": "Austria",
+      "slug": "austria",
+      "region": "Europe",
+      "subregion": "Western Europe",
+      "timezones": [
+        "Europe/Vienna"
+      ],
+      "currencies": [
+        {
+          "code": "EUR",
+          "name": "Euro",
+          "symbol": "€",
+          "decimal_digits": 2
+        }
+      ],
+      "tlds": [
+        ".at"
+      ]
+    },
+    {
+      "id": "au",
+      "code": "AU",
+      "alpha3": "AUS",
+      "numeric_code": "036",
+      "name": "Australia",
+      "slug": "australia",
+      "region": "Oceania",
+      "subregion": "Australia and New Zealand",
+      "timezones": [
+        "Antarctica/Macquarie",
+        "Australia/Adelaide",
+        "Australia/Brisbane",
+        "Australia/Broken_Hill",
+        "Australia/Darwin",
+        "Australia/Eucla",
+        "Australia/Hobart",
+        "Australia/Lindeman",
+        "Australia/Lord_Howe",
+        "Australia/Melbourne",
+        "Australia/Perth",
+        "Australia/Sydney"
+      ],
+      "currencies": [
+        {
+          "code": "AUD",
+          "name": "Australian Dollar",
+          "symbol": "A$",
+          "decimal_digits": 2
+        }
+      ],
+      "tlds": [
+        ".au"
+      ]
+    },
+    {
+      "id": "aw",
+      "code": "AW",
+      "alpha3": "ABW",
+      "numeric_code": "533",
+      "name": "Aruba",
+      "slug": "aruba",
+      "region": "Americas",
+      "subregion": "Latin America and the Caribbean",
+      "timezones": [
+        "America/Aruba"
+      ],
+      "currencies": [
+        {
+          "code": "AWG",
+          "name": "Aruban Florin",
+          "symbol": "AWG",
+          "decimal_digits": 2
+        }
+      ],
+      "tlds": [
+        ".aw"
+      ]
+    },
+    {
+      "id": "ax",
+      "code": "AX",
+      "alpha3": "ALA",
+      "numeric_code": "248",
+      "name": "Åland Islands",
+      "slug": "aland-islands",
+      "region": "Europe",
+      "subregion": "Northern Europe",
+      "timezones": [
+        "Europe/Mariehamn"
+      ],
+      "currencies": [
+        {
+          "code": "EUR",
+          "name": "Euro",
+          "symbol": "€",
+          "decimal_digits": 2
+        }
+      ],
+      "tlds": [
+        ".ax"
+      ]
+    },
+    {
+      "id": "az",
+      "code": "AZ",
+      "alpha3": "AZE",
+      "numeric_code": "031",
+      "name": "Azerbaijan",
+      "slug": "azerbaijan",
+      "region": "Asia",
+      "subregion": "Western Asia",
+      "timezones": [
+        "Asia/Baku"
+      ],
+      "currencies": [
+        {
+          "code": "AZN",
+          "name": "Azerbaijani Manat",
+          "symbol": "AZN",
+          "decimal_digits": 2
+        }
+      ],
+      "tlds": [
+        ".az"
+      ]
+    },
+    {
+      "id": "ba",
+      "code": "BA",
+      "alpha3": "BIH",
+      "numeric_code": "070",
+      "name": "Bosnia & Herzegovina",
+      "slug": "bosnia-herzegovina",
+      "region": "Europe",
+      "subregion": "Southern Europe",
+      "timezones": [
+        "Europe/Sarajevo"
+      ],
+      "currencies": [
+        {
+          "code": "BAM",
+          "name": "Bosnia-Herzegovina Convertible Mark",
+          "symbol": "BAM",
+          "decimal_digits": 2
+        }
+      ],
+      "tlds": [
+        ".ba"
+      ]
+    },
+    {
+      "id": "bb",
+      "code": "BB",
+      "alpha3": "BRB",
+      "numeric_code": "052",
+      "name": "Barbados",
+      "slug": "barbados",
+      "region": "Americas",
+      "subregion": "Latin America and the Caribbean",
+      "timezones": [
+        "America/Barbados"
+      ],
+      "currencies": [
+        {
+          "code": "BBD",
+          "name": "Barbadian Dollar",
+          "symbol": "BBD",
+          "decimal_digits": 2
+        }
+      ],
+      "tlds": [
+        ".bb"
+      ]
+    },
+    {
+      "id": "bd",
+      "code": "BD",
+      "alpha3": "BGD",
+      "numeric_code": "050",
+      "name": "Bangladesh",
+      "slug": "bangladesh",
+      "region": "Asia",
+      "subregion": "Southern Asia",
+      "timezones": [
+        "Asia/Dhaka"
+      ],
+      "currencies": [
+        {
+          "code": "BDT",
+          "name": "Bangladeshi Taka",
+          "symbol": "BDT",
+          "decimal_digits": 2
+        }
+      ],
+      "tlds": [
+        ".bd",
+        ".xn--54b7fta0cc"
+      ]
+    },
+    {
+      "id": "be",
+      "code": "BE",
+      "alpha3": "BEL",
+      "numeric_code": "056",
+      "name": "Belgium",
+      "slug": "belgium",
+      "region": "Europe",
+      "subregion": "Western Europe",
+      "timezones": [
+        "Europe/Brussels"
+      ],
+      "currencies": [
+        {
+          "code": "EUR",
+          "name": "Euro",
+          "symbol": "€",
+          "decimal_digits": 2
+        }
+      ],
+      "tlds": [
+        ".be"
+      ]
+    },
+    {
+      "id": "bf",
+      "code": "BF",
+      "alpha3": "BFA",
+      "numeric_code": "854",
+      "name": "Burkina Faso",
+      "slug": "burkina-faso",
+      "region": "Africa",
+      "subregion": "Sub-Saharan Africa",
+      "timezones": [
+        "Africa/Ouagadougou"
+      ],
+      "currencies": [
+        {
+          "code": "XOF",
+          "name": "West African CFA Franc",
+          "symbol": "F CFA",
+          "decimal_digits": 0
+        }
+      ],
+      "tlds": [
+        ".bf"
+      ]
+    },
+    {
+      "id": "bg",
+      "code": "BG",
+      "alpha3": "BGR",
+      "numeric_code": "100",
+      "name": "Bulgaria",
+      "slug": "bulgaria",
+      "region": "Europe",
+      "subregion": "Eastern Europe",
+      "timezones": [
+        "Europe/Sofia"
+      ],
+      "currencies": [
+        {
+          "code": "EUR",
+          "name": "Euro",
+          "symbol": "€",
+          "decimal_digits": 2
+        }
+      ],
+      "tlds": [
+        ".bg",
+        ".xn--90ae"
+      ]
+    },
+    {
+      "id": "bh",
+      "code": "BH",
+      "alpha3": "BHR",
+      "numeric_code": "048",
+      "name": "Bahrain",
+      "slug": "bahrain",
+      "region": "Asia",
+      "subregion": "Western Asia",
+      "timezones": [
+        "Asia/Bahrain"
+      ],
+      "currencies": [
+        {
+          "code": "BHD",
+          "name": "Bahraini Dinar",
+          "symbol": "BHD",
+          "decimal_digits": 3
+        }
+      ],
+      "tlds": [
+        ".bh",
+        ".xn--mgbcpq6gpa1a"
+      ]
+    },
+    {
+      "id": "bi",
+      "code": "BI",
+      "alpha3": "BDI",
+      "numeric_code": "108",
+      "name": "Burundi",
+      "slug": "burundi",
+      "region": "Africa",
+      "subregion": "Sub-Saharan Africa",
+      "timezones": [
+        "Africa/Bujumbura"
+      ],
+      "currencies": [
+        {
+          "code": "BIF",
+          "name": "Burundian Franc",
+          "symbol": "BIF",
+          "decimal_digits": 0
+        }
+      ],
+      "tlds": [
+        ".bi"
+      ]
+    },
+    {
+      "id": "bj",
+      "code": "BJ",
+      "alpha3": "BEN",
+      "numeric_code": "204",
+      "name": "Benin",
+      "slug": "benin",
+      "region": "Africa",
+      "subregion": "Sub-Saharan Africa",
+      "timezones": [
+        "Africa/Porto-Novo"
+      ],
+      "currencies": [
+        {
+          "code": "XOF",
+          "name": "West African CFA Franc",
+          "symbol": "F CFA",
+          "decimal_digits": 0
+        }
+      ],
+      "tlds": [
+        ".bj"
+      ]
+    },
+    {
+      "id": "bl",
+      "code": "BL",
+      "alpha3": "BLM",
+      "numeric_code": "652",
+      "name": "St. Barthélemy",
+      "slug": "st-barthelemy",
+      "region": "Americas",
+      "subregion": "Latin America and the Caribbean",
+      "timezones": [
+        "America/St_Barthelemy"
+      ],
+      "currencies": [
+        {
+          "code": "EUR",
+          "name": "Euro",
+          "symbol": "€",
+          "decimal_digits": 2
+        }
+      ],
+      "tlds": []
+    },
+    {
+      "id": "bm",
+      "code": "BM",
+      "alpha3": "BMU",
+      "numeric_code": "060",
+      "name": "Bermuda",
+      "slug": "bermuda",
+      "region": "Americas",
+      "subregion": "Northern America",
+      "timezones": [
+        "Atlantic/Bermuda"
+      ],
+      "currencies": [
+        {
+          "code": "BMD",
+          "name": "Bermudan Dollar",
+          "symbol": "BMD",
+          "decimal_digits": 2
+        }
+      ],
+      "tlds": [
+        ".bm"
+      ]
+    },
+    {
+      "id": "bn",
+      "code": "BN",
+      "alpha3": "BRN",
+      "numeric_code": "096",
+      "name": "Brunei",
+      "slug": "brunei",
+      "region": "Asia",
+      "subregion": "South-eastern Asia",
+      "timezones": [
+        "Asia/Brunei"
+      ],
+      "currencies": [
+        {
+          "code": "BND",
+          "name": "Brunei Dollar",
+          "symbol": "BND",
+          "decimal_digits": 2
+        }
+      ],
+      "tlds": [
+        ".bn"
+      ]
+    },
+    {
+      "id": "bo",
+      "code": "BO",
+      "alpha3": "BOL",
+      "numeric_code": "068",
+      "name": "Bolivia",
+      "slug": "bolivia",
+      "region": "Americas",
+      "subregion": "Latin America and the Caribbean",
+      "timezones": [
+        "America/La_Paz"
+      ],
+      "currencies": [
+        {
+          "code": "BOB",
+          "name": "Bolivian Boliviano",
+          "symbol": "BOB",
+          "decimal_digits": 2
+        }
+      ],
+      "tlds": [
+        ".bo"
+      ]
+    },
+    {
+      "id": "bq",
+      "code": "BQ",
+      "alpha3": "BES",
+      "numeric_code": "535",
+      "name": "Caribbean Netherlands",
+      "slug": "caribbean-netherlands",
+      "region": "Americas",
+      "subregion": "Latin America and the Caribbean",
+      "timezones": [
+        "America/Kralendijk"
+      ],
+      "currencies": [
+        {
+          "code": "USD",
+          "name": "US Dollar",
+          "symbol": "$",
+          "decimal_digits": 2
+        }
+      ],
+      "tlds": []
+    },
+    {
+      "id": "br",
+      "code": "BR",
+      "alpha3": "BRA",
+      "numeric_code": "076",
+      "name": "Brazil",
+      "slug": "brazil",
+      "region": "Americas",
+      "subregion": "Latin America and the Caribbean",
+      "timezones": [
+        "America/Araguaina",
+        "America/Bahia",
+        "America/Belem",
+        "America/Boa_Vista",
+        "America/Campo_Grande",
+        "America/Cuiaba",
+        "America/Eirunepe",
+        "America/Fortaleza",
+        "America/Maceio",
+        "America/Manaus",
+        "America/Noronha",
+        "America/Porto_Velho",
+        "America/Recife",
+        "America/Rio_Branco",
+        "America/Santarem",
+        "America/Sao_Paulo"
+      ],
+      "currencies": [
+        {
+          "code": "BRL",
+          "name": "Brazilian Real",
+          "symbol": "R$",
+          "decimal_digits": 2
+        }
+      ],
+      "tlds": [
+        ".br"
+      ]
+    },
+    {
+      "id": "bs",
+      "code": "BS",
+      "alpha3": "BHS",
+      "numeric_code": "044",
+      "name": "Bahamas",
+      "slug": "bahamas",
+      "region": "Americas",
+      "subregion": "Latin America and the Caribbean",
+      "timezones": [
+        "America/Nassau"
+      ],
+      "currencies": [
+        {
+          "code": "BSD",
+          "name": "Bahamian Dollar",
+          "symbol": "BSD",
+          "decimal_digits": 2
+        }
+      ],
+      "tlds": [
+        ".bs"
+      ]
+    },
+    {
+      "id": "bt",
+      "code": "BT",
+      "alpha3": "BTN",
+      "numeric_code": "064",
+      "name": "Bhutan",
+      "slug": "bhutan",
+      "region": "Asia",
+      "subregion": "Southern Asia",
+      "timezones": [
+        "Asia/Thimphu"
+      ],
+      "currencies": [
+        {
+          "code": "BTN",
+          "name": "Bhutanese Ngultrum",
+          "symbol": "BTN",
+          "decimal_digits": 2
+        },
+        {
+          "code": "INR",
+          "name": "Indian Rupee",
+          "symbol": "₹",
+          "decimal_digits": 2
+        }
+      ],
+      "tlds": [
+        ".bt"
+      ]
+    },
+    {
+      "id": "bv",
+      "code": "BV",
+      "alpha3": "BVT",
+      "numeric_code": "074",
+      "name": "Bouvet Island",
+      "slug": "bouvet-island",
+      "region": "Americas",
+      "subregion": "Latin America and the Caribbean",
+      "timezones": [],
+      "currencies": [
+        {
+          "code": "NOK",
+          "name": "Norwegian Krone",
+          "symbol": "NOK",
+          "decimal_digits": 2
+        }
+      ],
+      "tlds": [
+        ".bv"
+      ]
+    },
+    {
+      "id": "bw",
+      "code": "BW",
+      "alpha3": "BWA",
+      "numeric_code": "072",
+      "name": "Botswana",
+      "slug": "botswana",
+      "region": "Africa",
+      "subregion": "Sub-Saharan Africa",
+      "timezones": [
+        "Africa/Gaborone"
+      ],
+      "currencies": [
+        {
+          "code": "BWP",
+          "name": "Botswanan Pula",
+          "symbol": "BWP",
+          "decimal_digits": 2
+        }
+      ],
+      "tlds": [
+        ".bw"
+      ]
+    },
+    {
+      "id": "by",
+      "code": "BY",
+      "alpha3": "BLR",
+      "numeric_code": "112",
+      "name": "Belarus",
+      "slug": "belarus",
+      "region": "Europe",
+      "subregion": "Eastern Europe",
+      "timezones": [
+        "Europe/Minsk"
+      ],
+      "currencies": [
+        {
+          "code": "BYN",
+          "name": "Belarusian Ruble",
+          "symbol": "BYN",
+          "decimal_digits": 2
+        }
+      ],
+      "tlds": [
+        ".by",
+        ".xn--90ais"
+      ]
+    },
+    {
+      "id": "bz",
+      "code": "BZ",
+      "alpha3": "BLZ",
+      "numeric_code": "084",
+      "name": "Belize",
+      "slug": "belize",
+      "region": "Americas",
+      "subregion": "Latin America and the Caribbean",
+      "timezones": [
+        "America/Belize"
+      ],
+      "currencies": [
+        {
+          "code": "BZD",
+          "name": "Belize Dollar",
+          "symbol": "BZD",
+          "decimal_digits": 2
+        }
+      ],
+      "tlds": [
+        ".bz"
+      ]
+    },
+    {
+      "id": "ca",
+      "code": "CA",
+      "alpha3": "CAN",
+      "numeric_code": "124",
+      "name": "Canada",
+      "slug": "canada",
+      "region": "Americas",
+      "subregion": "Northern America",
+      "timezones": [
+        "America/Atikokan",
+        "America/Blanc-Sablon",
+        "America/Cambridge_Bay",
+        "America/Creston",
+        "America/Dawson",
+        "America/Dawson_Creek",
+        "America/Edmonton",
+        "America/Fort_Nelson",
+        "America/Glace_Bay",
+        "America/Goose_Bay",
+        "America/Halifax",
+        "America/Inuvik",
+        "America/Iqaluit",
+        "America/Moncton",
+        "America/Rankin_Inlet",
+        "America/Regina",
+        "America/Resolute",
+        "America/St_Johns",
+        "America/Swift_Current",
+        "America/Toronto",
+        "America/Vancouver",
+        "America/Whitehorse",
+        "America/Winnipeg"
+      ],
+      "currencies": [
+        {
+          "code": "CAD",
+          "name": "Canadian Dollar",
+          "symbol": "CA$",
+          "decimal_digits": 2
+        }
+      ],
+      "tlds": [
+        ".ca"
+      ]
+    },
+    {
+      "id": "cc",
+      "code": "CC",
+      "alpha3": "CCK",
+      "numeric_code": "166",
+      "name": "Cocos (Keeling) Islands",
+      "slug": "cocos-keeling-islands",
+      "region": "Oceania",
+      "subregion": "Australia and New Zealand",
+      "timezones": [
+        "Indian/Cocos"
+      ],
+      "currencies": [
+        {
+          "code": "AUD",
+          "name": "Australian Dollar",
+          "symbol": "A$",
+          "decimal_digits": 2
+        }
+      ],
+      "tlds": [
+        ".cc"
+      ]
+    },
+    {
+      "id": "cd",
+      "code": "CD",
+      "alpha3": "COD",
+      "numeric_code": "180",
+      "name": "Congo - Kinshasa",
+      "slug": "congo-kinshasa",
+      "region": "Africa",
+      "subregion": "Sub-Saharan Africa",
+      "timezones": [
+        "Africa/Kinshasa",
+        "Africa/Lubumbashi"
+      ],
+      "currencies": [
+        {
+          "code": "CDF",
+          "name": "Congolese Franc",
+          "symbol": "CDF",
+          "decimal_digits": 2
+        }
+      ],
+      "tlds": [
+        ".cd"
+      ]
+    },
+    {
+      "id": "cf",
+      "code": "CF",
+      "alpha3": "CAF",
+      "numeric_code": "140",
+      "name": "Central African Republic",
+      "slug": "central-african-republic",
+      "region": "Africa",
+      "subregion": "Sub-Saharan Africa",
+      "timezones": [
+        "Africa/Bangui"
+      ],
+      "currencies": [
+        {
+          "code": "XAF",
+          "name": "Central African CFA Franc",
+          "symbol": "FCFA",
+          "decimal_digits": 0
+        }
+      ],
+      "tlds": [
+        ".cf"
+      ]
+    },
+    {
+      "id": "cg",
+      "code": "CG",
+      "alpha3": "COG",
+      "numeric_code": "178",
+      "name": "Congo - Brazzaville",
+      "slug": "congo-brazzaville",
+      "region": "Africa",
+      "subregion": "Sub-Saharan Africa",
+      "timezones": [
+        "Africa/Brazzaville"
+      ],
+      "currencies": [
+        {
+          "code": "XAF",
+          "name": "Central African CFA Franc",
+          "symbol": "FCFA",
+          "decimal_digits": 0
+        }
+      ],
+      "tlds": [
+        ".cg"
+      ]
+    },
+    {
+      "id": "ch",
+      "code": "CH",
+      "alpha3": "CHE",
+      "numeric_code": "756",
+      "name": "Switzerland",
+      "slug": "switzerland",
+      "region": "Europe",
+      "subregion": "Western Europe",
+      "timezones": [
+        "Europe/Zurich"
+      ],
+      "currencies": [
+        {
+          "code": "CHF",
+          "name": "Swiss Franc",
+          "symbol": "CHF",
+          "decimal_digits": 2
+        }
+      ],
+      "tlds": [
+        ".ch"
+      ]
+    },
+    {
+      "id": "ci",
+      "code": "CI",
+      "alpha3": "CIV",
+      "numeric_code": "384",
+      "name": "Côte d’Ivoire",
+      "slug": "cote-d-ivoire",
+      "region": "Africa",
+      "subregion": "Sub-Saharan Africa",
+      "timezones": [
+        "Africa/Abidjan"
+      ],
+      "currencies": [
+        {
+          "code": "XOF",
+          "name": "West African CFA Franc",
+          "symbol": "F CFA",
+          "decimal_digits": 0
+        }
+      ],
+      "tlds": [
+        ".ci"
+      ]
+    },
+    {
+      "id": "ck",
+      "code": "CK",
+      "alpha3": "COK",
+      "numeric_code": "184",
+      "name": "Cook Islands",
+      "slug": "cook-islands",
+      "region": "Oceania",
+      "subregion": "Polynesia",
+      "timezones": [
+        "Pacific/Rarotonga"
+      ],
+      "currencies": [
+        {
+          "code": "NZD",
+          "name": "New Zealand Dollar",
+          "symbol": "NZ$",
+          "decimal_digits": 2
+        }
+      ],
+      "tlds": [
+        ".ck"
+      ]
+    },
+    {
+      "id": "cl",
+      "code": "CL",
+      "alpha3": "CHL",
+      "numeric_code": "152",
+      "name": "Chile",
+      "slug": "chile",
+      "region": "Americas",
+      "subregion": "Latin America and the Caribbean",
+      "timezones": [
+        "America/Coyhaique",
+        "America/Punta_Arenas",
+        "America/Santiago",
+        "Pacific/Easter"
+      ],
+      "currencies": [
+        {
+          "code": "CLP",
+          "name": "Chilean Peso",
+          "symbol": "CLP",
+          "decimal_digits": 0
+        }
+      ],
+      "tlds": [
+        ".cl"
+      ]
+    },
+    {
+      "id": "cm",
+      "code": "CM",
+      "alpha3": "CMR",
+      "numeric_code": "120",
+      "name": "Cameroon",
+      "slug": "cameroon",
+      "region": "Africa",
+      "subregion": "Sub-Saharan Africa",
+      "timezones": [
+        "Africa/Douala"
+      ],
+      "currencies": [
+        {
+          "code": "XAF",
+          "name": "Central African CFA Franc",
+          "symbol": "FCFA",
+          "decimal_digits": 0
+        }
+      ],
+      "tlds": [
+        ".cm"
+      ]
+    },
+    {
+      "id": "cn",
+      "code": "CN",
+      "alpha3": "CHN",
+      "numeric_code": "156",
+      "name": "China",
+      "slug": "china",
+      "region": "Asia",
+      "subregion": "Eastern Asia",
+      "timezones": [
+        "Asia/Shanghai",
+        "Asia/Urumqi"
+      ],
+      "currencies": [
+        {
+          "code": "CNY",
+          "name": "Chinese Yuan",
+          "symbol": "CN¥",
+          "decimal_digits": 2
+        }
+      ],
+      "tlds": [
+        ".cn",
+        ".xn--fiqs8s",
+        ".xn--fiqz9s"
+      ]
+    },
+    {
+      "id": "co",
+      "code": "CO",
+      "alpha3": "COL",
+      "numeric_code": "170",
+      "name": "Colombia",
+      "slug": "colombia",
+      "region": "Americas",
+      "subregion": "Latin America and the Caribbean",
+      "timezones": [
+        "America/Bogota"
+      ],
+      "currencies": [
+        {
+          "code": "COP",
+          "name": "Colombian Peso",
+          "symbol": "COP",
+          "decimal_digits": 0
+        }
+      ],
+      "tlds": [
+        ".co"
+      ]
+    },
+    {
+      "id": "cr",
+      "code": "CR",
+      "alpha3": "CRI",
+      "numeric_code": "188",
+      "name": "Costa Rica",
+      "slug": "costa-rica",
+      "region": "Americas",
+      "subregion": "Latin America and the Caribbean",
+      "timezones": [
+        "America/Costa_Rica"
+      ],
+      "currencies": [
+        {
+          "code": "CRC",
+          "name": "Costa Rican Colón",
+          "symbol": "CRC",
+          "decimal_digits": 2
+        }
+      ],
+      "tlds": [
+        ".cr"
+      ]
+    },
+    {
+      "id": "cu",
+      "code": "CU",
+      "alpha3": "CUB",
+      "numeric_code": "192",
+      "name": "Cuba",
+      "slug": "cuba",
+      "region": "Americas",
+      "subregion": "Latin America and the Caribbean",
+      "timezones": [
+        "America/Havana"
+      ],
+      "currencies": [
+        {
+          "code": "CUP",
+          "name": "Cuban Peso",
+          "symbol": "CUP",
+          "decimal_digits": 2
+        }
+      ],
+      "tlds": [
+        ".cu"
+      ]
+    },
+    {
+      "id": "cv",
+      "code": "CV",
+      "alpha3": "CPV",
+      "numeric_code": "132",
+      "name": "Cape Verde",
+      "slug": "cape-verde",
+      "region": "Africa",
+      "subregion": "Sub-Saharan Africa",
+      "timezones": [
+        "Atlantic/Cape_Verde"
+      ],
+      "currencies": [
+        {
+          "code": "CVE",
+          "name": "Cape Verdean Escudo",
+          "symbol": "CVE",
+          "decimal_digits": 2
+        }
+      ],
+      "tlds": [
+        ".cv"
+      ]
+    },
+    {
+      "id": "cw",
+      "code": "CW",
+      "alpha3": "CUW",
+      "numeric_code": "531",
+      "name": "Curaçao",
+      "slug": "curacao",
+      "region": "Americas",
+      "subregion": "Latin America and the Caribbean",
+      "timezones": [
+        "America/Curacao"
+      ],
+      "currencies": [
+        {
+          "code": "XCG",
+          "name": "Caribbean guilder",
+          "symbol": "Cg.",
+          "decimal_digits": 2
+        }
+      ],
+      "tlds": [
+        ".cw"
+      ]
+    },
+    {
+      "id": "cx",
+      "code": "CX",
+      "alpha3": "CXR",
+      "numeric_code": "162",
+      "name": "Christmas Island",
+      "slug": "christmas-island",
+      "region": "Oceania",
+      "subregion": "Australia and New Zealand",
+      "timezones": [
+        "Indian/Christmas"
+      ],
+      "currencies": [
+        {
+          "code": "AUD",
+          "name": "Australian Dollar",
+          "symbol": "A$",
+          "decimal_digits": 2
+        }
+      ],
+      "tlds": [
+        ".cx"
+      ]
+    },
+    {
+      "id": "cy",
+      "code": "CY",
+      "alpha3": "CYP",
+      "numeric_code": "196",
+      "name": "Cyprus",
+      "slug": "cyprus",
+      "region": "Asia",
+      "subregion": "Western Asia",
+      "timezones": [
+        "Asia/Famagusta",
+        "Asia/Nicosia"
+      ],
+      "currencies": [
+        {
+          "code": "EUR",
+          "name": "Euro",
+          "symbol": "€",
+          "decimal_digits": 2
+        }
+      ],
+      "tlds": [
+        ".cy"
+      ]
+    },
+    {
+      "id": "cz",
+      "code": "CZ",
+      "alpha3": "CZE",
+      "numeric_code": "203",
+      "name": "Czechia",
+      "slug": "czechia",
+      "region": "Europe",
+      "subregion": "Eastern Europe",
+      "timezones": [
+        "Europe/Prague"
+      ],
+      "currencies": [
+        {
+          "code": "CZK",
+          "name": "Czech Koruna",
+          "symbol": "CZK",
+          "decimal_digits": 2
+        }
+      ],
+      "tlds": [
+        ".cz"
+      ]
+    },
+    {
+      "id": "de",
+      "code": "DE",
+      "alpha3": "DEU",
+      "numeric_code": "276",
+      "name": "Germany",
+      "slug": "germany",
+      "region": "Europe",
+      "subregion": "Western Europe",
+      "timezones": [
+        "Europe/Berlin",
+        "Europe/Busingen"
+      ],
+      "currencies": [
+        {
+          "code": "EUR",
+          "name": "Euro",
+          "symbol": "€",
+          "decimal_digits": 2
+        }
+      ],
+      "tlds": [
+        ".de"
+      ]
+    },
+    {
+      "id": "dj",
+      "code": "DJ",
+      "alpha3": "DJI",
+      "numeric_code": "262",
+      "name": "Djibouti",
+      "slug": "djibouti",
+      "region": "Africa",
+      "subregion": "Sub-Saharan Africa",
+      "timezones": [
+        "Africa/Djibouti"
+      ],
+      "currencies": [
+        {
+          "code": "DJF",
+          "name": "Djiboutian Franc",
+          "symbol": "DJF",
+          "decimal_digits": 0
+        }
+      ],
+      "tlds": [
+        ".dj"
+      ]
+    },
+    {
+      "id": "dk",
+      "code": "DK",
+      "alpha3": "DNK",
+      "numeric_code": "208",
+      "name": "Denmark",
+      "slug": "denmark",
+      "region": "Europe",
+      "subregion": "Northern Europe",
+      "timezones": [
+        "Europe/Copenhagen"
+      ],
+      "currencies": [
+        {
+          "code": "DKK",
+          "name": "Danish Krone",
+          "symbol": "DKK",
+          "decimal_digits": 2
+        }
+      ],
+      "tlds": [
+        ".dk"
+      ]
+    },
+    {
+      "id": "dm",
+      "code": "DM",
+      "alpha3": "DMA",
+      "numeric_code": "212",
+      "name": "Dominica",
+      "slug": "dominica",
+      "region": "Americas",
+      "subregion": "Latin America and the Caribbean",
+      "timezones": [
+        "America/Dominica"
+      ],
+      "currencies": [
+        {
+          "code": "XCD",
+          "name": "East Caribbean Dollar",
+          "symbol": "EC$",
+          "decimal_digits": 2
+        }
+      ],
+      "tlds": [
+        ".dm"
+      ]
+    },
+    {
+      "id": "do",
+      "code": "DO",
+      "alpha3": "DOM",
+      "numeric_code": "214",
+      "name": "Dominican Republic",
+      "slug": "dominican-republic",
+      "region": "Americas",
+      "subregion": "Latin America and the Caribbean",
+      "timezones": [
+        "America/Santo_Domingo"
+      ],
+      "currencies": [
+        {
+          "code": "DOP",
+          "name": "Dominican Peso",
+          "symbol": "DOP",
+          "decimal_digits": 2
+        }
+      ],
+      "tlds": [
+        ".do"
+      ]
+    },
+    {
+      "id": "dz",
+      "code": "DZ",
+      "alpha3": "DZA",
+      "numeric_code": "012",
+      "name": "Algeria",
+      "slug": "algeria",
+      "region": "Africa",
+      "subregion": "Northern Africa",
+      "timezones": [
+        "Africa/Algiers"
+      ],
+      "currencies": [
+        {
+          "code": "DZD",
+          "name": "Algerian Dinar",
+          "symbol": "DZD",
+          "decimal_digits": 2
+        }
+      ],
+      "tlds": [
+        ".dz",
+        ".xn--lgbbat1ad8j"
+      ]
+    },
+    {
+      "id": "ec",
+      "code": "EC",
+      "alpha3": "ECU",
+      "numeric_code": "218",
+      "name": "Ecuador",
+      "slug": "ecuador",
+      "region": "Americas",
+      "subregion": "Latin America and the Caribbean",
+      "timezones": [
+        "America/Guayaquil",
+        "Pacific/Galapagos"
+      ],
+      "currencies": [
+        {
+          "code": "USD",
+          "name": "US Dollar",
+          "symbol": "$",
+          "decimal_digits": 2
+        }
+      ],
+      "tlds": [
+        ".ec"
+      ]
+    },
+    {
+      "id": "ee",
+      "code": "EE",
+      "alpha3": "EST",
+      "numeric_code": "233",
+      "name": "Estonia",
+      "slug": "estonia",
+      "region": "Europe",
+      "subregion": "Northern Europe",
+      "timezones": [
+        "Europe/Tallinn"
+      ],
+      "currencies": [
+        {
+          "code": "EUR",
+          "name": "Euro",
+          "symbol": "€",
+          "decimal_digits": 2
+        }
+      ],
+      "tlds": [
+        ".ee"
+      ]
+    },
+    {
+      "id": "eg",
+      "code": "EG",
+      "alpha3": "EGY",
+      "numeric_code": "818",
+      "name": "Egypt",
+      "slug": "egypt",
+      "region": "Africa",
+      "subregion": "Northern Africa",
+      "timezones": [
+        "Africa/Cairo"
+      ],
+      "currencies": [
+        {
+          "code": "EGP",
+          "name": "Egyptian Pound",
+          "symbol": "EGP",
+          "decimal_digits": 2
+        }
+      ],
+      "tlds": [
+        ".eg",
+        ".xn--wgbh1c"
+      ]
+    },
+    {
+      "id": "eh",
+      "code": "EH",
+      "alpha3": "ESH",
+      "numeric_code": "732",
+      "name": "Western Sahara",
+      "slug": "western-sahara",
+      "region": "Africa",
+      "subregion": "Northern Africa",
+      "timezones": [
+        "Africa/El_Aaiun"
+      ],
+      "currencies": [
+        {
+          "code": "MAD",
+          "name": "Moroccan Dirham",
+          "symbol": "MAD",
+          "decimal_digits": 2
+        }
+      ],
+      "tlds": []
+    },
+    {
+      "id": "er",
+      "code": "ER",
+      "alpha3": "ERI",
+      "numeric_code": "232",
+      "name": "Eritrea",
+      "slug": "eritrea",
+      "region": "Africa",
+      "subregion": "Sub-Saharan Africa",
+      "timezones": [
+        "Africa/Asmara"
+      ],
+      "currencies": [
+        {
+          "code": "ERN",
+          "name": "Eritrean Nakfa",
+          "symbol": "ERN",
+          "decimal_digits": 2
+        }
+      ],
+      "tlds": [
+        ".er"
+      ]
+    },
+    {
+      "id": "es",
+      "code": "ES",
+      "alpha3": "ESP",
+      "numeric_code": "724",
+      "name": "Spain",
+      "slug": "spain",
+      "region": "Europe",
+      "subregion": "Southern Europe",
+      "timezones": [
+        "Africa/Ceuta",
+        "Atlantic/Canary",
+        "Europe/Madrid"
+      ],
+      "currencies": [
+        {
+          "code": "EUR",
+          "name": "Euro",
+          "symbol": "€",
+          "decimal_digits": 2
+        }
+      ],
+      "tlds": [
+        ".es"
+      ]
+    },
+    {
+      "id": "et",
+      "code": "ET",
+      "alpha3": "ETH",
+      "numeric_code": "231",
+      "name": "Ethiopia",
+      "slug": "ethiopia",
+      "region": "Africa",
+      "subregion": "Sub-Saharan Africa",
+      "timezones": [
+        "Africa/Addis_Ababa"
+      ],
+      "currencies": [
+        {
+          "code": "ETB",
+          "name": "Ethiopian Birr",
+          "symbol": "ETB",
+          "decimal_digits": 2
+        }
+      ],
+      "tlds": [
+        ".et"
+      ]
+    },
+    {
+      "id": "fi",
+      "code": "FI",
+      "alpha3": "FIN",
+      "numeric_code": "246",
+      "name": "Finland",
+      "slug": "finland",
+      "region": "Europe",
+      "subregion": "Northern Europe",
+      "timezones": [
+        "Europe/Helsinki"
+      ],
+      "currencies": [
+        {
+          "code": "EUR",
+          "name": "Euro",
+          "symbol": "€",
+          "decimal_digits": 2
+        }
+      ],
+      "tlds": [
+        ".fi"
+      ]
+    },
+    {
+      "id": "fj",
+      "code": "FJ",
+      "alpha3": "FJI",
+      "numeric_code": "242",
+      "name": "Fiji",
+      "slug": "fiji",
+      "region": "Oceania",
+      "subregion": "Melanesia",
+      "timezones": [
+        "Pacific/Fiji"
+      ],
+      "currencies": [
+        {
+          "code": "FJD",
+          "name": "Fijian Dollar",
+          "symbol": "FJD",
+          "decimal_digits": 2
+        }
+      ],
+      "tlds": [
+        ".fj"
+      ]
+    },
+    {
+      "id": "fk",
+      "code": "FK",
+      "alpha3": "FLK",
+      "numeric_code": "238",
+      "name": "Falkland Islands",
+      "slug": "falkland-islands",
+      "region": "Americas",
+      "subregion": "Latin America and the Caribbean",
+      "timezones": [
+        "Atlantic/Stanley"
+      ],
+      "currencies": [
+        {
+          "code": "FKP",
+          "name": "Falkland Islands Pound",
+          "symbol": "FKP",
+          "decimal_digits": 2
+        }
+      ],
+      "tlds": [
+        ".fk"
+      ]
+    },
+    {
+      "id": "fm",
+      "code": "FM",
+      "alpha3": "FSM",
+      "numeric_code": "583",
+      "name": "Micronesia",
+      "slug": "micronesia",
+      "region": "Oceania",
+      "subregion": "Micronesia",
+      "timezones": [
+        "Pacific/Chuuk",
+        "Pacific/Kosrae",
+        "Pacific/Pohnpei"
+      ],
+      "currencies": [
+        {
+          "code": "USD",
+          "name": "US Dollar",
+          "symbol": "$",
+          "decimal_digits": 2
+        }
+      ],
+      "tlds": [
+        ".fm"
+      ]
+    },
+    {
+      "id": "fo",
+      "code": "FO",
+      "alpha3": "FRO",
+      "numeric_code": "234",
+      "name": "Faroe Islands",
+      "slug": "faroe-islands",
+      "region": "Europe",
+      "subregion": "Northern Europe",
+      "timezones": [
+        "Atlantic/Faroe"
+      ],
+      "currencies": [
+        {
+          "code": "DKK",
+          "name": "Danish Krone",
+          "symbol": "DKK",
+          "decimal_digits": 2
+        }
+      ],
+      "tlds": [
+        ".fo"
+      ]
+    },
+    {
+      "id": "fr",
+      "code": "FR",
+      "alpha3": "FRA",
+      "numeric_code": "250",
+      "name": "France",
+      "slug": "france",
+      "region": "Europe",
+      "subregion": "Western Europe",
+      "timezones": [
+        "Europe/Paris"
+      ],
+      "currencies": [
+        {
+          "code": "EUR",
+          "name": "Euro",
+          "symbol": "€",
+          "decimal_digits": 2
+        }
+      ],
+      "tlds": [
+        ".fr"
+      ]
+    },
+    {
+      "id": "ga",
+      "code": "GA",
+      "alpha3": "GAB",
+      "numeric_code": "266",
+      "name": "Gabon",
+      "slug": "gabon",
+      "region": "Africa",
+      "subregion": "Sub-Saharan Africa",
+      "timezones": [
+        "Africa/Libreville"
+      ],
+      "currencies": [
+        {
+          "code": "XAF",
+          "name": "Central African CFA Franc",
+          "symbol": "FCFA",
+          "decimal_digits": 0
+        }
+      ],
+      "tlds": [
+        ".ga"
+      ]
+    },
+    {
+      "id": "gb",
+      "code": "GB",
+      "alpha3": "GBR",
+      "numeric_code": "826",
+      "name": "United Kingdom",
+      "slug": "united-kingdom",
+      "region": "Europe",
+      "subregion": "Northern Europe",
+      "timezones": [
+        "Europe/London"
+      ],
+      "currencies": [
+        {
+          "code": "GBP",
+          "name": "British Pound",
+          "symbol": "£",
+          "decimal_digits": 2
+        }
+      ],
+      "tlds": [
+        ".gb",
+        ".uk"
+      ]
+    },
+    {
+      "id": "gd",
+      "code": "GD",
+      "alpha3": "GRD",
+      "numeric_code": "308",
+      "name": "Grenada",
+      "slug": "grenada",
+      "region": "Americas",
+      "subregion": "Latin America and the Caribbean",
+      "timezones": [
+        "America/Grenada"
+      ],
+      "currencies": [
+        {
+          "code": "XCD",
+          "name": "East Caribbean Dollar",
+          "symbol": "EC$",
+          "decimal_digits": 2
+        }
+      ],
+      "tlds": [
+        ".gd"
+      ]
+    },
+    {
+      "id": "ge",
+      "code": "GE",
+      "alpha3": "GEO",
+      "numeric_code": "268",
+      "name": "Georgia",
+      "slug": "georgia",
+      "region": "Asia",
+      "subregion": "Western Asia",
+      "timezones": [
+        "Asia/Tbilisi"
+      ],
+      "currencies": [
+        {
+          "code": "GEL",
+          "name": "Georgian Lari",
+          "symbol": "GEL",
+          "decimal_digits": 2
+        }
+      ],
+      "tlds": [
+        ".ge",
+        ".xn--node"
+      ]
+    },
+    {
+      "id": "gf",
+      "code": "GF",
+      "alpha3": "GUF",
+      "numeric_code": "254",
+      "name": "French Guiana",
+      "slug": "french-guiana",
+      "region": "Americas",
+      "subregion": "Latin America and the Caribbean",
+      "timezones": [
+        "America/Cayenne"
+      ],
+      "currencies": [
+        {
+          "code": "EUR",
+          "name": "Euro",
+          "symbol": "€",
+          "decimal_digits": 2
+        }
+      ],
+      "tlds": [
+        ".gf"
+      ]
+    },
+    {
+      "id": "gg",
+      "code": "GG",
+      "alpha3": "GGY",
+      "numeric_code": "831",
+      "name": "Guernsey",
+      "slug": "guernsey",
+      "region": "Europe",
+      "subregion": "Northern Europe",
+      "timezones": [
+        "Europe/Guernsey"
+      ],
+      "currencies": [
+        {
+          "code": "GBP",
+          "name": "British Pound",
+          "symbol": "£",
+          "decimal_digits": 2
+        }
+      ],
+      "tlds": [
+        ".gg"
+      ]
+    },
+    {
+      "id": "gh",
+      "code": "GH",
+      "alpha3": "GHA",
+      "numeric_code": "288",
+      "name": "Ghana",
+      "slug": "ghana",
+      "region": "Africa",
+      "subregion": "Sub-Saharan Africa",
+      "timezones": [
+        "Africa/Accra"
+      ],
+      "currencies": [
+        {
+          "code": "GHS",
+          "name": "Ghanaian Cedi",
+          "symbol": "GHS",
+          "decimal_digits": 2
+        }
+      ],
+      "tlds": [
+        ".gh"
+      ]
+    },
+    {
+      "id": "gi",
+      "code": "GI",
+      "alpha3": "GIB",
+      "numeric_code": "292",
+      "name": "Gibraltar",
+      "slug": "gibraltar",
+      "region": "Europe",
+      "subregion": "Southern Europe",
+      "timezones": [
+        "Europe/Gibraltar"
+      ],
+      "currencies": [
+        {
+          "code": "GIP",
+          "name": "Gibraltar Pound",
+          "symbol": "GIP",
+          "decimal_digits": 2
+        }
+      ],
+      "tlds": [
+        ".gi"
+      ]
+    },
+    {
+      "id": "gl",
+      "code": "GL",
+      "alpha3": "GRL",
+      "numeric_code": "304",
+      "name": "Greenland",
+      "slug": "greenland",
+      "region": "Americas",
+      "subregion": "Northern America",
+      "timezones": [
+        "America/Danmarkshavn",
+        "America/Nuuk",
+        "America/Scoresbysund",
+        "America/Thule"
+      ],
+      "currencies": [
+        {
+          "code": "DKK",
+          "name": "Danish Krone",
+          "symbol": "DKK",
+          "decimal_digits": 2
+        }
+      ],
+      "tlds": [
+        ".gl"
+      ]
+    },
+    {
+      "id": "gm",
+      "code": "GM",
+      "alpha3": "GMB",
+      "numeric_code": "270",
+      "name": "Gambia",
+      "slug": "gambia",
+      "region": "Africa",
+      "subregion": "Sub-Saharan Africa",
+      "timezones": [
+        "Africa/Banjul"
+      ],
+      "currencies": [
+        {
+          "code": "GMD",
+          "name": "Gambian Dalasi",
+          "symbol": "GMD",
+          "decimal_digits": 2
+        }
+      ],
+      "tlds": [
+        ".gm"
+      ]
+    },
+    {
+      "id": "gn",
+      "code": "GN",
+      "alpha3": "GIN",
+      "numeric_code": "324",
+      "name": "Guinea",
+      "slug": "guinea",
+      "region": "Africa",
+      "subregion": "Sub-Saharan Africa",
+      "timezones": [
+        "Africa/Conakry"
+      ],
+      "currencies": [
+        {
+          "code": "GNF",
+          "name": "Guinean Franc",
+          "symbol": "GNF",
+          "decimal_digits": 0
+        }
+      ],
+      "tlds": [
+        ".gn"
+      ]
+    },
+    {
+      "id": "gp",
+      "code": "GP",
+      "alpha3": "GLP",
+      "numeric_code": "312",
+      "name": "Guadeloupe",
+      "slug": "guadeloupe",
+      "region": "Americas",
+      "subregion": "Latin America and the Caribbean",
+      "timezones": [
+        "America/Guadeloupe"
+      ],
+      "currencies": [
+        {
+          "code": "EUR",
+          "name": "Euro",
+          "symbol": "€",
+          "decimal_digits": 2
+        }
+      ],
+      "tlds": [
+        ".gp"
+      ]
+    },
+    {
+      "id": "gq",
+      "code": "GQ",
+      "alpha3": "GNQ",
+      "numeric_code": "226",
+      "name": "Equatorial Guinea",
+      "slug": "equatorial-guinea",
+      "region": "Africa",
+      "subregion": "Sub-Saharan Africa",
+      "timezones": [
+        "Africa/Malabo"
+      ],
+      "currencies": [
+        {
+          "code": "XAF",
+          "name": "Central African CFA Franc",
+          "symbol": "FCFA",
+          "decimal_digits": 0
+        }
+      ],
+      "tlds": [
+        ".gq"
+      ]
+    },
+    {
+      "id": "gr",
+      "code": "GR",
+      "alpha3": "GRC",
+      "numeric_code": "300",
+      "name": "Greece",
+      "slug": "greece",
+      "region": "Europe",
+      "subregion": "Southern Europe",
+      "timezones": [
+        "Europe/Athens"
+      ],
+      "currencies": [
+        {
+          "code": "EUR",
+          "name": "Euro",
+          "symbol": "€",
+          "decimal_digits": 2
+        }
+      ],
+      "tlds": [
+        ".gr",
+        ".xn--qxam"
+      ]
+    },
+    {
+      "id": "gs",
+      "code": "GS",
+      "alpha3": "SGS",
+      "numeric_code": "239",
+      "name": "South Georgia & South Sandwich Islands",
+      "slug": "south-georgia-south-sandwich-islands",
+      "region": "Americas",
+      "subregion": "Latin America and the Caribbean",
+      "timezones": [
+        "Atlantic/South_Georgia"
+      ],
+      "currencies": [
+        {
+          "code": "GBP",
+          "name": "British Pound",
+          "symbol": "£",
+          "decimal_digits": 2
+        }
+      ],
+      "tlds": [
+        ".gs"
+      ]
+    },
+    {
+      "id": "gt",
+      "code": "GT",
+      "alpha3": "GTM",
+      "numeric_code": "320",
+      "name": "Guatemala",
+      "slug": "guatemala",
+      "region": "Americas",
+      "subregion": "Latin America and the Caribbean",
+      "timezones": [
+        "America/Guatemala"
+      ],
+      "currencies": [
+        {
+          "code": "GTQ",
+          "name": "Guatemalan Quetzal",
+          "symbol": "GTQ",
+          "decimal_digits": 2
+        }
+      ],
+      "tlds": [
+        ".gt"
+      ]
+    },
+    {
+      "id": "gu",
+      "code": "GU",
+      "alpha3": "GUM",
+      "numeric_code": "316",
+      "name": "Guam",
+      "slug": "guam",
+      "region": "Oceania",
+      "subregion": "Micronesia",
+      "timezones": [
+        "Pacific/Guam"
+      ],
+      "currencies": [
+        {
+          "code": "USD",
+          "name": "US Dollar",
+          "symbol": "$",
+          "decimal_digits": 2
+        }
+      ],
+      "tlds": [
+        ".gu"
+      ]
+    },
+    {
+      "id": "gw",
+      "code": "GW",
+      "alpha3": "GNB",
+      "numeric_code": "624",
+      "name": "Guinea-Bissau",
+      "slug": "guinea-bissau",
+      "region": "Africa",
+      "subregion": "Sub-Saharan Africa",
+      "timezones": [
+        "Africa/Bissau"
+      ],
+      "currencies": [
+        {
+          "code": "XOF",
+          "name": "West African CFA Franc",
+          "symbol": "F CFA",
+          "decimal_digits": 0
+        }
+      ],
+      "tlds": [
+        ".gw"
+      ]
+    },
+    {
+      "id": "gy",
+      "code": "GY",
+      "alpha3": "GUY",
+      "numeric_code": "328",
+      "name": "Guyana",
+      "slug": "guyana",
+      "region": "Americas",
+      "subregion": "Latin America and the Caribbean",
+      "timezones": [
+        "America/Guyana"
+      ],
+      "currencies": [
+        {
+          "code": "GYD",
+          "name": "Guyanaese Dollar",
+          "symbol": "GYD",
+          "decimal_digits": 2
+        }
+      ],
+      "tlds": [
+        ".gy"
+      ]
+    },
+    {
+      "id": "hk",
+      "code": "HK",
+      "alpha3": "HKG",
+      "numeric_code": "344",
+      "name": "Hong Kong SAR China",
+      "slug": "hong-kong-sar-china",
+      "region": "Asia",
+      "subregion": "Eastern Asia",
+      "timezones": [
+        "Asia/Hong_Kong"
+      ],
+      "currencies": [
+        {
+          "code": "HKD",
+          "name": "Hong Kong Dollar",
+          "symbol": "HK$",
+          "decimal_digits": 2
+        }
+      ],
+      "tlds": [
+        ".hk",
+        ".xn--j6w193g"
+      ]
+    },
+    {
+      "id": "hm",
+      "code": "HM",
+      "alpha3": "HMD",
+      "numeric_code": "334",
+      "name": "Heard & McDonald Islands",
+      "slug": "heard-mcdonald-islands",
+      "region": "Oceania",
+      "subregion": "Australia and New Zealand",
+      "timezones": [],
+      "currencies": [
+        {
+          "code": "AUD",
+          "name": "Australian Dollar",
+          "symbol": "A$",
+          "decimal_digits": 2
+        }
+      ],
+      "tlds": [
+        ".hm"
+      ]
+    },
+    {
+      "id": "hn",
+      "code": "HN",
+      "alpha3": "HND",
+      "numeric_code": "340",
+      "name": "Honduras",
+      "slug": "honduras",
+      "region": "Americas",
+      "subregion": "Latin America and the Caribbean",
+      "timezones": [
+        "America/Tegucigalpa"
+      ],
+      "currencies": [
+        {
+          "code": "HNL",
+          "name": "Honduran Lempira",
+          "symbol": "HNL",
+          "decimal_digits": 2
+        }
+      ],
+      "tlds": [
+        ".hn"
+      ]
+    },
+    {
+      "id": "hr",
+      "code": "HR",
+      "alpha3": "HRV",
+      "numeric_code": "191",
+      "name": "Croatia",
+      "slug": "croatia",
+      "region": "Europe",
+      "subregion": "Southern Europe",
+      "timezones": [
+        "Europe/Zagreb"
+      ],
+      "currencies": [
+        {
+          "code": "EUR",
+          "name": "Euro",
+          "symbol": "€",
+          "decimal_digits": 2
+        }
+      ],
+      "tlds": [
+        ".hr"
+      ]
+    },
+    {
+      "id": "ht",
+      "code": "HT",
+      "alpha3": "HTI",
+      "numeric_code": "332",
+      "name": "Haiti",
+      "slug": "haiti",
+      "region": "Americas",
+      "subregion": "Latin America and the Caribbean",
+      "timezones": [
+        "America/Port-au-Prince"
+      ],
+      "currencies": [
+        {
+          "code": "HTG",
+          "name": "Haitian Gourde",
+          "symbol": "HTG",
+          "decimal_digits": 2
+        },
+        {
+          "code": "USD",
+          "name": "US Dollar",
+          "symbol": "$",
+          "decimal_digits": 2
+        }
+      ],
+      "tlds": [
+        ".ht"
+      ]
+    },
+    {
+      "id": "hu",
+      "code": "HU",
+      "alpha3": "HUN",
+      "numeric_code": "348",
+      "name": "Hungary",
+      "slug": "hungary",
+      "region": "Europe",
+      "subregion": "Eastern Europe",
+      "timezones": [
+        "Europe/Budapest"
+      ],
+      "currencies": [
+        {
+          "code": "HUF",
+          "name": "Hungarian Forint",
+          "symbol": "HUF",
+          "decimal_digits": 0
+        }
+      ],
+      "tlds": [
+        ".hu"
+      ]
+    },
+    {
+      "id": "id",
+      "code": "ID",
+      "alpha3": "IDN",
+      "numeric_code": "360",
+      "name": "Indonesia",
+      "slug": "indonesia",
+      "region": "Asia",
+      "subregion": "South-eastern Asia",
+      "timezones": [
+        "Asia/Jakarta",
+        "Asia/Jayapura",
+        "Asia/Makassar",
+        "Asia/Pontianak"
+      ],
+      "currencies": [
+        {
+          "code": "IDR",
+          "name": "Indonesian Rupiah",
+          "symbol": "IDR",
+          "decimal_digits": 0
+        }
+      ],
+      "tlds": [
+        ".id"
+      ]
+    },
+    {
+      "id": "ie",
+      "code": "IE",
+      "alpha3": "IRL",
+      "numeric_code": "372",
+      "name": "Ireland",
+      "slug": "ireland",
+      "region": "Europe",
+      "subregion": "Northern Europe",
+      "timezones": [
+        "Europe/Dublin"
+      ],
+      "currencies": [
+        {
+          "code": "EUR",
+          "name": "Euro",
+          "symbol": "€",
+          "decimal_digits": 2
+        }
+      ],
+      "tlds": [
+        ".ie"
+      ]
+    },
+    {
+      "id": "il",
+      "code": "IL",
+      "alpha3": "ISR",
+      "numeric_code": "376",
+      "name": "Israel",
+      "slug": "israel",
+      "region": "Asia",
+      "subregion": "Western Asia",
+      "timezones": [
+        "Asia/Jerusalem"
+      ],
+      "currencies": [
+        {
+          "code": "ILS",
+          "name": "Israeli New Shekel",
+          "symbol": "₪",
+          "decimal_digits": 2
+        }
+      ],
+      "tlds": [
+        ".il",
+        ".xn--4dbrk0ce"
+      ]
+    },
+    {
+      "id": "im",
+      "code": "IM",
+      "alpha3": "IMN",
+      "numeric_code": "833",
+      "name": "Isle of Man",
+      "slug": "isle-of-man",
+      "region": "Europe",
+      "subregion": "Northern Europe",
+      "timezones": [
+        "Europe/Isle_of_Man"
+      ],
+      "currencies": [
+        {
+          "code": "GBP",
+          "name": "British Pound",
+          "symbol": "£",
+          "decimal_digits": 2
+        }
+      ],
+      "tlds": [
+        ".im"
+      ]
+    },
+    {
+      "id": "in",
+      "code": "IN",
+      "alpha3": "IND",
+      "numeric_code": "356",
+      "name": "India",
+      "slug": "india",
+      "region": "Asia",
+      "subregion": "Southern Asia",
+      "timezones": [
+        "Asia/Kolkata"
+      ],
+      "currencies": [
+        {
+          "code": "INR",
+          "name": "Indian Rupee",
+          "symbol": "₹",
+          "decimal_digits": 2
+        }
+      ],
+      "tlds": [
+        ".in",
+        ".xn--2scrj9c",
+        ".xn--3hcrj9c",
+        ".xn--45br5cyl",
+        ".xn--45brj9c",
+        ".xn--fpcrj9c3d",
+        ".xn--gecrj9c",
+        ".xn--h2breg3eve",
+        ".xn--h2brj9c",
+        ".xn--h2brj9c8c",
+        ".xn--mgbbh1a",
+        ".xn--mgbbh1a71e",
+        ".xn--mgbgu82a",
+        ".xn--rvc1e0am3e",
+        ".xn--s9brj9c",
+        ".xn--xkc2dl3a5ee0h"
+      ]
+    },
+    {
+      "id": "io",
+      "code": "IO",
+      "alpha3": "IOT",
+      "numeric_code": "086",
+      "name": "British Indian Ocean Territory",
+      "slug": "british-indian-ocean-territory",
+      "region": "Africa",
+      "subregion": "Sub-Saharan Africa",
+      "timezones": [
+        "Indian/Chagos"
+      ],
+      "currencies": [
+        {
+          "code": "USD",
+          "name": "US Dollar",
+          "symbol": "$",
+          "decimal_digits": 2
+        }
+      ],
+      "tlds": [
+        ".io"
+      ]
+    },
+    {
+      "id": "iq",
+      "code": "IQ",
+      "alpha3": "IRQ",
+      "numeric_code": "368",
+      "name": "Iraq",
+      "slug": "iraq",
+      "region": "Asia",
+      "subregion": "Western Asia",
+      "timezones": [
+        "Asia/Baghdad"
+      ],
+      "currencies": [
+        {
+          "code": "IQD",
+          "name": "Iraqi Dinar",
+          "symbol": "IQD",
+          "decimal_digits": 0
+        }
+      ],
+      "tlds": [
+        ".iq",
+        ".xn--mgbtx2b"
+      ]
+    },
+    {
+      "id": "ir",
+      "code": "IR",
+      "alpha3": "IRN",
+      "numeric_code": "364",
+      "name": "Iran",
+      "slug": "iran",
+      "region": "Asia",
+      "subregion": "Southern Asia",
+      "timezones": [
+        "Asia/Tehran"
+      ],
+      "currencies": [
+        {
+          "code": "IRR",
+          "name": "Iranian Rial",
+          "symbol": "IRR",
+          "decimal_digits": 0
+        }
+      ],
+      "tlds": [
+        ".ir",
+        ".xn--mgba3a4f16a"
+      ]
+    },
+    {
+      "id": "is",
+      "code": "IS",
+      "alpha3": "ISL",
+      "numeric_code": "352",
+      "name": "Iceland",
+      "slug": "iceland",
+      "region": "Europe",
+      "subregion": "Northern Europe",
+      "timezones": [
+        "Atlantic/Reykjavik"
+      ],
+      "currencies": [
+        {
+          "code": "ISK",
+          "name": "Icelandic Króna",
+          "symbol": "ISK",
+          "decimal_digits": 0
+        }
+      ],
+      "tlds": [
+        ".is"
+      ]
+    },
+    {
+      "id": "it",
+      "code": "IT",
+      "alpha3": "ITA",
+      "numeric_code": "380",
+      "name": "Italy",
+      "slug": "italy",
+      "region": "Europe",
+      "subregion": "Southern Europe",
+      "timezones": [
+        "Europe/Rome"
+      ],
+      "currencies": [
+        {
+          "code": "EUR",
+          "name": "Euro",
+          "symbol": "€",
+          "decimal_digits": 2
+        }
+      ],
+      "tlds": [
+        ".it"
+      ]
+    },
+    {
+      "id": "je",
+      "code": "JE",
+      "alpha3": "JEY",
+      "numeric_code": "832",
+      "name": "Jersey",
+      "slug": "jersey",
+      "region": "Europe",
+      "subregion": "Northern Europe",
+      "timezones": [
+        "Europe/Jersey"
+      ],
+      "currencies": [
+        {
+          "code": "GBP",
+          "name": "British Pound",
+          "symbol": "£",
+          "decimal_digits": 2
+        }
+      ],
+      "tlds": [
+        ".je"
+      ]
+    },
+    {
+      "id": "jm",
+      "code": "JM",
+      "alpha3": "JAM",
+      "numeric_code": "388",
+      "name": "Jamaica",
+      "slug": "jamaica",
+      "region": "Americas",
+      "subregion": "Latin America and the Caribbean",
+      "timezones": [
+        "America/Jamaica"
+      ],
+      "currencies": [
+        {
+          "code": "JMD",
+          "name": "Jamaican Dollar",
+          "symbol": "JMD",
+          "decimal_digits": 2
+        }
+      ],
+      "tlds": [
+        ".jm"
+      ]
+    },
+    {
+      "id": "jo",
+      "code": "JO",
+      "alpha3": "JOR",
+      "numeric_code": "400",
+      "name": "Jordan",
+      "slug": "jordan",
+      "region": "Asia",
+      "subregion": "Western Asia",
+      "timezones": [
+        "Asia/Amman"
+      ],
+      "currencies": [
+        {
+          "code": "JOD",
+          "name": "Jordanian Dinar",
+          "symbol": "JOD",
+          "decimal_digits": 3
+        }
+      ],
+      "tlds": [
+        ".jo",
+        ".xn--mgbayh7gpa"
+      ]
+    },
+    {
+      "id": "jp",
+      "code": "JP",
+      "alpha3": "JPN",
+      "numeric_code": "392",
+      "name": "Japan",
+      "slug": "japan",
+      "region": "Asia",
+      "subregion": "Eastern Asia",
+      "timezones": [
+        "Asia/Tokyo"
+      ],
+      "currencies": [
+        {
+          "code": "JPY",
+          "name": "Japanese Yen",
+          "symbol": "¥",
+          "decimal_digits": 0
+        }
+      ],
+      "tlds": [
+        ".jp"
+      ]
+    },
+    {
+      "id": "ke",
+      "code": "KE",
+      "alpha3": "KEN",
+      "numeric_code": "404",
+      "name": "Kenya",
+      "slug": "kenya",
+      "region": "Africa",
+      "subregion": "Sub-Saharan Africa",
+      "timezones": [
+        "Africa/Nairobi"
+      ],
+      "currencies": [
+        {
+          "code": "KES",
+          "name": "Kenyan Shilling",
+          "symbol": "KES",
+          "decimal_digits": 2
+        }
+      ],
+      "tlds": [
+        ".ke"
+      ]
+    },
+    {
+      "id": "kg",
+      "code": "KG",
+      "alpha3": "KGZ",
+      "numeric_code": "417",
+      "name": "Kyrgyzstan",
+      "slug": "kyrgyzstan",
+      "region": "Asia",
+      "subregion": "Central Asia",
+      "timezones": [
+        "Asia/Bishkek"
+      ],
+      "currencies": [
+        {
+          "code": "KGS",
+          "name": "Kyrgyz Som",
+          "symbol": "KGS",
+          "decimal_digits": 2
+        }
+      ],
+      "tlds": [
+        ".kg"
+      ]
+    },
+    {
+      "id": "kh",
+      "code": "KH",
+      "alpha3": "KHM",
+      "numeric_code": "116",
+      "name": "Cambodia",
+      "slug": "cambodia",
+      "region": "Asia",
+      "subregion": "South-eastern Asia",
+      "timezones": [
+        "Asia/Phnom_Penh"
+      ],
+      "currencies": [
+        {
+          "code": "KHR",
+          "name": "Cambodian Riel",
+          "symbol": "KHR",
+          "decimal_digits": 2
+        }
+      ],
+      "tlds": [
+        ".kh"
+      ]
+    },
+    {
+      "id": "ki",
+      "code": "KI",
+      "alpha3": "KIR",
+      "numeric_code": "296",
+      "name": "Kiribati",
+      "slug": "kiribati",
+      "region": "Oceania",
+      "subregion": "Micronesia",
+      "timezones": [
+        "Pacific/Kanton",
+        "Pacific/Kiritimati",
+        "Pacific/Tarawa"
+      ],
+      "currencies": [
+        {
+          "code": "AUD",
+          "name": "Australian Dollar",
+          "symbol": "A$",
+          "decimal_digits": 2
+        }
+      ],
+      "tlds": [
+        ".ki"
+      ]
+    },
+    {
+      "id": "km",
+      "code": "KM",
+      "alpha3": "COM",
+      "numeric_code": "174",
+      "name": "Comoros",
+      "slug": "comoros",
+      "region": "Africa",
+      "subregion": "Sub-Saharan Africa",
+      "timezones": [
+        "Indian/Comoro"
+      ],
+      "currencies": [
+        {
+          "code": "KMF",
+          "name": "Comorian Franc",
+          "symbol": "KMF",
+          "decimal_digits": 0
+        }
+      ],
+      "tlds": [
+        ".km"
+      ]
+    },
+    {
+      "id": "kn",
+      "code": "KN",
+      "alpha3": "KNA",
+      "numeric_code": "659",
+      "name": "St. Kitts & Nevis",
+      "slug": "st-kitts-nevis",
+      "region": "Americas",
+      "subregion": "Latin America and the Caribbean",
+      "timezones": [
+        "America/St_Kitts"
+      ],
+      "currencies": [
+        {
+          "code": "XCD",
+          "name": "East Caribbean Dollar",
+          "symbol": "EC$",
+          "decimal_digits": 2
+        }
+      ],
+      "tlds": [
+        ".kn"
+      ]
+    },
+    {
+      "id": "kp",
+      "code": "KP",
+      "alpha3": "PRK",
+      "numeric_code": "408",
+      "name": "North Korea",
+      "slug": "north-korea",
+      "region": "Asia",
+      "subregion": "Eastern Asia",
+      "timezones": [
+        "Asia/Pyongyang"
+      ],
+      "currencies": [
+        {
+          "code": "KPW",
+          "name": "North Korean Won",
+          "symbol": "KPW",
+          "decimal_digits": 0
+        }
+      ],
+      "tlds": [
+        ".kp"
+      ]
+    },
+    {
+      "id": "kr",
+      "code": "KR",
+      "alpha3": "KOR",
+      "numeric_code": "410",
+      "name": "South Korea",
+      "slug": "south-korea",
+      "region": "Asia",
+      "subregion": "Eastern Asia",
+      "timezones": [
+        "Asia/Seoul"
+      ],
+      "currencies": [
+        {
+          "code": "KRW",
+          "name": "South Korean Won",
+          "symbol": "₩",
+          "decimal_digits": 0
+        }
+      ],
+      "tlds": [
+        ".kr",
+        ".xn--3e0b707e"
+      ]
+    },
+    {
+      "id": "kw",
+      "code": "KW",
+      "alpha3": "KWT",
+      "numeric_code": "414",
+      "name": "Kuwait",
+      "slug": "kuwait",
+      "region": "Asia",
+      "subregion": "Western Asia",
+      "timezones": [
+        "Asia/Kuwait"
+      ],
+      "currencies": [
+        {
+          "code": "KWD",
+          "name": "Kuwaiti Dinar",
+          "symbol": "KWD",
+          "decimal_digits": 3
+        }
+      ],
+      "tlds": [
+        ".kw"
+      ]
+    },
+    {
+      "id": "ky",
+      "code": "KY",
+      "alpha3": "CYM",
+      "numeric_code": "136",
+      "name": "Cayman Islands",
+      "slug": "cayman-islands",
+      "region": "Americas",
+      "subregion": "Latin America and the Caribbean",
+      "timezones": [
+        "America/Cayman"
+      ],
+      "currencies": [
+        {
+          "code": "KYD",
+          "name": "Cayman Islands Dollar",
+          "symbol": "KYD",
+          "decimal_digits": 2
+        }
+      ],
+      "tlds": [
+        ".ky"
+      ]
+    },
+    {
+      "id": "kz",
+      "code": "KZ",
+      "alpha3": "KAZ",
+      "numeric_code": "398",
+      "name": "Kazakhstan",
+      "slug": "kazakhstan",
+      "region": "Asia",
+      "subregion": "Central Asia",
+      "timezones": [
+        "Asia/Almaty",
+        "Asia/Aqtau",
+        "Asia/Aqtobe",
+        "Asia/Atyrau",
+        "Asia/Oral",
+        "Asia/Qostanay",
+        "Asia/Qyzylorda"
+      ],
+      "currencies": [
+        {
+          "code": "KZT",
+          "name": "Kazakhstani Tenge",
+          "symbol": "KZT",
+          "decimal_digits": 2
+        }
+      ],
+      "tlds": [
+        ".kz",
+        ".xn--80ao21a"
+      ]
+    },
+    {
+      "id": "la",
+      "code": "LA",
+      "alpha3": "LAO",
+      "numeric_code": "418",
+      "name": "Laos",
+      "slug": "laos",
+      "region": "Asia",
+      "subregion": "South-eastern Asia",
+      "timezones": [
+        "Asia/Vientiane"
+      ],
+      "currencies": [
+        {
+          "code": "LAK",
+          "name": "Laotian Kip",
+          "symbol": "LAK",
+          "decimal_digits": 0
+        }
+      ],
+      "tlds": [
+        ".la",
+        ".xn--q7ce6a"
+      ]
+    },
+    {
+      "id": "lb",
+      "code": "LB",
+      "alpha3": "LBN",
+      "numeric_code": "422",
+      "name": "Lebanon",
+      "slug": "lebanon",
+      "region": "Asia",
+      "subregion": "Western Asia",
+      "timezones": [
+        "Asia/Beirut"
+      ],
+      "currencies": [
+        {
+          "code": "LBP",
+          "name": "Lebanese Pound",
+          "symbol": "LBP",
+          "decimal_digits": 0
+        }
+      ],
+      "tlds": [
+        ".lb"
+      ]
+    },
+    {
+      "id": "lc",
+      "code": "LC",
+      "alpha3": "LCA",
+      "numeric_code": "662",
+      "name": "St. Lucia",
+      "slug": "st-lucia",
+      "region": "Americas",
+      "subregion": "Latin America and the Caribbean",
+      "timezones": [
+        "America/St_Lucia"
+      ],
+      "currencies": [
+        {
+          "code": "XCD",
+          "name": "East Caribbean Dollar",
+          "symbol": "EC$",
+          "decimal_digits": 2
+        }
+      ],
+      "tlds": [
+        ".lc"
+      ]
+    },
+    {
+      "id": "li",
+      "code": "LI",
+      "alpha3": "LIE",
+      "numeric_code": "438",
+      "name": "Liechtenstein",
+      "slug": "liechtenstein",
+      "region": "Europe",
+      "subregion": "Western Europe",
+      "timezones": [
+        "Europe/Vaduz"
+      ],
+      "currencies": [
+        {
+          "code": "CHF",
+          "name": "Swiss Franc",
+          "symbol": "CHF",
+          "decimal_digits": 2
+        }
+      ],
+      "tlds": [
+        ".li"
+      ]
+    },
+    {
+      "id": "lk",
+      "code": "LK",
+      "alpha3": "LKA",
+      "numeric_code": "144",
+      "name": "Sri Lanka",
+      "slug": "sri-lanka",
+      "region": "Asia",
+      "subregion": "Southern Asia",
+      "timezones": [
+        "Asia/Colombo"
+      ],
+      "currencies": [
+        {
+          "code": "LKR",
+          "name": "Sri Lankan Rupee",
+          "symbol": "LKR",
+          "decimal_digits": 2
+        }
+      ],
+      "tlds": [
+        ".lk",
+        ".xn--fzc2c9e2c",
+        ".xn--xkc2al3hye2a"
+      ]
+    },
+    {
+      "id": "lr",
+      "code": "LR",
+      "alpha3": "LBR",
+      "numeric_code": "430",
+      "name": "Liberia",
+      "slug": "liberia",
+      "region": "Africa",
+      "subregion": "Sub-Saharan Africa",
+      "timezones": [
+        "Africa/Monrovia"
+      ],
+      "currencies": [
+        {
+          "code": "LRD",
+          "name": "Liberian Dollar",
+          "symbol": "LRD",
+          "decimal_digits": 2
+        }
+      ],
+      "tlds": [
+        ".lr"
+      ]
+    },
+    {
+      "id": "ls",
+      "code": "LS",
+      "alpha3": "LSO",
+      "numeric_code": "426",
+      "name": "Lesotho",
+      "slug": "lesotho",
+      "region": "Africa",
+      "subregion": "Sub-Saharan Africa",
+      "timezones": [
+        "Africa/Maseru"
+      ],
+      "currencies": [
+        {
+          "code": "LSL",
+          "name": "Lesotho Loti",
+          "symbol": "LSL",
+          "decimal_digits": 2
+        },
+        {
+          "code": "ZAR",
+          "name": "South African Rand",
+          "symbol": "ZAR",
+          "decimal_digits": 2
+        }
+      ],
+      "tlds": [
+        ".ls"
+      ]
+    },
+    {
+      "id": "lt",
+      "code": "LT",
+      "alpha3": "LTU",
+      "numeric_code": "440",
+      "name": "Lithuania",
+      "slug": "lithuania",
+      "region": "Europe",
+      "subregion": "Northern Europe",
+      "timezones": [
+        "Europe/Vilnius"
+      ],
+      "currencies": [
+        {
+          "code": "EUR",
+          "name": "Euro",
+          "symbol": "€",
+          "decimal_digits": 2
+        }
+      ],
+      "tlds": [
+        ".lt"
+      ]
+    },
+    {
+      "id": "lu",
+      "code": "LU",
+      "alpha3": "LUX",
+      "numeric_code": "442",
+      "name": "Luxembourg",
+      "slug": "luxembourg",
+      "region": "Europe",
+      "subregion": "Western Europe",
+      "timezones": [
+        "Europe/Luxembourg"
+      ],
+      "currencies": [
+        {
+          "code": "EUR",
+          "name": "Euro",
+          "symbol": "€",
+          "decimal_digits": 2
+        }
+      ],
+      "tlds": [
+        ".lu"
+      ]
+    },
+    {
+      "id": "lv",
+      "code": "LV",
+      "alpha3": "LVA",
+      "numeric_code": "428",
+      "name": "Latvia",
+      "slug": "latvia",
+      "region": "Europe",
+      "subregion": "Northern Europe",
+      "timezones": [
+        "Europe/Riga"
+      ],
+      "currencies": [
+        {
+          "code": "EUR",
+          "name": "Euro",
+          "symbol": "€",
+          "decimal_digits": 2
+        }
+      ],
+      "tlds": [
+        ".lv"
+      ]
+    },
+    {
+      "id": "ly",
+      "code": "LY",
+      "alpha3": "LBY",
+      "numeric_code": "434",
+      "name": "Libya",
+      "slug": "libya",
+      "region": "Africa",
+      "subregion": "Northern Africa",
+      "timezones": [
+        "Africa/Tripoli"
+      ],
+      "currencies": [
+        {
+          "code": "LYD",
+          "name": "Libyan Dinar",
+          "symbol": "LYD",
+          "decimal_digits": 3
+        }
+      ],
+      "tlds": [
+        ".ly"
+      ]
+    },
+    {
+      "id": "ma",
+      "code": "MA",
+      "alpha3": "MAR",
+      "numeric_code": "504",
+      "name": "Morocco",
+      "slug": "morocco",
+      "region": "Africa",
+      "subregion": "Northern Africa",
+      "timezones": [
+        "Africa/Casablanca"
+      ],
+      "currencies": [
+        {
+          "code": "MAD",
+          "name": "Moroccan Dirham",
+          "symbol": "MAD",
+          "decimal_digits": 2
+        }
+      ],
+      "tlds": [
+        ".ma",
+        ".xn--mgbc0a9azcg"
+      ]
+    },
+    {
+      "id": "mc",
+      "code": "MC",
+      "alpha3": "MCO",
+      "numeric_code": "492",
+      "name": "Monaco",
+      "slug": "monaco",
+      "region": "Europe",
+      "subregion": "Western Europe",
+      "timezones": [
+        "Europe/Monaco"
+      ],
+      "currencies": [
+        {
+          "code": "EUR",
+          "name": "Euro",
+          "symbol": "€",
+          "decimal_digits": 2
+        }
+      ],
+      "tlds": [
+        ".mc"
+      ]
+    },
+    {
+      "id": "md",
+      "code": "MD",
+      "alpha3": "MDA",
+      "numeric_code": "498",
+      "name": "Moldova",
+      "slug": "moldova",
+      "region": "Europe",
+      "subregion": "Eastern Europe",
+      "timezones": [
+        "Europe/Chisinau"
+      ],
+      "currencies": [
+        {
+          "code": "MDL",
+          "name": "Moldovan Leu",
+          "symbol": "MDL",
+          "decimal_digits": 2
+        }
+      ],
+      "tlds": [
+        ".md"
+      ]
+    },
+    {
+      "id": "me",
+      "code": "ME",
+      "alpha3": "MNE",
+      "numeric_code": "499",
+      "name": "Montenegro",
+      "slug": "montenegro",
+      "region": "Europe",
+      "subregion": "Southern Europe",
+      "timezones": [
+        "Europe/Podgorica"
+      ],
+      "currencies": [
+        {
+          "code": "EUR",
+          "name": "Euro",
+          "symbol": "€",
+          "decimal_digits": 2
+        }
+      ],
+      "tlds": [
+        ".me"
+      ]
+    },
+    {
+      "id": "mf",
+      "code": "MF",
+      "alpha3": "MAF",
+      "numeric_code": "663",
+      "name": "St. Martin",
+      "slug": "st-martin",
+      "region": "Americas",
+      "subregion": "Latin America and the Caribbean",
+      "timezones": [
+        "America/Marigot"
+      ],
+      "currencies": [
+        {
+          "code": "EUR",
+          "name": "Euro",
+          "symbol": "€",
+          "decimal_digits": 2
+        }
+      ],
+      "tlds": []
+    },
+    {
+      "id": "mg",
+      "code": "MG",
+      "alpha3": "MDG",
+      "numeric_code": "450",
+      "name": "Madagascar",
+      "slug": "madagascar",
+      "region": "Africa",
+      "subregion": "Sub-Saharan Africa",
+      "timezones": [
+        "Indian/Antananarivo"
+      ],
+      "currencies": [
+        {
+          "code": "MGA",
+          "name": "Malagasy Ariary",
+          "symbol": "MGA",
+          "decimal_digits": 0
+        }
+      ],
+      "tlds": [
+        ".mg"
+      ]
+    },
+    {
+      "id": "mh",
+      "code": "MH",
+      "alpha3": "MHL",
+      "numeric_code": "584",
+      "name": "Marshall Islands",
+      "slug": "marshall-islands",
+      "region": "Oceania",
+      "subregion": "Micronesia",
+      "timezones": [
+        "Pacific/Kwajalein",
+        "Pacific/Majuro"
+      ],
+      "currencies": [
+        {
+          "code": "USD",
+          "name": "US Dollar",
+          "symbol": "$",
+          "decimal_digits": 2
+        }
+      ],
+      "tlds": [
+        ".mh"
+      ]
+    },
+    {
+      "id": "mk",
+      "code": "MK",
+      "alpha3": "MKD",
+      "numeric_code": "807",
+      "name": "North Macedonia",
+      "slug": "north-macedonia",
+      "region": "Europe",
+      "subregion": "Southern Europe",
+      "timezones": [
+        "Europe/Skopje"
+      ],
+      "currencies": [
+        {
+          "code": "MKD",
+          "name": "Macedonian Denar",
+          "symbol": "MKD",
+          "decimal_digits": 2
+        }
+      ],
+      "tlds": [
+        ".mk",
+        ".xn--d1alf"
+      ]
+    },
+    {
+      "id": "ml",
+      "code": "ML",
+      "alpha3": "MLI",
+      "numeric_code": "466",
+      "name": "Mali",
+      "slug": "mali",
+      "region": "Africa",
+      "subregion": "Sub-Saharan Africa",
+      "timezones": [
+        "Africa/Bamako"
+      ],
+      "currencies": [
+        {
+          "code": "XOF",
+          "name": "West African CFA Franc",
+          "symbol": "F CFA",
+          "decimal_digits": 0
+        }
+      ],
+      "tlds": [
+        ".ml"
+      ]
+    },
+    {
+      "id": "mm",
+      "code": "MM",
+      "alpha3": "MMR",
+      "numeric_code": "104",
+      "name": "Myanmar (Burma)",
+      "slug": "myanmar-burma",
+      "region": "Asia",
+      "subregion": "South-eastern Asia",
+      "timezones": [
+        "Asia/Yangon"
+      ],
+      "currencies": [
+        {
+          "code": "MMK",
+          "name": "Myanmar Kyat",
+          "symbol": "MMK",
+          "decimal_digits": 0
+        }
+      ],
+      "tlds": [
+        ".mm"
+      ]
+    },
+    {
+      "id": "mn",
+      "code": "MN",
+      "alpha3": "MNG",
+      "numeric_code": "496",
+      "name": "Mongolia",
+      "slug": "mongolia",
+      "region": "Asia",
+      "subregion": "Eastern Asia",
+      "timezones": [
+        "Asia/Hovd",
+        "Asia/Ulaanbaatar"
+      ],
+      "currencies": [
+        {
+          "code": "MNT",
+          "name": "Mongolian Tugrik",
+          "symbol": "MNT",
+          "decimal_digits": 2
+        }
+      ],
+      "tlds": [
+        ".mn",
+        ".xn--l1acc"
+      ]
+    },
+    {
+      "id": "mo",
+      "code": "MO",
+      "alpha3": "MAC",
+      "numeric_code": "446",
+      "name": "Macao SAR China",
+      "slug": "macao-sar-china",
+      "region": "Asia",
+      "subregion": "Eastern Asia",
+      "timezones": [
+        "Asia/Macau"
+      ],
+      "currencies": [
+        {
+          "code": "MOP",
+          "name": "Macanese Pataca",
+          "symbol": "MOP",
+          "decimal_digits": 2
+        }
+      ],
+      "tlds": [
+        ".mo",
+        ".xn--mix891f"
+      ]
+    },
+    {
+      "id": "mp",
+      "code": "MP",
+      "alpha3": "MNP",
+      "numeric_code": "580",
+      "name": "Northern Mariana Islands",
+      "slug": "northern-mariana-islands",
+      "region": "Oceania",
+      "subregion": "Micronesia",
+      "timezones": [
+        "Pacific/Saipan"
+      ],
+      "currencies": [
+        {
+          "code": "USD",
+          "name": "US Dollar",
+          "symbol": "$",
+          "decimal_digits": 2
+        }
+      ],
+      "tlds": [
+        ".mp"
+      ]
+    },
+    {
+      "id": "mq",
+      "code": "MQ",
+      "alpha3": "MTQ",
+      "numeric_code": "474",
+      "name": "Martinique",
+      "slug": "martinique",
+      "region": "Americas",
+      "subregion": "Latin America and the Caribbean",
+      "timezones": [
+        "America/Martinique"
+      ],
+      "currencies": [
+        {
+          "code": "EUR",
+          "name": "Euro",
+          "symbol": "€",
+          "decimal_digits": 2
+        }
+      ],
+      "tlds": [
+        ".mq"
+      ]
+    },
+    {
+      "id": "mr",
+      "code": "MR",
+      "alpha3": "MRT",
+      "numeric_code": "478",
+      "name": "Mauritania",
+      "slug": "mauritania",
+      "region": "Africa",
+      "subregion": "Sub-Saharan Africa",
+      "timezones": [
+        "Africa/Nouakchott"
+      ],
+      "currencies": [
+        {
+          "code": "MRU",
+          "name": "Mauritanian Ouguiya",
+          "symbol": "MRU",
+          "decimal_digits": 2
+        }
+      ],
+      "tlds": [
+        ".mr",
+        ".xn--mgbah1a3hjkrd"
+      ]
+    },
+    {
+      "id": "ms",
+      "code": "MS",
+      "alpha3": "MSR",
+      "numeric_code": "500",
+      "name": "Montserrat",
+      "slug": "montserrat",
+      "region": "Americas",
+      "subregion": "Latin America and the Caribbean",
+      "timezones": [
+        "America/Montserrat"
+      ],
+      "currencies": [
+        {
+          "code": "XCD",
+          "name": "East Caribbean Dollar",
+          "symbol": "EC$",
+          "decimal_digits": 2
+        }
+      ],
+      "tlds": [
+        ".ms"
+      ]
+    },
+    {
+      "id": "mt",
+      "code": "MT",
+      "alpha3": "MLT",
+      "numeric_code": "470",
+      "name": "Malta",
+      "slug": "malta",
+      "region": "Europe",
+      "subregion": "Southern Europe",
+      "timezones": [
+        "Europe/Malta"
+      ],
+      "currencies": [
+        {
+          "code": "EUR",
+          "name": "Euro",
+          "symbol": "€",
+          "decimal_digits": 2
+        }
+      ],
+      "tlds": [
+        ".mt"
+      ]
+    },
+    {
+      "id": "mu",
+      "code": "MU",
+      "alpha3": "MUS",
+      "numeric_code": "480",
+      "name": "Mauritius",
+      "slug": "mauritius",
+      "region": "Africa",
+      "subregion": "Sub-Saharan Africa",
+      "timezones": [
+        "Indian/Mauritius"
+      ],
+      "currencies": [
+        {
+          "code": "MUR",
+          "name": "Mauritian Rupee",
+          "symbol": "MUR",
+          "decimal_digits": 2
+        }
+      ],
+      "tlds": [
+        ".mu"
+      ]
+    },
+    {
+      "id": "mv",
+      "code": "MV",
+      "alpha3": "MDV",
+      "numeric_code": "462",
+      "name": "Maldives",
+      "slug": "maldives",
+      "region": "Asia",
+      "subregion": "Southern Asia",
+      "timezones": [
+        "Indian/Maldives"
+      ],
+      "currencies": [
+        {
+          "code": "MVR",
+          "name": "Maldivian Rufiyaa",
+          "symbol": "MVR",
+          "decimal_digits": 2
+        }
+      ],
+      "tlds": [
+        ".mv"
+      ]
+    },
+    {
+      "id": "mw",
+      "code": "MW",
+      "alpha3": "MWI",
+      "numeric_code": "454",
+      "name": "Malawi",
+      "slug": "malawi",
+      "region": "Africa",
+      "subregion": "Sub-Saharan Africa",
+      "timezones": [
+        "Africa/Blantyre"
+      ],
+      "currencies": [
+        {
+          "code": "MWK",
+          "name": "Malawian Kwacha",
+          "symbol": "MWK",
+          "decimal_digits": 2
+        }
+      ],
+      "tlds": [
+        ".mw"
+      ]
+    },
+    {
+      "id": "mx",
+      "code": "MX",
+      "alpha3": "MEX",
+      "numeric_code": "484",
+      "name": "Mexico",
+      "slug": "mexico",
+      "region": "Americas",
+      "subregion": "Latin America and the Caribbean",
+      "timezones": [
+        "America/Bahia_Banderas",
+        "America/Cancun",
+        "America/Chihuahua",
+        "America/Ciudad_Juarez",
+        "America/Hermosillo",
+        "America/Matamoros",
+        "America/Mazatlan",
+        "America/Merida",
+        "America/Mexico_City",
+        "America/Monterrey",
+        "America/Ojinaga",
+        "America/Tijuana"
+      ],
+      "currencies": [
+        {
+          "code": "MXN",
+          "name": "Mexican Peso",
+          "symbol": "MX$",
+          "decimal_digits": 2
+        }
+      ],
+      "tlds": [
+        ".mx"
+      ]
+    },
+    {
+      "id": "my",
+      "code": "MY",
+      "alpha3": "MYS",
+      "numeric_code": "458",
+      "name": "Malaysia",
+      "slug": "malaysia",
+      "region": "Asia",
+      "subregion": "South-eastern Asia",
+      "timezones": [
+        "Asia/Kuala_Lumpur",
+        "Asia/Kuching"
+      ],
+      "currencies": [
+        {
+          "code": "MYR",
+          "name": "Malaysian Ringgit",
+          "symbol": "MYR",
+          "decimal_digits": 2
+        }
+      ],
+      "tlds": [
+        ".my",
+        ".xn--mgbx4cd0ab"
+      ]
+    },
+    {
+      "id": "mz",
+      "code": "MZ",
+      "alpha3": "MOZ",
+      "numeric_code": "508",
+      "name": "Mozambique",
+      "slug": "mozambique",
+      "region": "Africa",
+      "subregion": "Sub-Saharan Africa",
+      "timezones": [
+        "Africa/Maputo"
+      ],
+      "currencies": [
+        {
+          "code": "MZN",
+          "name": "Mozambican Metical",
+          "symbol": "MZN",
+          "decimal_digits": 2
+        }
+      ],
+      "tlds": [
+        ".mz"
+      ]
+    },
+    {
+      "id": "na",
+      "code": "NA",
+      "alpha3": "NAM",
+      "numeric_code": "516",
+      "name": "Namibia",
+      "slug": "namibia",
+      "region": "Africa",
+      "subregion": "Sub-Saharan Africa",
+      "timezones": [
+        "Africa/Windhoek"
+      ],
+      "currencies": [
+        {
+          "code": "NAD",
+          "name": "Namibian Dollar",
+          "symbol": "NAD",
+          "decimal_digits": 2
+        },
+        {
+          "code": "ZAR",
+          "name": "South African Rand",
+          "symbol": "ZAR",
+          "decimal_digits": 2
+        }
+      ],
+      "tlds": [
+        ".na"
+      ]
+    },
+    {
+      "id": "nc",
+      "code": "NC",
+      "alpha3": "NCL",
+      "numeric_code": "540",
+      "name": "New Caledonia",
+      "slug": "new-caledonia",
+      "region": "Oceania",
+      "subregion": "Melanesia",
+      "timezones": [
+        "Pacific/Noumea"
+      ],
+      "currencies": [
+        {
+          "code": "XPF",
+          "name": "CFP Franc",
+          "symbol": "CFPF",
+          "decimal_digits": 0
+        }
+      ],
+      "tlds": [
+        ".nc"
+      ]
+    },
+    {
+      "id": "ne",
+      "code": "NE",
+      "alpha3": "NER",
+      "numeric_code": "562",
+      "name": "Niger",
+      "slug": "niger",
+      "region": "Africa",
+      "subregion": "Sub-Saharan Africa",
+      "timezones": [
+        "Africa/Niamey"
+      ],
+      "currencies": [
+        {
+          "code": "XOF",
+          "name": "West African CFA Franc",
+          "symbol": "F CFA",
+          "decimal_digits": 0
+        }
+      ],
+      "tlds": [
+        ".ne"
+      ]
+    },
+    {
+      "id": "nf",
+      "code": "NF",
+      "alpha3": "NFK",
+      "numeric_code": "574",
+      "name": "Norfolk Island",
+      "slug": "norfolk-island",
+      "region": "Oceania",
+      "subregion": "Australia and New Zealand",
+      "timezones": [
+        "Pacific/Norfolk"
+      ],
+      "currencies": [
+        {
+          "code": "AUD",
+          "name": "Australian Dollar",
+          "symbol": "A$",
+          "decimal_digits": 2
+        }
+      ],
+      "tlds": [
+        ".nf"
+      ]
+    },
+    {
+      "id": "ng",
+      "code": "NG",
+      "alpha3": "NGA",
+      "numeric_code": "566",
+      "name": "Nigeria",
+      "slug": "nigeria",
+      "region": "Africa",
+      "subregion": "Sub-Saharan Africa",
+      "timezones": [
+        "Africa/Lagos"
+      ],
+      "currencies": [
+        {
+          "code": "NGN",
+          "name": "Nigerian Naira",
+          "symbol": "NGN",
+          "decimal_digits": 2
+        }
+      ],
+      "tlds": [
+        ".ng"
+      ]
+    },
+    {
+      "id": "ni",
+      "code": "NI",
+      "alpha3": "NIC",
+      "numeric_code": "558",
+      "name": "Nicaragua",
+      "slug": "nicaragua",
+      "region": "Americas",
+      "subregion": "Latin America and the Caribbean",
+      "timezones": [
+        "America/Managua"
+      ],
+      "currencies": [
+        {
+          "code": "NIO",
+          "name": "Nicaraguan Córdoba",
+          "symbol": "NIO",
+          "decimal_digits": 2
+        }
+      ],
+      "tlds": [
+        ".ni"
+      ]
+    },
+    {
+      "id": "nl",
+      "code": "NL",
+      "alpha3": "NLD",
+      "numeric_code": "528",
+      "name": "Netherlands",
+      "slug": "netherlands",
+      "region": "Europe",
+      "subregion": "Western Europe",
+      "timezones": [
+        "Europe/Amsterdam"
+      ],
+      "currencies": [
+        {
+          "code": "EUR",
+          "name": "Euro",
+          "symbol": "€",
+          "decimal_digits": 2
+        }
+      ],
+      "tlds": [
+        ".nl"
+      ]
+    },
+    {
+      "id": "no",
+      "code": "NO",
+      "alpha3": "NOR",
+      "numeric_code": "578",
+      "name": "Norway",
+      "slug": "norway",
+      "region": "Europe",
+      "subregion": "Northern Europe",
+      "timezones": [
+        "Europe/Oslo"
+      ],
+      "currencies": [
+        {
+          "code": "NOK",
+          "name": "Norwegian Krone",
+          "symbol": "NOK",
+          "decimal_digits": 2
+        }
+      ],
+      "tlds": [
+        ".no"
+      ]
+    },
+    {
+      "id": "np",
+      "code": "NP",
+      "alpha3": "NPL",
+      "numeric_code": "524",
+      "name": "Nepal",
+      "slug": "nepal",
+      "region": "Asia",
+      "subregion": "Southern Asia",
+      "timezones": [
+        "Asia/Kathmandu"
+      ],
+      "currencies": [
+        {
+          "code": "NPR",
+          "name": "Nepalese Rupee",
+          "symbol": "NPR",
+          "decimal_digits": 2
+        }
+      ],
+      "tlds": [
+        ".np"
+      ]
+    },
+    {
+      "id": "nr",
+      "code": "NR",
+      "alpha3": "NRU",
+      "numeric_code": "520",
+      "name": "Nauru",
+      "slug": "nauru",
+      "region": "Oceania",
+      "subregion": "Micronesia",
+      "timezones": [
+        "Pacific/Nauru"
+      ],
+      "currencies": [
+        {
+          "code": "AUD",
+          "name": "Australian Dollar",
+          "symbol": "A$",
+          "decimal_digits": 2
+        }
+      ],
+      "tlds": [
+        ".nr"
+      ]
+    },
+    {
+      "id": "nu",
+      "code": "NU",
+      "alpha3": "NIU",
+      "numeric_code": "570",
+      "name": "Niue",
+      "slug": "niue",
+      "region": "Oceania",
+      "subregion": "Polynesia",
+      "timezones": [
+        "Pacific/Niue"
+      ],
+      "currencies": [
+        {
+          "code": "NZD",
+          "name": "New Zealand Dollar",
+          "symbol": "NZ$",
+          "decimal_digits": 2
+        }
+      ],
+      "tlds": [
+        ".nu"
+      ]
+    },
+    {
+      "id": "nz",
+      "code": "NZ",
+      "alpha3": "NZL",
+      "numeric_code": "554",
+      "name": "New Zealand",
+      "slug": "new-zealand",
+      "region": "Oceania",
+      "subregion": "Australia and New Zealand",
+      "timezones": [
+        "Pacific/Auckland",
+        "Pacific/Chatham"
+      ],
+      "currencies": [
+        {
+          "code": "NZD",
+          "name": "New Zealand Dollar",
+          "symbol": "NZ$",
+          "decimal_digits": 2
+        }
+      ],
+      "tlds": [
+        ".nz"
+      ]
+    },
+    {
+      "id": "om",
+      "code": "OM",
+      "alpha3": "OMN",
+      "numeric_code": "512",
+      "name": "Oman",
+      "slug": "oman",
+      "region": "Asia",
+      "subregion": "Western Asia",
+      "timezones": [
+        "Asia/Muscat"
+      ],
+      "currencies": [
+        {
+          "code": "OMR",
+          "name": "Omani Rial",
+          "symbol": "OMR",
+          "decimal_digits": 3
+        }
+      ],
+      "tlds": [
+        ".om",
+        ".xn--mgb9awbf"
+      ]
+    },
+    {
+      "id": "pa",
+      "code": "PA",
+      "alpha3": "PAN",
+      "numeric_code": "591",
+      "name": "Panama",
+      "slug": "panama",
+      "region": "Americas",
+      "subregion": "Latin America and the Caribbean",
+      "timezones": [
+        "America/Panama"
+      ],
+      "currencies": [
+        {
+          "code": "PAB",
+          "name": "Panamanian Balboa",
+          "symbol": "PAB",
+          "decimal_digits": 2
+        },
+        {
+          "code": "USD",
+          "name": "US Dollar",
+          "symbol": "$",
+          "decimal_digits": 2
+        }
+      ],
+      "tlds": [
+        ".pa"
+      ]
+    },
+    {
+      "id": "pe",
+      "code": "PE",
+      "alpha3": "PER",
+      "numeric_code": "604",
+      "name": "Peru",
+      "slug": "peru",
+      "region": "Americas",
+      "subregion": "Latin America and the Caribbean",
+      "timezones": [
+        "America/Lima"
+      ],
+      "currencies": [
+        {
+          "code": "PEN",
+          "name": "Peruvian Sol",
+          "symbol": "PEN",
+          "decimal_digits": 2
+        }
+      ],
+      "tlds": [
+        ".pe"
+      ]
+    },
+    {
+      "id": "pf",
+      "code": "PF",
+      "alpha3": "PYF",
+      "numeric_code": "258",
+      "name": "French Polynesia",
+      "slug": "french-polynesia",
+      "region": "Oceania",
+      "subregion": "Polynesia",
+      "timezones": [
+        "Pacific/Gambier",
+        "Pacific/Marquesas",
+        "Pacific/Tahiti"
+      ],
+      "currencies": [
+        {
+          "code": "XPF",
+          "name": "CFP Franc",
+          "symbol": "CFPF",
+          "decimal_digits": 0
+        }
+      ],
+      "tlds": [
+        ".pf"
+      ]
+    },
+    {
+      "id": "pg",
+      "code": "PG",
+      "alpha3": "PNG",
+      "numeric_code": "598",
+      "name": "Papua New Guinea",
+      "slug": "papua-new-guinea",
+      "region": "Oceania",
+      "subregion": "Melanesia",
+      "timezones": [
+        "Pacific/Bougainville",
+        "Pacific/Port_Moresby"
+      ],
+      "currencies": [
+        {
+          "code": "PGK",
+          "name": "Papua New Guinean Kina",
+          "symbol": "PGK",
+          "decimal_digits": 2
+        }
+      ],
+      "tlds": [
+        ".pg"
+      ]
+    },
+    {
+      "id": "ph",
+      "code": "PH",
+      "alpha3": "PHL",
+      "numeric_code": "608",
+      "name": "Philippines",
+      "slug": "philippines",
+      "region": "Asia",
+      "subregion": "South-eastern Asia",
+      "timezones": [
+        "Asia/Manila"
+      ],
+      "currencies": [
+        {
+          "code": "PHP",
+          "name": "Philippine Peso",
+          "symbol": "₱",
+          "decimal_digits": 2
+        }
+      ],
+      "tlds": [
+        ".ph"
+      ]
+    },
+    {
+      "id": "pk",
+      "code": "PK",
+      "alpha3": "PAK",
+      "numeric_code": "586",
+      "name": "Pakistan",
+      "slug": "pakistan",
+      "region": "Asia",
+      "subregion": "Southern Asia",
+      "timezones": [
+        "Asia/Karachi"
+      ],
+      "currencies": [
+        {
+          "code": "PKR",
+          "name": "Pakistani Rupee",
+          "symbol": "PKR",
+          "decimal_digits": 0
+        }
+      ],
+      "tlds": [
+        ".pk",
+        ".xn--mgbai9azgqp6j"
+      ]
+    },
+    {
+      "id": "pl",
+      "code": "PL",
+      "alpha3": "POL",
+      "numeric_code": "616",
+      "name": "Poland",
+      "slug": "poland",
+      "region": "Europe",
+      "subregion": "Eastern Europe",
+      "timezones": [
+        "Europe/Warsaw"
+      ],
+      "currencies": [
+        {
+          "code": "PLN",
+          "name": "Polish Zloty",
+          "symbol": "PLN",
+          "decimal_digits": 2
+        }
+      ],
+      "tlds": [
+        ".pl"
+      ]
+    },
+    {
+      "id": "pm",
+      "code": "PM",
+      "alpha3": "SPM",
+      "numeric_code": "666",
+      "name": "St. Pierre & Miquelon",
+      "slug": "st-pierre-miquelon",
+      "region": "Americas",
+      "subregion": "Northern America",
+      "timezones": [
+        "America/Miquelon"
+      ],
+      "currencies": [
+        {
+          "code": "EUR",
+          "name": "Euro",
+          "symbol": "€",
+          "decimal_digits": 2
+        }
+      ],
+      "tlds": [
+        ".pm"
+      ]
+    },
+    {
+      "id": "pn",
+      "code": "PN",
+      "alpha3": "PCN",
+      "numeric_code": "612",
+      "name": "Pitcairn Islands",
+      "slug": "pitcairn-islands",
+      "region": "Oceania",
+      "subregion": "Polynesia",
+      "timezones": [
+        "Pacific/Pitcairn"
+      ],
+      "currencies": [
+        {
+          "code": "NZD",
+          "name": "New Zealand Dollar",
+          "symbol": "NZ$",
+          "decimal_digits": 2
+        }
+      ],
+      "tlds": [
+        ".pn"
+      ]
+    },
+    {
+      "id": "pr",
+      "code": "PR",
+      "alpha3": "PRI",
+      "numeric_code": "630",
+      "name": "Puerto Rico",
+      "slug": "puerto-rico",
+      "region": "Americas",
+      "subregion": "Latin America and the Caribbean",
+      "timezones": [
+        "America/Puerto_Rico"
+      ],
+      "currencies": [
+        {
+          "code": "USD",
+          "name": "US Dollar",
+          "symbol": "$",
+          "decimal_digits": 2
+        }
+      ],
+      "tlds": [
+        ".pr"
+      ]
+    },
+    {
+      "id": "ps",
+      "code": "PS",
+      "alpha3": "PSE",
+      "numeric_code": "275",
+      "name": "Palestinian Territories",
+      "slug": "palestinian-territories",
+      "region": "Asia",
+      "subregion": "Western Asia",
+      "timezones": [
+        "Asia/Gaza",
+        "Asia/Hebron"
+      ],
+      "currencies": [
+        {
+          "code": "ILS",
+          "name": "Israeli New Shekel",
+          "symbol": "₪",
+          "decimal_digits": 2
+        },
+        {
+          "code": "JOD",
+          "name": "Jordanian Dinar",
+          "symbol": "JOD",
+          "decimal_digits": 3
+        }
+      ],
+      "tlds": [
+        ".ps",
+        ".xn--ygbi2ammx"
+      ]
+    },
+    {
+      "id": "pt",
+      "code": "PT",
+      "alpha3": "PRT",
+      "numeric_code": "620",
+      "name": "Portugal",
+      "slug": "portugal",
+      "region": "Europe",
+      "subregion": "Southern Europe",
+      "timezones": [
+        "Atlantic/Azores",
+        "Atlantic/Madeira",
+        "Europe/Lisbon"
+      ],
+      "currencies": [
+        {
+          "code": "EUR",
+          "name": "Euro",
+          "symbol": "€",
+          "decimal_digits": 2
+        }
+      ],
+      "tlds": [
+        ".pt"
+      ]
+    },
+    {
+      "id": "pw",
+      "code": "PW",
+      "alpha3": "PLW",
+      "numeric_code": "585",
+      "name": "Palau",
+      "slug": "palau",
+      "region": "Oceania",
+      "subregion": "Micronesia",
+      "timezones": [
+        "Pacific/Palau"
+      ],
+      "currencies": [
+        {
+          "code": "USD",
+          "name": "US Dollar",
+          "symbol": "$",
+          "decimal_digits": 2
+        }
+      ],
+      "tlds": [
+        ".pw"
+      ]
+    },
+    {
+      "id": "py",
+      "code": "PY",
+      "alpha3": "PRY",
+      "numeric_code": "600",
+      "name": "Paraguay",
+      "slug": "paraguay",
+      "region": "Americas",
+      "subregion": "Latin America and the Caribbean",
+      "timezones": [
+        "America/Asuncion"
+      ],
+      "currencies": [
+        {
+          "code": "PYG",
+          "name": "Paraguayan Guarani",
+          "symbol": "PYG",
+          "decimal_digits": 0
+        }
+      ],
+      "tlds": [
+        ".py"
+      ]
+    },
+    {
+      "id": "qa",
+      "code": "QA",
+      "alpha3": "QAT",
+      "numeric_code": "634",
+      "name": "Qatar",
+      "slug": "qatar",
+      "region": "Asia",
+      "subregion": "Western Asia",
+      "timezones": [
+        "Asia/Qatar"
+      ],
+      "currencies": [
+        {
+          "code": "QAR",
+          "name": "Qatari Riyal",
+          "symbol": "QAR",
+          "decimal_digits": 2
+        }
+      ],
+      "tlds": [
+        ".qa",
+        ".xn--wgbl6a"
+      ]
+    },
+    {
+      "id": "re",
+      "code": "RE",
+      "alpha3": "REU",
+      "numeric_code": "638",
+      "name": "Réunion",
+      "slug": "reunion",
+      "region": "Africa",
+      "subregion": "Sub-Saharan Africa",
+      "timezones": [
+        "Indian/Reunion"
+      ],
+      "currencies": [
+        {
+          "code": "EUR",
+          "name": "Euro",
+          "symbol": "€",
+          "decimal_digits": 2
+        }
+      ],
+      "tlds": [
+        ".re"
+      ]
+    },
+    {
+      "id": "ro",
+      "code": "RO",
+      "alpha3": "ROU",
+      "numeric_code": "642",
+      "name": "Romania",
+      "slug": "romania",
+      "region": "Europe",
+      "subregion": "Eastern Europe",
+      "timezones": [
+        "Europe/Bucharest"
+      ],
+      "currencies": [
+        {
+          "code": "RON",
+          "name": "Romanian Leu",
+          "symbol": "RON",
+          "decimal_digits": 2
+        }
+      ],
+      "tlds": [
+        ".ro"
+      ]
+    },
+    {
+      "id": "rs",
+      "code": "RS",
+      "alpha3": "SRB",
+      "numeric_code": "688",
+      "name": "Serbia",
+      "slug": "serbia",
+      "region": "Europe",
+      "subregion": "Southern Europe",
+      "timezones": [
+        "Europe/Belgrade"
+      ],
+      "currencies": [
+        {
+          "code": "RSD",
+          "name": "Serbian Dinar",
+          "symbol": "RSD",
+          "decimal_digits": 2
+        }
+      ],
+      "tlds": [
+        ".rs",
+        ".xn--90a3ac"
+      ]
+    },
+    {
+      "id": "ru",
+      "code": "RU",
+      "alpha3": "RUS",
+      "numeric_code": "643",
+      "name": "Russia",
+      "slug": "russia",
+      "region": "Europe",
+      "subregion": "Eastern Europe",
+      "timezones": [
+        "Asia/Anadyr",
+        "Asia/Barnaul",
+        "Asia/Chita",
+        "Asia/Irkutsk",
+        "Asia/Kamchatka",
+        "Asia/Khandyga",
+        "Asia/Krasnoyarsk",
+        "Asia/Magadan",
+        "Asia/Novokuznetsk",
+        "Asia/Novosibirsk",
+        "Asia/Omsk",
+        "Asia/Sakhalin",
+        "Asia/Srednekolymsk",
+        "Asia/Tomsk",
+        "Asia/Ust-Nera",
+        "Asia/Vladivostok",
+        "Asia/Yakutsk",
+        "Asia/Yekaterinburg",
+        "Europe/Astrakhan",
+        "Europe/Kaliningrad",
+        "Europe/Kirov",
+        "Europe/Moscow",
+        "Europe/Samara",
+        "Europe/Saratov",
+        "Europe/Ulyanovsk",
+        "Europe/Volgograd"
+      ],
+      "currencies": [
+        {
+          "code": "RUB",
+          "name": "Russian Ruble",
+          "symbol": "RUB",
+          "decimal_digits": 2
+        }
+      ],
+      "tlds": [
+        ".ru",
+        ".xn--p1ai"
+      ]
+    },
+    {
+      "id": "rw",
+      "code": "RW",
+      "alpha3": "RWA",
+      "numeric_code": "646",
+      "name": "Rwanda",
+      "slug": "rwanda",
+      "region": "Africa",
+      "subregion": "Sub-Saharan Africa",
+      "timezones": [
+        "Africa/Kigali"
+      ],
+      "currencies": [
+        {
+          "code": "RWF",
+          "name": "Rwandan Franc",
+          "symbol": "RWF",
+          "decimal_digits": 0
+        }
+      ],
+      "tlds": [
+        ".rw"
+      ]
+    },
+    {
+      "id": "sa",
+      "code": "SA",
+      "alpha3": "SAU",
+      "numeric_code": "682",
+      "name": "Saudi Arabia",
+      "slug": "saudi-arabia",
+      "region": "Asia",
+      "subregion": "Western Asia",
+      "timezones": [
+        "Asia/Riyadh"
+      ],
+      "currencies": [
+        {
+          "code": "SAR",
+          "name": "Saudi Riyal",
+          "symbol": "SAR",
+          "decimal_digits": 2
+        }
+      ],
+      "tlds": [
+        ".sa",
+        ".xn--mgberp4a5d4ar"
+      ]
+    },
+    {
+      "id": "sb",
+      "code": "SB",
+      "alpha3": "SLB",
+      "numeric_code": "090",
+      "name": "Solomon Islands",
+      "slug": "solomon-islands",
+      "region": "Oceania",
+      "subregion": "Melanesia",
+      "timezones": [
+        "Pacific/Guadalcanal"
+      ],
+      "currencies": [
+        {
+          "code": "SBD",
+          "name": "Solomon Islands Dollar",
+          "symbol": "SBD",
+          "decimal_digits": 2
+        }
+      ],
+      "tlds": [
+        ".sb"
+      ]
+    },
+    {
+      "id": "sc",
+      "code": "SC",
+      "alpha3": "SYC",
+      "numeric_code": "690",
+      "name": "Seychelles",
+      "slug": "seychelles",
+      "region": "Africa",
+      "subregion": "Sub-Saharan Africa",
+      "timezones": [
+        "Indian/Mahe"
+      ],
+      "currencies": [
+        {
+          "code": "SCR",
+          "name": "Seychellois Rupee",
+          "symbol": "SCR",
+          "decimal_digits": 2
+        }
+      ],
+      "tlds": [
+        ".sc"
+      ]
+    },
+    {
+      "id": "sd",
+      "code": "SD",
+      "alpha3": "SDN",
+      "numeric_code": "729",
+      "name": "Sudan",
+      "slug": "sudan",
+      "region": "Africa",
+      "subregion": "Northern Africa",
+      "timezones": [
+        "Africa/Khartoum"
+      ],
+      "currencies": [
+        {
+          "code": "SDG",
+          "name": "Sudanese Pound",
+          "symbol": "SDG",
+          "decimal_digits": 2
+        }
+      ],
+      "tlds": [
+        ".sd",
+        ".xn--mgbpl2fh"
+      ]
+    },
+    {
+      "id": "se",
+      "code": "SE",
+      "alpha3": "SWE",
+      "numeric_code": "752",
+      "name": "Sweden",
+      "slug": "sweden",
+      "region": "Europe",
+      "subregion": "Northern Europe",
+      "timezones": [
+        "Europe/Stockholm"
+      ],
+      "currencies": [
+        {
+          "code": "SEK",
+          "name": "Swedish Krona",
+          "symbol": "SEK",
+          "decimal_digits": 2
+        }
+      ],
+      "tlds": [
+        ".se"
+      ]
+    },
+    {
+      "id": "sg",
+      "code": "SG",
+      "alpha3": "SGP",
+      "numeric_code": "702",
+      "name": "Singapore",
+      "slug": "singapore",
+      "region": "Asia",
+      "subregion": "South-eastern Asia",
+      "timezones": [
+        "Asia/Singapore"
+      ],
+      "currencies": [
+        {
+          "code": "SGD",
+          "name": "Singapore Dollar",
+          "symbol": "SGD",
+          "decimal_digits": 2
+        }
+      ],
+      "tlds": [
+        ".sg",
+        ".xn--clchc0ea0b2g2a9gcd",
+        ".xn--yfro4i67o"
+      ]
+    },
+    {
+      "id": "sh",
+      "code": "SH",
+      "alpha3": "SHN",
+      "numeric_code": "654",
+      "name": "St. Helena",
+      "slug": "st-helena",
+      "region": "Africa",
+      "subregion": "Sub-Saharan Africa",
+      "timezones": [
+        "Atlantic/St_Helena"
+      ],
+      "currencies": [
+        {
+          "code": "SHP",
+          "name": "St. Helena Pound",
+          "symbol": "SHP",
+          "decimal_digits": 2
+        }
+      ],
+      "tlds": [
+        ".sh"
+      ]
+    },
+    {
+      "id": "si",
+      "code": "SI",
+      "alpha3": "SVN",
+      "numeric_code": "705",
+      "name": "Slovenia",
+      "slug": "slovenia",
+      "region": "Europe",
+      "subregion": "Southern Europe",
+      "timezones": [
+        "Europe/Ljubljana"
+      ],
+      "currencies": [
+        {
+          "code": "EUR",
+          "name": "Euro",
+          "symbol": "€",
+          "decimal_digits": 2
+        }
+      ],
+      "tlds": [
+        ".si"
+      ]
+    },
+    {
+      "id": "sj",
+      "code": "SJ",
+      "alpha3": "SJM",
+      "numeric_code": "744",
+      "name": "Svalbard & Jan Mayen",
+      "slug": "svalbard-jan-mayen",
+      "region": "Europe",
+      "subregion": "Northern Europe",
+      "timezones": [
+        "Arctic/Longyearbyen"
+      ],
+      "currencies": [
+        {
+          "code": "NOK",
+          "name": "Norwegian Krone",
+          "symbol": "NOK",
+          "decimal_digits": 2
+        }
+      ],
+      "tlds": [
+        ".sj"
+      ]
+    },
+    {
+      "id": "sk",
+      "code": "SK",
+      "alpha3": "SVK",
+      "numeric_code": "703",
+      "name": "Slovakia",
+      "slug": "slovakia",
+      "region": "Europe",
+      "subregion": "Eastern Europe",
+      "timezones": [
+        "Europe/Bratislava"
+      ],
+      "currencies": [
+        {
+          "code": "EUR",
+          "name": "Euro",
+          "symbol": "€",
+          "decimal_digits": 2
+        }
+      ],
+      "tlds": [
+        ".sk"
+      ]
+    },
+    {
+      "id": "sl",
+      "code": "SL",
+      "alpha3": "SLE",
+      "numeric_code": "694",
+      "name": "Sierra Leone",
+      "slug": "sierra-leone",
+      "region": "Africa",
+      "subregion": "Sub-Saharan Africa",
+      "timezones": [
+        "Africa/Freetown"
+      ],
+      "currencies": [
+        {
+          "code": "SLE",
+          "name": "Sierra Leonean Leone",
+          "symbol": "SLE",
+          "decimal_digits": 2
+        }
+      ],
+      "tlds": [
+        ".sl"
+      ]
+    },
+    {
+      "id": "sm",
+      "code": "SM",
+      "alpha3": "SMR",
+      "numeric_code": "674",
+      "name": "San Marino",
+      "slug": "san-marino",
+      "region": "Europe",
+      "subregion": "Southern Europe",
+      "timezones": [
+        "Europe/San_Marino"
+      ],
+      "currencies": [
+        {
+          "code": "EUR",
+          "name": "Euro",
+          "symbol": "€",
+          "decimal_digits": 2
+        }
+      ],
+      "tlds": [
+        ".sm"
+      ]
+    },
+    {
+      "id": "sn",
+      "code": "SN",
+      "alpha3": "SEN",
+      "numeric_code": "686",
+      "name": "Senegal",
+      "slug": "senegal",
+      "region": "Africa",
+      "subregion": "Sub-Saharan Africa",
+      "timezones": [
+        "Africa/Dakar"
+      ],
+      "currencies": [
+        {
+          "code": "XOF",
+          "name": "West African CFA Franc",
+          "symbol": "F CFA",
+          "decimal_digits": 0
+        }
+      ],
+      "tlds": [
+        ".sn"
+      ]
+    },
+    {
+      "id": "so",
+      "code": "SO",
+      "alpha3": "SOM",
+      "numeric_code": "706",
+      "name": "Somalia",
+      "slug": "somalia",
+      "region": "Africa",
+      "subregion": "Sub-Saharan Africa",
+      "timezones": [
+        "Africa/Mogadishu"
+      ],
+      "currencies": [
+        {
+          "code": "SOS",
+          "name": "Somali Shilling",
+          "symbol": "SOS",
+          "decimal_digits": 0
+        }
+      ],
+      "tlds": [
+        ".so"
+      ]
+    },
+    {
+      "id": "sr",
+      "code": "SR",
+      "alpha3": "SUR",
+      "numeric_code": "740",
+      "name": "Suriname",
+      "slug": "suriname",
+      "region": "Americas",
+      "subregion": "Latin America and the Caribbean",
+      "timezones": [
+        "America/Paramaribo"
+      ],
+      "currencies": [
+        {
+          "code": "SRD",
+          "name": "Surinamese Dollar",
+          "symbol": "SRD",
+          "decimal_digits": 2
+        }
+      ],
+      "tlds": [
+        ".sr"
+      ]
+    },
+    {
+      "id": "ss",
+      "code": "SS",
+      "alpha3": "SSD",
+      "numeric_code": "728",
+      "name": "South Sudan",
+      "slug": "south-sudan",
+      "region": "Africa",
+      "subregion": "Sub-Saharan Africa",
+      "timezones": [
+        "Africa/Juba"
+      ],
+      "currencies": [
+        {
+          "code": "SSP",
+          "name": "South Sudanese Pound",
+          "symbol": "SSP",
+          "decimal_digits": 2
+        }
+      ],
+      "tlds": [
+        ".ss"
+      ]
+    },
+    {
+      "id": "st",
+      "code": "ST",
+      "alpha3": "STP",
+      "numeric_code": "678",
+      "name": "São Tomé & Príncipe",
+      "slug": "sao-tome-principe",
+      "region": "Africa",
+      "subregion": "Sub-Saharan Africa",
+      "timezones": [
+        "Africa/Sao_Tome"
+      ],
+      "currencies": [
+        {
+          "code": "STN",
+          "name": "São Tomé & Príncipe Dobra",
+          "symbol": "STN",
+          "decimal_digits": 2
+        }
+      ],
+      "tlds": [
+        ".st"
+      ]
+    },
+    {
+      "id": "sv",
+      "code": "SV",
+      "alpha3": "SLV",
+      "numeric_code": "222",
+      "name": "El Salvador",
+      "slug": "el-salvador",
+      "region": "Americas",
+      "subregion": "Latin America and the Caribbean",
+      "timezones": [
+        "America/El_Salvador"
+      ],
+      "currencies": [
+        {
+          "code": "USD",
+          "name": "US Dollar",
+          "symbol": "$",
+          "decimal_digits": 2
+        }
+      ],
+      "tlds": [
+        ".sv"
+      ]
+    },
+    {
+      "id": "sx",
+      "code": "SX",
+      "alpha3": "SXM",
+      "numeric_code": "534",
+      "name": "Sint Maarten",
+      "slug": "sint-maarten",
+      "region": "Americas",
+      "subregion": "Latin America and the Caribbean",
+      "timezones": [
+        "America/Lower_Princes"
+      ],
+      "currencies": [
+        {
+          "code": "XCG",
+          "name": "Caribbean guilder",
+          "symbol": "Cg.",
+          "decimal_digits": 2
+        }
+      ],
+      "tlds": [
+        ".sx"
+      ]
+    },
+    {
+      "id": "sy",
+      "code": "SY",
+      "alpha3": "SYR",
+      "numeric_code": "760",
+      "name": "Syria",
+      "slug": "syria",
+      "region": "Asia",
+      "subregion": "Western Asia",
+      "timezones": [
+        "Asia/Damascus"
+      ],
+      "currencies": [
+        {
+          "code": "SYP",
+          "name": "Syrian Pound",
+          "symbol": "SYP",
+          "decimal_digits": 0
+        }
+      ],
+      "tlds": [
+        ".sy",
+        ".xn--ogbpf8fl"
+      ]
+    },
+    {
+      "id": "sz",
+      "code": "SZ",
+      "alpha3": "SWZ",
+      "numeric_code": "748",
+      "name": "Eswatini",
+      "slug": "eswatini",
+      "region": "Africa",
+      "subregion": "Sub-Saharan Africa",
+      "timezones": [
+        "Africa/Mbabane"
+      ],
+      "currencies": [
+        {
+          "code": "SZL",
+          "name": "Swazi Lilangeni",
+          "symbol": "SZL",
+          "decimal_digits": 2
+        }
+      ],
+      "tlds": [
+        ".sz"
+      ]
+    },
+    {
+      "id": "tc",
+      "code": "TC",
+      "alpha3": "TCA",
+      "numeric_code": "796",
+      "name": "Turks & Caicos Islands",
+      "slug": "turks-caicos-islands",
+      "region": "Americas",
+      "subregion": "Latin America and the Caribbean",
+      "timezones": [
+        "America/Grand_Turk"
+      ],
+      "currencies": [
+        {
+          "code": "USD",
+          "name": "US Dollar",
+          "symbol": "$",
+          "decimal_digits": 2
+        }
+      ],
+      "tlds": [
+        ".tc"
+      ]
+    },
+    {
+      "id": "td",
+      "code": "TD",
+      "alpha3": "TCD",
+      "numeric_code": "148",
+      "name": "Chad",
+      "slug": "chad",
+      "region": "Africa",
+      "subregion": "Sub-Saharan Africa",
+      "timezones": [
+        "Africa/Ndjamena"
+      ],
+      "currencies": [
+        {
+          "code": "XAF",
+          "name": "Central African CFA Franc",
+          "symbol": "FCFA",
+          "decimal_digits": 0
+        }
+      ],
+      "tlds": [
+        ".td"
+      ]
+    },
+    {
+      "id": "tf",
+      "code": "TF",
+      "alpha3": "ATF",
+      "numeric_code": "260",
+      "name": "French Southern Territories",
+      "slug": "french-southern-territories",
+      "region": "Africa",
+      "subregion": "Sub-Saharan Africa",
+      "timezones": [
+        "Indian/Kerguelen"
+      ],
+      "currencies": [
+        {
+          "code": "EUR",
+          "name": "Euro",
+          "symbol": "€",
+          "decimal_digits": 2
+        }
+      ],
+      "tlds": [
+        ".tf"
+      ]
+    },
+    {
+      "id": "tg",
+      "code": "TG",
+      "alpha3": "TGO",
+      "numeric_code": "768",
+      "name": "Togo",
+      "slug": "togo",
+      "region": "Africa",
+      "subregion": "Sub-Saharan Africa",
+      "timezones": [
+        "Africa/Lome"
+      ],
+      "currencies": [
+        {
+          "code": "XOF",
+          "name": "West African CFA Franc",
+          "symbol": "F CFA",
+          "decimal_digits": 0
+        }
+      ],
+      "tlds": [
+        ".tg"
+      ]
+    },
+    {
+      "id": "th",
+      "code": "TH",
+      "alpha3": "THA",
+      "numeric_code": "764",
+      "name": "Thailand",
+      "slug": "thailand",
+      "region": "Asia",
+      "subregion": "South-eastern Asia",
+      "timezones": [
+        "Asia/Bangkok"
+      ],
+      "currencies": [
+        {
+          "code": "THB",
+          "name": "Thai Baht",
+          "symbol": "THB",
+          "decimal_digits": 2
+        }
+      ],
+      "tlds": [
+        ".th",
+        ".xn--o3cw4h"
+      ]
+    },
+    {
+      "id": "tj",
+      "code": "TJ",
+      "alpha3": "TJK",
+      "numeric_code": "762",
+      "name": "Tajikistan",
+      "slug": "tajikistan",
+      "region": "Asia",
+      "subregion": "Central Asia",
+      "timezones": [
+        "Asia/Dushanbe"
+      ],
+      "currencies": [
+        {
+          "code": "TJS",
+          "name": "Tajikistani Somoni",
+          "symbol": "TJS",
+          "decimal_digits": 2
+        }
+      ],
+      "tlds": [
+        ".tj"
+      ]
+    },
+    {
+      "id": "tk",
+      "code": "TK",
+      "alpha3": "TKL",
+      "numeric_code": "772",
+      "name": "Tokelau",
+      "slug": "tokelau",
+      "region": "Oceania",
+      "subregion": "Polynesia",
+      "timezones": [
+        "Pacific/Fakaofo"
+      ],
+      "currencies": [
+        {
+          "code": "NZD",
+          "name": "New Zealand Dollar",
+          "symbol": "NZ$",
+          "decimal_digits": 2
+        }
+      ],
+      "tlds": [
+        ".tk"
+      ]
+    },
+    {
+      "id": "tl",
+      "code": "TL",
+      "alpha3": "TLS",
+      "numeric_code": "626",
+      "name": "Timor-Leste",
+      "slug": "timor-leste",
+      "region": "Asia",
+      "subregion": "South-eastern Asia",
+      "timezones": [
+        "Asia/Dili"
+      ],
+      "currencies": [
+        {
+          "code": "USD",
+          "name": "US Dollar",
+          "symbol": "$",
+          "decimal_digits": 2
+        }
+      ],
+      "tlds": [
+        ".tl"
+      ]
+    },
+    {
+      "id": "tm",
+      "code": "TM",
+      "alpha3": "TKM",
+      "numeric_code": "795",
+      "name": "Turkmenistan",
+      "slug": "turkmenistan",
+      "region": "Asia",
+      "subregion": "Central Asia",
+      "timezones": [
+        "Asia/Ashgabat"
+      ],
+      "currencies": [
+        {
+          "code": "TMT",
+          "name": "Turkmenistani Manat",
+          "symbol": "TMT",
+          "decimal_digits": 2
+        }
+      ],
+      "tlds": [
+        ".tm"
+      ]
+    },
+    {
+      "id": "tn",
+      "code": "TN",
+      "alpha3": "TUN",
+      "numeric_code": "788",
+      "name": "Tunisia",
+      "slug": "tunisia",
+      "region": "Africa",
+      "subregion": "Northern Africa",
+      "timezones": [
+        "Africa/Tunis"
+      ],
+      "currencies": [
+        {
+          "code": "TND",
+          "name": "Tunisian Dinar",
+          "symbol": "TND",
+          "decimal_digits": 3
+        }
+      ],
+      "tlds": [
+        ".tn",
+        ".xn--pgbs0dh"
+      ]
+    },
+    {
+      "id": "to",
+      "code": "TO",
+      "alpha3": "TON",
+      "numeric_code": "776",
+      "name": "Tonga",
+      "slug": "tonga",
+      "region": "Oceania",
+      "subregion": "Polynesia",
+      "timezones": [
+        "Pacific/Tongatapu"
+      ],
+      "currencies": [
+        {
+          "code": "TOP",
+          "name": "Tongan Paʻanga",
+          "symbol": "TOP",
+          "decimal_digits": 2
+        }
+      ],
+      "tlds": [
+        ".to"
+      ]
+    },
+    {
+      "id": "tr",
+      "code": "TR",
+      "alpha3": "TUR",
+      "numeric_code": "792",
+      "name": "Türkiye",
+      "slug": "turkiye",
+      "region": "Asia",
+      "subregion": "Western Asia",
+      "timezones": [
+        "Europe/Istanbul"
+      ],
+      "currencies": [
+        {
+          "code": "TRY",
+          "name": "Turkish Lira",
+          "symbol": "TRY",
+          "decimal_digits": 2
+        }
+      ],
+      "tlds": [
+        ".tr"
+      ]
+    },
+    {
+      "id": "tt",
+      "code": "TT",
+      "alpha3": "TTO",
+      "numeric_code": "780",
+      "name": "Trinidad & Tobago",
+      "slug": "trinidad-tobago",
+      "region": "Americas",
+      "subregion": "Latin America and the Caribbean",
+      "timezones": [
+        "America/Port_of_Spain"
+      ],
+      "currencies": [
+        {
+          "code": "TTD",
+          "name": "Trinidad & Tobago Dollar",
+          "symbol": "TTD",
+          "decimal_digits": 2
+        }
+      ],
+      "tlds": [
+        ".tt"
+      ]
+    },
+    {
+      "id": "tv",
+      "code": "TV",
+      "alpha3": "TUV",
+      "numeric_code": "798",
+      "name": "Tuvalu",
+      "slug": "tuvalu",
+      "region": "Oceania",
+      "subregion": "Polynesia",
+      "timezones": [
+        "Pacific/Funafuti"
+      ],
+      "currencies": [
+        {
+          "code": "AUD",
+          "name": "Australian Dollar",
+          "symbol": "A$",
+          "decimal_digits": 2
+        }
+      ],
+      "tlds": [
+        ".tv"
+      ]
+    },
+    {
+      "id": "tw",
+      "code": "TW",
+      "alpha3": "TWN",
+      "numeric_code": "158",
+      "name": "Taiwan",
+      "slug": "taiwan",
+      "region": null,
+      "subregion": null,
+      "timezones": [
+        "Asia/Taipei"
+      ],
+      "currencies": [
+        {
+          "code": "TWD",
+          "name": "New Taiwan Dollar",
+          "symbol": "NT$",
+          "decimal_digits": 2
+        }
+      ],
+      "tlds": [
+        ".tw",
+        ".xn--kprw13d",
+        ".xn--kpry57d"
+      ]
+    },
+    {
+      "id": "tz",
+      "code": "TZ",
+      "alpha3": "TZA",
+      "numeric_code": "834",
+      "name": "Tanzania",
+      "slug": "tanzania",
+      "region": "Africa",
+      "subregion": "Sub-Saharan Africa",
+      "timezones": [
+        "Africa/Dar_es_Salaam"
+      ],
+      "currencies": [
+        {
+          "code": "TZS",
+          "name": "Tanzanian Shilling",
+          "symbol": "TZS",
+          "decimal_digits": 2
+        }
+      ],
+      "tlds": [
+        ".tz"
+      ]
+    },
+    {
+      "id": "ua",
+      "code": "UA",
+      "alpha3": "UKR",
+      "numeric_code": "804",
+      "name": "Ukraine",
+      "slug": "ukraine",
+      "region": "Europe",
+      "subregion": "Eastern Europe",
+      "timezones": [
+        "Europe/Kyiv",
+        "Europe/Simferopol"
+      ],
+      "currencies": [
+        {
+          "code": "UAH",
+          "name": "Ukrainian Hryvnia",
+          "symbol": "UAH",
+          "decimal_digits": 2
+        }
+      ],
+      "tlds": [
+        ".ua",
+        ".xn--j1amh"
+      ]
+    },
+    {
+      "id": "ug",
+      "code": "UG",
+      "alpha3": "UGA",
+      "numeric_code": "800",
+      "name": "Uganda",
+      "slug": "uganda",
+      "region": "Africa",
+      "subregion": "Sub-Saharan Africa",
+      "timezones": [
+        "Africa/Kampala"
+      ],
+      "currencies": [
+        {
+          "code": "UGX",
+          "name": "Ugandan Shilling",
+          "symbol": "UGX",
+          "decimal_digits": 0
+        }
+      ],
+      "tlds": [
+        ".ug"
+      ]
+    },
+    {
+      "id": "um",
+      "code": "UM",
+      "alpha3": "UMI",
+      "numeric_code": "581",
+      "name": "U.S. Outlying Islands",
+      "slug": "u-s-outlying-islands",
+      "region": "Oceania",
+      "subregion": "Micronesia",
+      "timezones": [
+        "Pacific/Midway",
+        "Pacific/Wake"
+      ],
+      "currencies": [
+        {
+          "code": "USD",
+          "name": "US Dollar",
+          "symbol": "$",
+          "decimal_digits": 2
+        }
+      ],
+      "tlds": []
+    },
+    {
+      "id": "us",
+      "code": "US",
+      "alpha3": "USA",
+      "numeric_code": "840",
+      "name": "United States",
+      "slug": "united-states",
+      "region": "Americas",
+      "subregion": "Northern America",
+      "timezones": [
+        "America/Adak",
+        "America/Anchorage",
+        "America/Boise",
+        "America/Chicago",
+        "America/Denver",
+        "America/Detroit",
+        "America/Indiana/Indianapolis",
+        "America/Indiana/Knox",
+        "America/Indiana/Marengo",
+        "America/Indiana/Petersburg",
+        "America/Indiana/Tell_City",
+        "America/Indiana/Vevay",
+        "America/Indiana/Vincennes",
+        "America/Indiana/Winamac",
+        "America/Juneau",
+        "America/Kentucky/Louisville",
+        "America/Kentucky/Monticello",
+        "America/Los_Angeles",
+        "America/Menominee",
+        "America/Metlakatla",
+        "America/New_York",
+        "America/Nome",
+        "America/North_Dakota/Beulah",
+        "America/North_Dakota/Center",
+        "America/North_Dakota/New_Salem",
+        "America/Phoenix",
+        "America/Sitka",
+        "America/Yakutat",
+        "Pacific/Honolulu"
+      ],
+      "currencies": [
+        {
+          "code": "USD",
+          "name": "US Dollar",
+          "symbol": "$",
+          "decimal_digits": 2
+        }
+      ],
+      "tlds": [
+        ".us"
+      ]
+    },
+    {
+      "id": "uy",
+      "code": "UY",
+      "alpha3": "URY",
+      "numeric_code": "858",
+      "name": "Uruguay",
+      "slug": "uruguay",
+      "region": "Americas",
+      "subregion": "Latin America and the Caribbean",
+      "timezones": [
+        "America/Montevideo"
+      ],
+      "currencies": [
+        {
+          "code": "UYU",
+          "name": "Uruguayan Peso",
+          "symbol": "UYU",
+          "decimal_digits": 2
+        }
+      ],
+      "tlds": [
+        ".uy"
+      ]
+    },
+    {
+      "id": "uz",
+      "code": "UZ",
+      "alpha3": "UZB",
+      "numeric_code": "860",
+      "name": "Uzbekistan",
+      "slug": "uzbekistan",
+      "region": "Asia",
+      "subregion": "Central Asia",
+      "timezones": [
+        "Asia/Samarkand",
+        "Asia/Tashkent"
+      ],
+      "currencies": [
+        {
+          "code": "UZS",
+          "name": "Uzbekistani Som",
+          "symbol": "UZS",
+          "decimal_digits": 2
+        }
+      ],
+      "tlds": [
+        ".uz"
+      ]
+    },
+    {
+      "id": "va",
+      "code": "VA",
+      "alpha3": "VAT",
+      "numeric_code": "336",
+      "name": "Vatican City",
+      "slug": "vatican-city",
+      "region": "Europe",
+      "subregion": "Southern Europe",
+      "timezones": [
+        "Europe/Vatican"
+      ],
+      "currencies": [
+        {
+          "code": "EUR",
+          "name": "Euro",
+          "symbol": "€",
+          "decimal_digits": 2
+        }
+      ],
+      "tlds": [
+        ".va"
+      ]
+    },
+    {
+      "id": "vc",
+      "code": "VC",
+      "alpha3": "VCT",
+      "numeric_code": "670",
+      "name": "St. Vincent & Grenadines",
+      "slug": "st-vincent-grenadines",
+      "region": "Americas",
+      "subregion": "Latin America and the Caribbean",
+      "timezones": [
+        "America/St_Vincent"
+      ],
+      "currencies": [
+        {
+          "code": "XCD",
+          "name": "East Caribbean Dollar",
+          "symbol": "EC$",
+          "decimal_digits": 2
+        }
+      ],
+      "tlds": [
+        ".vc"
+      ]
+    },
+    {
+      "id": "ve",
+      "code": "VE",
+      "alpha3": "VEN",
+      "numeric_code": "862",
+      "name": "Venezuela",
+      "slug": "venezuela",
+      "region": "Americas",
+      "subregion": "Latin America and the Caribbean",
+      "timezones": [
+        "America/Caracas"
+      ],
+      "currencies": [
+        {
+          "code": "VES",
+          "name": "Venezuelan Bolívar",
+          "symbol": "VES",
+          "decimal_digits": 2
+        }
+      ],
+      "tlds": [
+        ".ve"
+      ]
+    },
+    {
+      "id": "vg",
+      "code": "VG",
+      "alpha3": "VGB",
+      "numeric_code": "092",
+      "name": "British Virgin Islands",
+      "slug": "british-virgin-islands",
+      "region": "Americas",
+      "subregion": "Latin America and the Caribbean",
+      "timezones": [
+        "America/Tortola"
+      ],
+      "currencies": [
+        {
+          "code": "USD",
+          "name": "US Dollar",
+          "symbol": "$",
+          "decimal_digits": 2
+        }
+      ],
+      "tlds": [
+        ".vg"
+      ]
+    },
+    {
+      "id": "vi",
+      "code": "VI",
+      "alpha3": "VIR",
+      "numeric_code": "850",
+      "name": "U.S. Virgin Islands",
+      "slug": "u-s-virgin-islands",
+      "region": "Americas",
+      "subregion": "Latin America and the Caribbean",
+      "timezones": [
+        "America/St_Thomas"
+      ],
+      "currencies": [
+        {
+          "code": "USD",
+          "name": "US Dollar",
+          "symbol": "$",
+          "decimal_digits": 2
+        }
+      ],
+      "tlds": [
+        ".vi"
+      ]
+    },
+    {
+      "id": "vn",
+      "code": "VN",
+      "alpha3": "VNM",
+      "numeric_code": "704",
+      "name": "Vietnam",
+      "slug": "vietnam",
+      "region": "Asia",
+      "subregion": "South-eastern Asia",
+      "timezones": [
+        "Asia/Ho_Chi_Minh"
+      ],
+      "currencies": [
+        {
+          "code": "VND",
+          "name": "Vietnamese Dong",
+          "symbol": "₫",
+          "decimal_digits": 0
+        }
+      ],
+      "tlds": [
+        ".vn"
+      ]
+    },
+    {
+      "id": "vu",
+      "code": "VU",
+      "alpha3": "VUT",
+      "numeric_code": "548",
+      "name": "Vanuatu",
+      "slug": "vanuatu",
+      "region": "Oceania",
+      "subregion": "Melanesia",
+      "timezones": [
+        "Pacific/Efate"
+      ],
+      "currencies": [
+        {
+          "code": "VUV",
+          "name": "Vanuatu Vatu",
+          "symbol": "VUV",
+          "decimal_digits": 0
+        }
+      ],
+      "tlds": [
+        ".vu"
+      ]
+    },
+    {
+      "id": "wf",
+      "code": "WF",
+      "alpha3": "WLF",
+      "numeric_code": "876",
+      "name": "Wallis & Futuna",
+      "slug": "wallis-futuna",
+      "region": "Oceania",
+      "subregion": "Polynesia",
+      "timezones": [
+        "Pacific/Wallis"
+      ],
+      "currencies": [
+        {
+          "code": "XPF",
+          "name": "CFP Franc",
+          "symbol": "CFPF",
+          "decimal_digits": 0
+        }
+      ],
+      "tlds": [
+        ".wf"
+      ]
+    },
+    {
+      "id": "ws",
+      "code": "WS",
+      "alpha3": "WSM",
+      "numeric_code": "882",
+      "name": "Samoa",
+      "slug": "samoa",
+      "region": "Oceania",
+      "subregion": "Polynesia",
+      "timezones": [
+        "Pacific/Apia"
+      ],
+      "currencies": [
+        {
+          "code": "WST",
+          "name": "Samoan Tala",
+          "symbol": "WST",
+          "decimal_digits": 2
+        }
+      ],
+      "tlds": [
+        ".ws"
+      ]
+    },
+    {
+      "id": "ye",
+      "code": "YE",
+      "alpha3": "YEM",
+      "numeric_code": "887",
+      "name": "Yemen",
+      "slug": "yemen",
+      "region": "Asia",
+      "subregion": "Western Asia",
+      "timezones": [
+        "Asia/Aden"
+      ],
+      "currencies": [
+        {
+          "code": "YER",
+          "name": "Yemeni Rial",
+          "symbol": "YER",
+          "decimal_digits": 0
+        }
+      ],
+      "tlds": [
+        ".ye"
+      ]
+    },
+    {
+      "id": "yt",
+      "code": "YT",
+      "alpha3": "MYT",
+      "numeric_code": "175",
+      "name": "Mayotte",
+      "slug": "mayotte",
+      "region": "Africa",
+      "subregion": "Sub-Saharan Africa",
+      "timezones": [
+        "Indian/Mayotte"
+      ],
+      "currencies": [
+        {
+          "code": "EUR",
+          "name": "Euro",
+          "symbol": "€",
+          "decimal_digits": 2
+        }
+      ],
+      "tlds": [
+        ".yt"
+      ]
+    },
+    {
+      "id": "za",
+      "code": "ZA",
+      "alpha3": "ZAF",
+      "numeric_code": "710",
+      "name": "South Africa",
+      "slug": "south-africa",
+      "region": "Africa",
+      "subregion": "Sub-Saharan Africa",
+      "timezones": [
+        "Africa/Johannesburg"
+      ],
+      "currencies": [
+        {
+          "code": "ZAR",
+          "name": "South African Rand",
+          "symbol": "ZAR",
+          "decimal_digits": 2
+        }
+      ],
+      "tlds": [
+        ".za"
+      ]
+    },
+    {
+      "id": "zm",
+      "code": "ZM",
+      "alpha3": "ZMB",
+      "numeric_code": "894",
+      "name": "Zambia",
+      "slug": "zambia",
+      "region": "Africa",
+      "subregion": "Sub-Saharan Africa",
+      "timezones": [
+        "Africa/Lusaka"
+      ],
+      "currencies": [
+        {
+          "code": "ZMW",
+          "name": "Zambian Kwacha",
+          "symbol": "ZMW",
+          "decimal_digits": 2
+        }
+      ],
+      "tlds": [
+        ".zm"
+      ]
+    },
+    {
+      "id": "zw",
+      "code": "ZW",
+      "alpha3": "ZWE",
+      "numeric_code": "716",
+      "name": "Zimbabwe",
+      "slug": "zimbabwe",
+      "region": "Africa",
+      "subregion": "Sub-Saharan Africa",
+      "timezones": [
+        "Africa/Harare"
+      ],
+      "currencies": [
+        {
+          "code": "USD",
+          "name": "US Dollar",
+          "symbol": "$",
+          "decimal_digits": 2
+        },
+        {
+          "code": "ZWG",
+          "name": "Zimbabwean Gold",
+          "symbol": "ZWG",
+          "decimal_digits": 2
+        }
+      ],
+      "tlds": [
+        ".zw"
+      ]
+    }
+  ]
+}

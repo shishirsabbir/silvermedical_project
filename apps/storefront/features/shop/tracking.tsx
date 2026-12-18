@@ -61,7 +61,7 @@ export function OrderPage({ id }: { id: string }) {
   const refunded = order.status === 'refunded';
   return <JourneyPage label="Order details" title={order.status === 'confirmed' ? <>Order <em>confirmed.</em></> : <>Your <em>delivery.</em></>}>
     <div className="order-receipt">
-      <div className="order-print-brand">Silver Medical UK · Demo receipt</div>
+      <div className="order-print-brand">SilverMedical · Demo receipt</div>
       {!shop.storageAvailable && <p className="order-note order-screen-only">Browser storage is unavailable. Print your receipt before reloading or closing this tab.</p>}
       <div className="order-refbar"><div><span>Order reference</span><strong>{order.reference}</strong></div><div><span>Order date</span><strong>{day(order.createdAt)}</strong></div>
         <Button size="sm" variant="secondary" onClick={() => window.print()}><Printer size={16} aria-hidden/>Print receipt</Button></div>

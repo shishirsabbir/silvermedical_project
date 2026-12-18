@@ -1,0 +1,65 @@
+{
+  "version": "cldr-48.2.3+tzdb-2026e+2026-10-19.25040eda877d",
+  "as_of": "2026-10-19",
+  "sources": [
+    {
+      "file": "codeMappings.json",
+      "url": "https://raw.githubusercontent.com/unicode-org/cldr-json/48.2.3/cldr-json/cldr-core/supplemental/codeMappings.json",
+      "download_sha256": "0d1ef50b92c1140e5847d22d96faf1a9c35543b0dedf8e9a2fcb87e4c51b9ed6",
+      "sha256": "0d1ef50b92c1140e5847d22d96faf1a9c35543b0dedf8e9a2fcb87e4c51b9ed6"
+    },
+    {
+      "file": "currencyData.json",
+      "url": "https://raw.githubusercontent.com/unicode-org/cldr-json/48.2.3/cldr-json/cldr-core/supplemental/currencyData.json",
+      "download_sha256": "e50315091b1f34428480f82970be64159ad207af0bdcebe7faa6260d3e34c8a6",
+      "sha256": "e50315091b1f34428480f82970be64159ad207af0bdcebe7faa6260d3e34c8a6"
+    },
+    {
+      "file": "territories.json",
+      "url": "https://raw.githubusercontent.com/unicode-org/cldr-json/48.2.3/cldr-json/cldr-localenames-full/main/en/territories.json",
+      "download_sha256": "158c1d575308f7e46912edbeda435c8fe2ef5dad280798231f3a432e406b1807",
+      "sha256": "158c1d575308f7e46912edbeda435c8fe2ef5dad280798231f3a432e406b1807"
+    },
+    {
+      "file": "currencies.json",
+      "url": "https://raw.githubusercontent.com/unicode-org/cldr-json/48.2.3/cldr-json/cldr-numbers-full/main/en/currencies.json",
+      "download_sha256": "a6c41b28f4035f65ae698b53a66866982b4ff49bc0de7e840f91d2c6e6bdc23b",
+      "sha256": "a6c41b28f4035f65ae698b53a66866982b4ff49bc0de7e840f91d2c6e6bdc23b"
+    },
+    {
+      "file": "LICENSE-UNICODE",
+      "url": "https://raw.githubusercontent.com/unicode-org/cldr-json/48.2.3/cldr-json/cldr-core/LICENSE",
+      "download_sha256": "b49d0e9f8ead51ca8b7df6fec89cc3ae6809198b4b9d43c74216da0118f23f5b",
+      "sha256": "b49d0e9f8ead51ca8b7df6fec89cc3ae6809198b4b9d43c74216da0118f23f5b"
+    },
+    {
+      "file": "zone.tab",
+      "url": "https://data.iana.org/time-zones/tzdb/zone.tab",
+      "download_sha256": "e2e8e31c4e10f44576c79345e76060591dbb3eef6ce14e006afc8a373caa9593",
+      "sha256": "e2e8e31c4e10f44576c79345e76060591dbb3eef6ce14e006afc8a373caa9593"
+    },
+    {
+      "file": "tzdb-version.txt",
+      "url": "https://data.iana.org/time-zones/tzdb/version",
+      "download_sha256": "af35b79aa1b21f258217dc39db156c783db83fd78afd095c5426061993877063",
+      "sha256": "af35b79aa1b21f258217dc39db156c783db83fd78afd095c5426061993877063"
+    },
+    {
+      "file": "tlds.json",
+      "url": "https://data.iana.org/TLD/v1/tlds.json",
+      "download_sha256": "99e2798f513feb0b27b15c1a3a1a640c424227eadbb7662c60048229b05befde",
+      "sha256": "302904adf0a3600ce5b07d06ccf9129830c8325cfc546210c63725f8994f8139"
+    },
+    {
+      "file": "m49.html",
+      "url": "https://unstats.un.org/unsd/methodology/m49/overview/",
+      "download_sha256": "b9048114f6e7f2abda83bf03d4263c9d7cd1bd7230e3d0461025ee7839a7a1fb",
+      "sha256": "f72c6ed8c0146e5277dc1c1a7840bd04cac9fb67e1527ddcf83e6b6a457248b2",
+      "provenance_note": "The retained UN M49 HTML does not match the inherited download_sha256. Its stored-content sha256 was rehashed during the 2026-11-01 port. The download digest is inherited and unverified; the country dataset was copied unchanged and was not rebuilt or refreshed from upstream."
+    }
+  ],
+  "flags_source": "https://github.com/lipis/flag-icons/tree/v7.5.0/flags/4x3",
+  "flag_license": "MIT",
+  "country_count": 249,
+  "flag_count": 249
+}
